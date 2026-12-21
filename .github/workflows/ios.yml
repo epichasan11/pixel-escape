@@ -1,0 +1,138 @@
+name: iOS IPA
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_url:
+        description: "Optional: URL of a source archive (.tar.gz) to import before building"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-ipa-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-ios:
+    name: Build unsigned IPA (iPhone + iPad)
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Import source archive (optional)
+        if: ${{ inputs.source_url != '' }}
+        env:
+          SOURCE_URL: ${{ inputs.source_url }}
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 4 --retry-delay 5 "$SOURCE_URL" -o "$RUNNER_TEMP/pixel-escape-source.tar.gz"
+          tar -xzf "$RUNNER_TEMP/pixel-escape-source.tar.gz" -C "$GITHUB_WORKSPACE"
+          echo "Imported source archive."
+          ls -la
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate and build web app
+        run: |
+          set -euo pipefail
+          npm run typecheck
+          npm run validate
+          npm run build
+
+      - name: Prepare bundled web assets and iOS icons
+        run: |
+          set -euo pipefail
+          node scripts/gen-ios-icons.mjs
+          rm -rf ios/App/www
+          mkdir -p ios/App/www
+          cp -R dist/. ios/App/www/
+
+      - name: Commit imported source
+        if: ${{ inputs.source_url != '' }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Import PIXEL ESCAPE source with iOS build setup"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Generate Xcode project
+        run: |
+          set -euo pipefail
+          if ! command -v xcodegen >/dev/null 2>&1; then
+            brew install xcodegen
+          fi
+          xcodegen generate --spec ios/project.yml --project ios
+          ls -la ios
+
+      - name: Build unsigned iOS app and package IPA
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project ios/PixelEscape.xcodeproj \
+            -scheme PixelEscape \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            build 2>&1 | tee "$RUNNER_TEMP/xcodebuild.log" | tail -n 80
+          APP_PATH="$RUNNER_TEMP/DerivedData/Build/Products/Release-iphoneos/PixelEscape.app"
+          test -d "$APP_PATH"
+          rm -rf "$RUNNER_TEMP/Payload"
+          mkdir -p "$RUNNER_TEMP/Payload" builds
+          cp -R "$APP_PATH" "$RUNNER_TEMP/Payload/PixelEscape.app"
+          (cd "$RUNNER_TEMP" && zip -qry PixelEscape-unsigned.ipa Payload)
+          cp "$RUNNER_TEMP/PixelEscape-unsigned.ipa" builds/PixelEscape-unsigned.ipa
+          ls -lh builds/PixelEscape-unsigned.ipa
+          unzip -l builds/PixelEscape-unsigned.ipa | head -n 25
+
+      - name: Upload Xcode log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-log
+          path: ${{ runner.temp }}/xcodebuild.log
+          if-no-files-found: ignore
+
+      - name: Upload IPA workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: PixelEscape-unsigned-ipa
+          path: builds/PixelEscape-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Publish IPA to GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! gh release view ios-latest >/dev/null 2>&1; then
+            gh release create ios-latest \
+              --title "PIXEL ESCAPE für iOS" \
+              --notes "Unsignierte IPA für iPhone und iPad (Universal-App). Installation mit einem Sideload-Tool wie AltStore oder Sideloadly, das die App mit deiner Apple-ID signiert. Enthält das komplette Spiel inklusive Offline-Konto und Touch-Steuerung." \
+              --latest
+          fi
+          gh release upload ios-latest builds/PixelEscape-unsigned.ipa --clobber
+          echo "Release: https://github.com/${{ github.repository }}/releases/tag/ios-latest"
