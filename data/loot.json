@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "note": "Zufällige Funde beim Durchsuchen. Jedes Möbelstück kann einmal pro Tag durchsucht werden.",
+  "tables": {
+    "bed": [
+      "sheet",
+      "sheet",
+      "cloth",
+      "choco",
+      "bread"
+    ],
+    "desk": [
+      "paper",
+      "pen",
+      "tape",
+      "chalk",
+      "cookie",
+      "plank",
+      "otto_key"
+    ],
+    "locker": [
+      "sheet",
+      "tape",
+      "file",
+      "wire",
+      "battery",
+      "choco",
+      "soap",
+      "screwdriver"
+    ],
+    "crate": [
+      "plank",
+      "nail",
+      "tin",
+      "wire",
+      "rope",
+      "coal",
+      "scrap",
+      "cloth"
+    ],
+    "barrel": [
+      "water",
+      "apple",
+      "cheese",
+      "tin",
+      "fuel"
+    ],
+    "table": [
+      "bread",
+      "apple",
+      "choco",
+      "tin",
+      "cookie"
+    ],
+    "guard": [
+      "keycard",
+      "uniform",
+      "bar",
+      "choco",
+      "battery",
+      "cigs"
+    ]
+  },
+  "trash": [
+    "paper",
+    "tin",
+    "cloth",
+    "glass",
+    "apple"
+  ]
+}

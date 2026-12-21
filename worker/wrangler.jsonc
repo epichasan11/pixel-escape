@@ -1,0 +1,23 @@
+// Lokale Workers-Vorschau (nur für Tests mit `npx wrangler dev -c worker/wrangler.jsonc`).
+// Der Sites-Deploy nutzt deploy-manifest.json (assetsDirectory: dist, spa: true, D1-Binding DB).
+{
+  "name": "pixel-escape-local",
+  "main": "./index.js",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pixel-escape-local",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "dev": {
+    "ip": "0.0.0.0",
+    "port": 8787
+  }
+}

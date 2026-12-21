@@ -1,0 +1,1201 @@
+{
+  "version": 1,
+  "id": "stadt",
+  "name": "STADTGEFÄNGNIS GRAUSTEIN",
+  "short": "Stadtgefängnis · Einsteiger",
+  "difficulty": 1,
+  "theme": "stadt",
+  "blurb": "Ein alter roter Backsteinbau mitten in der Stadt. Zellenblock, Kantine, Waschraum, Werkstatt und ein Hof mit Blick auf die Mauer. Drei gelangweilte Wachen, acht sehr unterschiedliche Ideen.",
+  "insight": "Der Boden im Waschraum ist weich. Und der Kiosk verkauft fast alles, was man zum Graben braucht.",
+  "w": 56,
+  "h": 36,
+  "tileLegend": {
+    ".": "void",
+    "g": "grass",
+    "r": "road",
+    "c": "concrete",
+    "t": "tarmac",
+    "d": "dirt",
+    "s": "sand",
+    "n": "snow",
+    "i": "ice",
+    "w": "wood",
+    "W": "water",
+    "b": "brick",
+    "x": "wall",
+    "f": "fence",
+    "B": "bars",
+    "D": "door",
+    "k": "weak",
+    "C": "cliff",
+    "S": "stone",
+    "M": "metal",
+    "F": "fliesen",
+    "G": "gravel"
+  },
+  "tiles": [
+    "........................................................",
+    ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    ".xggggggggggggggggggggggggggggggggggggggggggggggggggggx.",
+    ".xggggggggggggggggggggggggggggggggggggggggggggggggggggx.",
+    ".xggbbbbbbbbbbbbbbbbbbgbbbbbbbbbgbbbbbbbbbbbbbbbbbbbggx.",
+    ".xggbcccxcccxcccxccccbgbFFFFFFFbgbwwwwwwwwwwwwwwwwwbggx.",
+    ".xggbcccxcccxcccxccccbgbFFFFFFFbgbwwwwwwwwwwwwwwwwwbggx.",
+    ".xggbcccxcccxcccxccccbgbFFFFFFFbgbwwwwwwwwwwwwwwwwwbggx.",
+    ".xggbcccxcccxcccxccccbgbFFFFFFFbcDwwwwwwwwwwwwwwwwwbggx.",
+    ".xggbccccccccccccccccbgbFFFFFFFbcbwwwwwwwwwwwwwwwwwbggx.",
+    ".xggbccccccccccccccccDgbFFFFFFFbcbwwwwwwwwwwwwwwwwwbggx.",
+    ".xggbccccccccccccccccbgbbbbDbbbbcbwwwwwwwwwwwwwwwwwbggx.",
+    ".xggbccccccccccccccccbgggggcggggcbwwwwwwwwwwwwwwwwwbggx.",
+    ".xggbbbbbbbbDbbbbbbbbbgggggcggggcbbbbbbbbbDbbbbbbbbbggx.",
+    ".xccccccccccccccccccccccttttttttctttttttttttttttttttggx.",
+    ".xccccccccccccccccccccccttttttttttttttttttttttttttttggx.",
+    ".xggbbbbbbDbbbbbbgggggggttttttttttttttttttttttttttttggx.",
+    ".xggbFFFFFFFFFFFbgggggggttttttttttttttttttttttttttttggx.",
+    ".xggbFFFFFFFFFFFbgggggggttttttttttttttttttttttttttttggx.",
+    ".xggbFFFFFFFFFFFbgggggggttttttttttttttttttttttttttttggx.",
+    ".xggbFFFFFFFFFFFDcccccccttttttttttttttttttttttttttttggx.",
+    ".xggbFFFFFFFFFFFbgggggggttttttttttttttttttttttttttttggx.",
+    ".xggbFFFFFFFFFFFbgggggggttttttttttttttttttttttttttttggx.",
+    ".xggbFFFFFFFFFFFbgggggggttttttttttttttttttttttttttttggx.",
+    ".xggbbbbbbbbbbbbbgggggggttttttttttttttttttttttttttttggx.",
+    ".xgggggggggcggggggggggggttttttttttttttttttttttttttttggx.",
+    ".xgggggggggcggggggggggggttttttttttttttttttttttttttttggx.",
+    ".xggbbbbbbbDbbbbbbbbggggttttttttttttttttttttttttttttggx.",
+    ".xggbMMMMMMMMMMMMMMbggggttttttttttttttttttttttttttttggx.",
+    ".xggbMMMMMMMMMMMMMMDccccttttttttttttttttttttttttttttggx.",
+    ".xggbMMMMMMMMMMMMMMbggggttttttttttttttttttttttttttttggx.",
+    ".xggbMMMMMMMMMMMMMMbggggttttttttttttttttttttttttttttggx.",
+    ".xggbbbbbbbbbbbbbbbbggggttttttttttttttttttttttttttttggx.",
+    ".xggggggggggggggggggggggttttttttttttttttttttttttttttggx.",
+    ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    "........................................................"
+  ],
+  "rooms": [
+    {
+      "id": "zelle",
+      "name": "Zellenblock",
+      "x": 4,
+      "y": 4,
+      "w": 18,
+      "h": 10,
+      "type": "cell"
+    },
+    {
+      "id": "kranken",
+      "name": "Krankenzimmer",
+      "x": 23,
+      "y": 4,
+      "w": 9,
+      "h": 8,
+      "type": "med"
+    },
+    {
+      "id": "kantine",
+      "name": "Kantine & Kiosk",
+      "x": 33,
+      "y": 4,
+      "w": 19,
+      "h": 10,
+      "type": "food"
+    },
+    {
+      "id": "wasch",
+      "name": "Waschraum & Wäscherei",
+      "x": 4,
+      "y": 16,
+      "w": 13,
+      "h": 9,
+      "type": "work"
+    },
+    {
+      "id": "werk",
+      "name": "Werkstatt",
+      "x": 4,
+      "y": 27,
+      "w": 16,
+      "h": 6,
+      "type": "work"
+    },
+    {
+      "id": "hof",
+      "name": "Hof",
+      "x": 24,
+      "y": 14,
+      "w": 28,
+      "h": 20,
+      "type": "yard"
+    }
+  ],
+  "zones": [],
+  "props": [
+    {
+      "id": "p1",
+      "x": 5,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p2",
+      "x": 9,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p3",
+      "x": 13,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p4",
+      "x": 17,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p5",
+      "x": 6,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p6",
+      "x": 10,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p7",
+      "x": 14,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p8",
+      "x": 18,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p9",
+      "x": 25,
+      "y": 6,
+      "kind": "medbay"
+    },
+    {
+      "id": "p10",
+      "x": 29,
+      "y": 5,
+      "kind": "sink"
+    },
+    {
+      "id": "p11",
+      "x": 24,
+      "y": 9,
+      "kind": "bookshelf"
+    },
+    {
+      "id": "p12",
+      "x": 30,
+      "y": 10,
+      "kind": "note",
+      "lore": "w_st1"
+    },
+    {
+      "id": "p13",
+      "x": 34,
+      "y": 5,
+      "kind": "shop"
+    },
+    {
+      "id": "p14",
+      "x": 37,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p15",
+      "x": 40,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p16",
+      "x": 44,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p17",
+      "x": 47,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p18",
+      "x": 37,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p19",
+      "x": 40,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p20",
+      "x": 44,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p21",
+      "x": 47,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p22",
+      "x": 50,
+      "y": 5,
+      "kind": "sink"
+    },
+    {
+      "id": "p23",
+      "x": 49,
+      "y": 12,
+      "kind": "radio"
+    },
+    {
+      "id": "p24",
+      "x": 48,
+      "y": 12,
+      "kind": "newspaper",
+      "lore": "n_st1"
+    },
+    {
+      "id": "p25",
+      "x": 34,
+      "y": 7,
+      "kind": "note",
+      "lore": "w_st3"
+    },
+    {
+      "id": "p26",
+      "x": 6,
+      "y": 18,
+      "kind": "work",
+      "job": "Wäsche sortieren"
+    },
+    {
+      "id": "p27",
+      "x": 6,
+      "y": 22,
+      "kind": "work",
+      "job": "Wäsche sortieren"
+    },
+    {
+      "id": "p28",
+      "x": 12,
+      "y": 18,
+      "kind": "shower"
+    },
+    {
+      "id": "p29",
+      "x": 14,
+      "y": 18,
+      "kind": "shower"
+    },
+    {
+      "id": "p30",
+      "x": 5,
+      "y": 21,
+      "kind": "sink"
+    },
+    {
+      "id": "p31",
+      "x": 8,
+      "y": 21,
+      "kind": "sink"
+    },
+    {
+      "id": "p32",
+      "x": 15,
+      "y": 18,
+      "kind": "locker"
+    },
+    {
+      "id": "p33",
+      "x": 15,
+      "y": 17,
+      "kind": "crate"
+    },
+    {
+      "id": "p34",
+      "x": 6,
+      "y": 28,
+      "kind": "work",
+      "job": "Tischlerei"
+    },
+    {
+      "id": "p35",
+      "x": 6,
+      "y": 31,
+      "kind": "work",
+      "job": "Tischlerei"
+    },
+    {
+      "id": "p36",
+      "x": 17,
+      "y": 28,
+      "kind": "crate"
+    },
+    {
+      "id": "p37",
+      "x": 17,
+      "y": 31,
+      "kind": "crate"
+    },
+    {
+      "id": "p38",
+      "x": 18,
+      "y": 28,
+      "kind": "locker"
+    },
+    {
+      "id": "p39",
+      "x": 18,
+      "y": 31,
+      "kind": "note",
+      "lore": "w_st4"
+    },
+    {
+      "id": "p40",
+      "x": 36,
+      "y": 24,
+      "kind": "appell"
+    },
+    {
+      "id": "p41",
+      "x": 27,
+      "y": 26,
+      "kind": "weights"
+    },
+    {
+      "id": "p42",
+      "x": 30,
+      "y": 26,
+      "kind": "treadmill"
+    },
+    {
+      "id": "p43",
+      "x": 45,
+      "y": 27,
+      "kind": "table"
+    },
+    {
+      "id": "p44",
+      "x": 48,
+      "y": 17,
+      "kind": "hoop"
+    },
+    {
+      "id": "p45",
+      "x": 34,
+      "y": 16,
+      "kind": "note",
+      "lore": "w_st2"
+    },
+    {
+      "id": "p46",
+      "x": 25,
+      "y": 17,
+      "kind": "tree"
+    },
+    {
+      "id": "p47",
+      "x": 49,
+      "y": 30,
+      "kind": "tree"
+    },
+    {
+      "id": "p48",
+      "x": 24,
+      "y": 28,
+      "kind": "bush"
+    },
+    {
+      "id": "p49",
+      "x": 51,
+      "y": 22,
+      "kind": "bush"
+    },
+    {
+      "id": "p50",
+      "x": 24,
+      "y": 14,
+      "kind": "lamp"
+    },
+    {
+      "id": "p51",
+      "x": 51,
+      "y": 14,
+      "kind": "lamp"
+    },
+    {
+      "id": "p52",
+      "x": 24,
+      "y": 33,
+      "kind": "lamp"
+    },
+    {
+      "id": "p53",
+      "x": 51,
+      "y": 33,
+      "kind": "lamp"
+    },
+    {
+      "id": "p54",
+      "x": 41,
+      "y": 19,
+      "kind": "puddle"
+    },
+    {
+      "id": "p55",
+      "x": 31,
+      "y": 29,
+      "kind": "puddle"
+    },
+    {
+      "id": "p56",
+      "x": 47,
+      "y": 15,
+      "kind": "flag"
+    },
+    {
+      "id": "p57",
+      "x": 50,
+      "y": 24,
+      "kind": "graffiti"
+    },
+    {
+      "id": "p58",
+      "x": 43,
+      "y": 15,
+      "kind": "clothesline"
+    }
+  ],
+  "routeObjs": [
+    {
+      "id": "st_tunnel_dig1",
+      "routeId": "stadt_tunnel",
+      "step": "s2",
+      "x": 11,
+      "y": 23,
+      "sprite": "hole",
+      "label": "Waschraumboden"
+    },
+    {
+      "id": "st_tunnel_dig2",
+      "routeId": "stadt_tunnel",
+      "step": "s3",
+      "x": 13,
+      "y": 23,
+      "sprite": "tunnel",
+      "label": "Tunnelvortrieb"
+    },
+    {
+      "id": "st_tunnel_exit",
+      "routeId": "stadt_tunnel",
+      "step": "s4",
+      "x": 15,
+      "y": 23,
+      "sprite": "hole",
+      "label": "Tunnelausgang"
+    },
+    {
+      "id": "st_fence_cut",
+      "routeId": "stadt_fence",
+      "step": "s2",
+      "x": 40,
+      "y": 30,
+      "sprite": "fence",
+      "label": "Maschendrahtzaun"
+    },
+    {
+      "id": "st_fence_exit",
+      "routeId": "stadt_fence",
+      "step": "s3",
+      "x": 40,
+      "y": 32,
+      "sprite": "fence",
+      "label": "Zaunloch im Süden"
+    },
+    {
+      "id": "st_bars_saw",
+      "routeId": "stadt_bars",
+      "step": "s2",
+      "x": 30,
+      "y": 8,
+      "sprite": "bars",
+      "label": "Gitter der Krankenstation"
+    },
+    {
+      "id": "st_bars_out",
+      "routeId": "stadt_bars",
+      "step": "s3",
+      "x": 32,
+      "y": 8,
+      "sprite": "bars",
+      "label": "Gitterlücke nach draußen"
+    },
+    {
+      "id": "st_vent_open",
+      "routeId": "stadt_vent",
+      "step": "s3",
+      "x": 34,
+      "y": 11,
+      "sprite": "vent",
+      "label": "Lüftungsgitter Kantine"
+    },
+    {
+      "id": "st_vent_exit",
+      "routeId": "stadt_vent",
+      "step": "s4",
+      "x": 34,
+      "y": 12,
+      "sprite": "vent",
+      "label": "Lüftungsschacht"
+    },
+    {
+      "id": "st_disguise",
+      "routeId": "stadt_gate",
+      "step": "s3",
+      "x": 28,
+      "y": 18,
+      "sprite": "locker",
+      "label": "Umkleidekabine im Hof"
+    },
+    {
+      "id": "st_gate_exit",
+      "routeId": "stadt_gate",
+      "step": "s4",
+      "x": 50,
+      "y": 33,
+      "sprite": "gate",
+      "label": "Haupttor"
+    },
+    {
+      "id": "st_bribe",
+      "routeId": "stadt_bribe",
+      "step": "s2",
+      "x": 25,
+      "y": 30,
+      "sprite": "guard",
+      "label": "Wache Zwick"
+    },
+    {
+      "id": "st_garbage",
+      "routeId": "stadt_bribe",
+      "step": "s3",
+      "x": 46,
+      "y": 33,
+      "sprite": "truck",
+      "label": "Müllwagen"
+    },
+    {
+      "id": "st_laundry_hide",
+      "routeId": "stadt_laundry",
+      "step": "s3",
+      "x": 13,
+      "y": 21,
+      "sprite": "hide",
+      "label": "Wäschekorb"
+    },
+    {
+      "id": "st_laundry_truck",
+      "routeId": "stadt_laundry",
+      "step": "s4",
+      "x": 12,
+      "y": 26,
+      "sprite": "truck",
+      "label": "Wäschewagen"
+    },
+    {
+      "id": "st_fire_alarm",
+      "routeId": "stadt_fire",
+      "step": "s2",
+      "x": 36,
+      "y": 15,
+      "sprite": "alarm",
+      "label": "Feueralarm im Hof"
+    },
+    {
+      "id": "st_fire_gate",
+      "routeId": "stadt_fire",
+      "step": "s3",
+      "x": 42,
+      "y": 33,
+      "sprite": "gate",
+      "label": "Hoftor in der Aufregung"
+    }
+  ],
+  "routes": [
+    {
+      "id": "stadt_tunnel",
+      "title": "Tunnel unter dem Waschraum",
+      "tag": "Tunnel",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "shovel",
+          "text": "Löffel-Schaufel besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "st_tunnel_dig1",
+          "text": "Boden im Waschraum aufreißen",
+          "tool": "shovel",
+          "duration": 3,
+          "noise": 5
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "st_tunnel_dig2",
+          "text": "Tunnel vortreiben",
+          "tool": "shovel",
+          "duration": 4,
+          "noise": 6
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "st_tunnel_exit",
+          "text": "Durch den Tunnel ins Freie kriechen",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Der Boden der Wäscherei ist alt und weich. Mit einer Löffel-Schaufel wird daraus in zwei Etappen ein Fluchttunnel.",
+      "ending": "Du kriechst durch feuchte Erde, bis plötzlich Wind und Straßenlärm durch das Loch wehen. Freiheit riecht nach Regen."
+    },
+    {
+      "id": "stadt_fence",
+      "title": "Zaun im Süden durchschneiden",
+      "tag": "Zaun",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "cutters",
+          "text": "Drahtschneider besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "st_fence_cut",
+          "text": "Zaun durchschneiden",
+          "tool": "cutters",
+          "duration": 3,
+          "noise": 6
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "st_fence_exit",
+          "text": "Durch das Loch im Zaun schlüpfen",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Der alte Maschendraht am Südrand des Hofs ist nur noch eine Frage des richtigen Werkzeugs.",
+      "ending": "Der Draht schnappt zurück, du rollst hindurch – und stehst auf der anderen Seite. Hinter dir bellt eine Sirene, aber sie klingt schon weit weg."
+    },
+    {
+      "id": "stadt_bars",
+      "title": "Gitter der Krankenstation durchsägen",
+      "tag": "Gitter",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "saw",
+          "text": "Eisensäge besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "st_bars_saw",
+          "text": "Gitter durchsägen",
+          "tool": "saw",
+          "duration": 3.5,
+          "noise": 5
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "st_bars_out",
+          "text": "Durch die gesägte Lücke klettern",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Hinter der Krankenstation liegt der Seitengang. Ein Gitter trennt dich von ihm – und eine Säge trennt dich vom Gitter.",
+      "ending": "Das Gitter gibt mit einem letzten Knirschen nach. Du schlüpfst durch die Lücke und verschwindest im Seitengang."
+    },
+    {
+      "id": "stadt_vent",
+      "title": "Lüftungsschacht der Kantine",
+      "tag": "Lüftung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "screwdriver",
+          "text": "Schraubendreher besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "lighter",
+          "text": "Feuerzeug für Licht besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "st_vent_open",
+          "text": "Lüftungsgitter abschrauben",
+          "tool": "screwdriver",
+          "duration": 2.5,
+          "noise": 3
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "st_vent_exit",
+          "text": "Durch den Schacht kriechen",
+          "duration": 3
+        }
+      ],
+      "desc": "Hinter dem Kiosk versteckt sich ein alter Lüftungsschacht. Er ist eng, dunkel und führt angeblich bis zur Außenmauer.",
+      "ending": "Auf Händen und Knien schiebst du dich durch das Blech. Am Ende fällt Licht durch ein offenes Gitter – und du bist draußen."
+    },
+    {
+      "id": "stadt_gate",
+      "title": "Als Wärter zum Haupttor",
+      "tag": "Verkleidung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "uniform",
+          "text": "Wachenuniform besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "idcard",
+          "text": "Falschen Ausweis besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "st_disguise",
+          "text": "Als Wärter umziehen",
+          "duration": 1.5
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "st_gate_exit",
+          "text": "Am Haupttor hinausspazieren",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Das Haupttor ist bewacht. Aber Wachen kontrollieren keine Wachen – besonders keine, die gelangweilt genug aussehen.",
+      "ending": "„Schichtwechsel?“, fragt der Posten. Du nickst. Er öffnet. Du gehst. Niemand schaut zweimal hin."
+    },
+    {
+      "id": "stadt_bribe",
+      "title": "Bestechung & Müllwagen",
+      "tag": "Bestechung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "money",
+          "amount": 80,
+          "text": "80 $ Bestechungsgeld besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "st_bribe",
+          "text": "Wache Zwick bestechen",
+          "duration": 2
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "st_garbage",
+          "text": "Im Müllwagen verschwinden",
+          "duration": 3
+        }
+      ],
+      "desc": "Wache Zwick hat immer Hunger und nie genug Geld. Für 80 $ drückt er beide Augen zu – auch beim Müllwagen.",
+      "ending": "Zwischen Kartons und Küchenabfällen hörst du, wie der Motor startet. Als die Klappe aufgeht, siehst du den Stadtrand."
+    },
+    {
+      "id": "stadt_laundry",
+      "title": "Im Wäschewagen verstecken",
+      "tag": "Wäschewagen",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "sheet",
+          "text": "Laken besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "laundry_pass",
+          "text": "Dienstmarke besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "st_laundry_hide",
+          "text": "Zwischen der Wäsche verstecken",
+          "duration": 2
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "st_laundry_truck",
+          "text": "Im Wäschewagen davonfahren",
+          "duration": 3
+        }
+      ],
+      "desc": "Jeden Nachmittag rollt der Wäschewagen vor die Wäscherei. Mit einem Laken und einer Dienstmarke fällt man darin nicht auf.",
+      "ending": "Der Wagen holpert über das Kopfsteinpflaster. Du liegst zwischen frisch gewaschenen Laken und wagst kaum zu atmen. Dann hält er – und du bist frei."
+    },
+    {
+      "id": "stadt_fire",
+      "title": "Feueralarm als Ablenkung",
+      "tag": "Ablenkung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "lighter",
+          "text": "Feuerzeug besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "st_fire_alarm",
+          "text": "Feueralarm auslösen",
+          "tool": "lighter",
+          "duration": 1.5,
+          "setFlag": "stadt_fire",
+          "flagTtl": 75
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "st_fire_gate",
+          "text": "In der Aufregung durchs Tor",
+          "duration": 2.5,
+          "flag": "stadt_fire"
+        }
+      ],
+      "desc": "Ein kurzer Druck auf den Feueralarm, und alle Wachen rennen zur Kantine. Das Hoftor ist dann für eine Minute nur noch Dekoration.",
+      "ending": "Während die Wachen mit Feuerlöschern zur Kantine hetzen, spazierst du durch das offene Tor. Niemand dreht sich um."
+    }
+  ],
+  "npcs": [
+    {
+      "npc": "bruno",
+      "x": 28,
+      "y": 22
+    },
+    {
+      "npc": "frieda",
+      "x": 11,
+      "y": 20
+    },
+    {
+      "npc": "otto",
+      "x": 44,
+      "y": 7
+    },
+    {
+      "npc": "dr_kralle",
+      "x": 27,
+      "y": 7
+    },
+    {
+      "npc": "emil",
+      "x": 12,
+      "y": 30
+    },
+    {
+      "npc": "kuechen_kurt",
+      "x": 13,
+      "y": 7
+    },
+    {
+      "npc": "ede",
+      "x": 10,
+      "y": 9
+    },
+    {
+      "npc": "nadel",
+      "x": 49,
+      "y": 10
+    },
+    {
+      "npc": "moe",
+      "x": 26,
+      "y": 14
+    },
+    {
+      "npc": "boxer_bert",
+      "x": 43,
+      "y": 16
+    },
+    {
+      "npc": "buecher_bodo",
+      "x": 42,
+      "y": 18
+    },
+    {
+      "npc": "frisch_fritz",
+      "x": 34,
+      "y": 20
+    },
+    {
+      "npc": "wache_schulz",
+      "x": 29,
+      "y": 22,
+      "guard": true
+    },
+    {
+      "npc": "einstieg_emmerich",
+      "x": 34,
+      "y": 24,
+      "guard": true
+    },
+    {
+      "npc": "kamera_klara",
+      "x": 11,
+      "y": 27,
+      "guard": true
+    },
+    {
+      "npc": "besuch_bert",
+      "x": 7,
+      "y": 29,
+      "guard": true
+    },
+    {
+      "npc": "zeitungsjunge_tim",
+      "x": 41,
+      "y": 30
+    },
+    {
+      "npc": "bibliothekarin_bella",
+      "x": 46,
+      "y": 32
+    }
+  ],
+  "guards": [
+    {
+      "npc": "wache_groll",
+      "route": [
+        {
+          "x": 27,
+          "y": 16
+        },
+        {
+          "x": 49,
+          "y": 16
+        },
+        {
+          "x": 49,
+          "y": 25
+        },
+        {
+          "x": 38,
+          "y": 25
+        },
+        {
+          "x": 38,
+          "y": 31
+        },
+        {
+          "x": 27,
+          "y": 31
+        }
+      ]
+    },
+    {
+      "npc": "wache_zwick",
+      "route": [
+        {
+          "x": 7,
+          "y": 14
+        },
+        {
+          "x": 22,
+          "y": 14
+        },
+        {
+          "x": 22,
+          "y": 20
+        },
+        {
+          "x": 28,
+          "y": 20
+        },
+        {
+          "x": 34,
+          "y": 16
+        }
+      ]
+    }
+  ],
+  "spawn": {
+    "x": 6,
+    "y": 6
+  },
+  "appell": {
+    "x": 36,
+    "y": 24
+  },
+  "playerBed": {
+    "x": 5,
+    "y": 5
+  },
+  "playerDesk": {
+    "x": 6,
+    "y": 7
+  },
+  "cell": {
+    "x": 5,
+    "y": 5,
+    "w": 3,
+    "h": 4
+  },
+  "decorSpots": {
+    "poster": {
+      "x": 6,
+      "y": 4
+    },
+    "flag": {
+      "x": 5,
+      "y": 4
+    },
+    "rug": {
+      "x": 6,
+      "y": 8
+    },
+    "plant": {
+      "x": 7,
+      "y": 8
+    },
+    "desk": {
+      "x": 6,
+      "y": 7
+    }
+  },
+  "schedule": [
+    {
+      "start": 360,
+      "end": 420,
+      "label": "Wecken",
+      "type": "wake",
+      "time": "06:00"
+    },
+    {
+      "start": 420,
+      "end": 480,
+      "label": "Frühstück",
+      "type": "meal",
+      "time": "07:00"
+    },
+    {
+      "start": 480,
+      "end": 540,
+      "label": "Morgenappell",
+      "type": "rollcall",
+      "time": "08:00"
+    },
+    {
+      "start": 540,
+      "end": 720,
+      "label": "Arbeitszeit",
+      "type": "work",
+      "time": "09:00"
+    },
+    {
+      "start": 720,
+      "end": 780,
+      "label": "Mittagessen",
+      "type": "meal",
+      "time": "12:00"
+    },
+    {
+      "start": 780,
+      "end": 900,
+      "label": "Hofgang",
+      "type": "yard",
+      "time": "13:00"
+    },
+    {
+      "start": 900,
+      "end": 960,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "15:00"
+    },
+    {
+      "start": 960,
+      "end": 1020,
+      "label": "Duschen",
+      "type": "shower",
+      "time": "16:00"
+    },
+    {
+      "start": 1020,
+      "end": 1080,
+      "label": "Zellenkontrolle",
+      "type": "search",
+      "time": "17:00"
+    },
+    {
+      "start": 1080,
+      "end": 1140,
+      "label": "Abendessen",
+      "type": "meal",
+      "time": "18:00"
+    },
+    {
+      "start": 1140,
+      "end": 1320,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "19:00"
+    },
+    {
+      "start": 1320,
+      "end": 360,
+      "label": "Nachtruhe",
+      "type": "night",
+      "time": "22:00"
+    }
+  ],
+  "maxGuards": 5
+}

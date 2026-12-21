@@ -1,0 +1,1259 @@
+{
+  "version": 1,
+  "id": "schnee",
+  "name": "BERGFESTUNG WEISSES SCHWEIGEN",
+  "short": "Schnee-Bergfestung · Schwer",
+  "difficulty": 3,
+  "theme": "schnee",
+  "blurb": "Eine graue Festung hoch über dem Tal. Baracke, Kantine, Sanitätsstube, Werkstatt und eine Seilbahnstation, die nachts dichtmacht. Zwei Wachen, beißende Kälte und Schnee, der deine Spuren verweht.",
+  "insight": "Die Seilbahnstation ist nachts gesperrt. Sven kennt den Dienstplan – und die Wache an der Gondel trinkt gern heißen Tee.",
+  "w": 56,
+  "h": 36,
+  "tileLegend": {
+    ".": "void",
+    "g": "grass",
+    "r": "road",
+    "c": "concrete",
+    "t": "tarmac",
+    "d": "dirt",
+    "s": "sand",
+    "n": "snow",
+    "i": "ice",
+    "w": "wood",
+    "W": "water",
+    "b": "brick",
+    "x": "wall",
+    "f": "fence",
+    "B": "bars",
+    "D": "door",
+    "k": "weak",
+    "C": "cliff",
+    "S": "stone",
+    "M": "metal",
+    "F": "fliesen",
+    "G": "gravel"
+  },
+  "tiles": [
+    "........................................................",
+    ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnx.",
+    ".xnnbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbnnnx.",
+    ".xnnbwwwxwwwxwwwxwwwxwwbbFFFFFFbbwwwwwwwwwwwwwwwwwbnnnx.",
+    ".xnnbwwwxwwwxwwwxwwwxwwbbFFFFFFbbwwwwwwwwwwwwwwwwwbnnnx.",
+    ".xnnbwwwxwwwxwwwxwwwxwwbbFFFFFFbbwwwwwwwwwwwwwwwwwbnnnx.",
+    ".xnnbwwwxwwwxwwwxwwwxwwbbFFFFFFbDwwwwwwwwwwwwwwwwwbnnnx.",
+    ".xnnbwwwwwwwwwwwwwwwwwwDbFFFFFFbbwwwwwwwwwwwwwwwwwbnnnx.",
+    ".xnnbwwwwwwwwwwwwwwwwwwbbFFFFFFbbwwwwwwwwwwwwwwwwwbnnnx.",
+    ".xnnbwwwwwwwwwwwwwwwwwwbbbbDbbbbbwwwwwwwwwwwwwwwwwbnnnx.",
+    ".xnnbwwwwwwwwwwwwwwwwwwbnnnnnnnnbwwwwwwwwwwwwwwwwwbnnnx.",
+    ".xnnbbbbbbbbDbbbbbbbbbbbnnnnnnnnbbbbbbbbbDbbbbbbbbbnnnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnniiiiiiiiinnnnnnnnnnnnnnnnnnnnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnniiiiiiiiinnnnnnnnnnnnnnnnnnnnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnbbbbbbbbbbbbbbbbbnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnbMMMMMMMMMMMMMMMbnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnbMMMMMMMMMMMMMMMbnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnbMMMMMMMMMMMMMMMbnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnbMMMMMMMMMMMMMMMbnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnDMMMMMMMMMMMMMMMbnx.",
+    ".xnnbbbbbbbbbDbbbbbbbbbnnnnnnnnnnnnnbMMMMMMMMMMMMMMMbnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMbnnnnnnnnnnnnnbMMMMMMMMMMMMMMMbnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMbnnnnnnnnnnnnnbMMMMMMMMMMMMMMMbnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMbnnnnnnnnnnnnnbMMMMMMMMMMMMMMMbnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMbnnnnnnnnnnnnnbbbbbbbbDbbbbbbbbnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMDnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMbnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMbnnnnnnnnnnnnnnnnnnnnnnniiiinnnnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMbnnnnnnnnnnnnnnnnnnnnnnniiiinnnnx.",
+    ".xnnbMMMMMMMMMMMMMMMMMbnnnnnnnnnnnnnnnnnnnnnnniiiinnnnx.",
+    ".xnnbbbbbbbbbbbbbbbbbbbnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnx.",
+    ".xnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnx.",
+    ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    "........................................................"
+  ],
+  "rooms": [
+    {
+      "id": "baracke",
+      "name": "Baracke (Zellenblock)",
+      "x": 4,
+      "y": 4,
+      "w": 20,
+      "h": 10,
+      "type": "cell"
+    },
+    {
+      "id": "kantine",
+      "name": "Kantine",
+      "x": 32,
+      "y": 4,
+      "w": 19,
+      "h": 10,
+      "type": "food"
+    },
+    {
+      "id": "kranken",
+      "name": "Sanitätsstube",
+      "x": 24,
+      "y": 4,
+      "w": 8,
+      "h": 8,
+      "type": "med"
+    },
+    {
+      "id": "seilbahn",
+      "name": "Seilbahnstation",
+      "x": 36,
+      "y": 16,
+      "w": 17,
+      "h": 11,
+      "type": "work"
+    },
+    {
+      "id": "werkstatt",
+      "name": "Werkstatt",
+      "x": 4,
+      "y": 22,
+      "w": 19,
+      "h": 11,
+      "type": "work"
+    },
+    {
+      "id": "hof",
+      "name": "Hof & Eisfläche",
+      "x": 24,
+      "y": 14,
+      "w": 11,
+      "h": 19,
+      "type": "yard"
+    }
+  ],
+  "zones": [
+    {
+      "x": 36,
+      "y": 16,
+      "w": 17,
+      "h": 11,
+      "label": "Seilbahnstation (nachts gesperrt)",
+      "from": 22,
+      "to": 6
+    }
+  ],
+  "props": [
+    {
+      "id": "p1",
+      "x": 5,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p2",
+      "x": 9,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p3",
+      "x": 13,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p4",
+      "x": 17,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p5",
+      "x": 6,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p6",
+      "x": 10,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p7",
+      "x": 14,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p8",
+      "x": 18,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p9",
+      "x": 18,
+      "y": 11,
+      "kind": "shower"
+    },
+    {
+      "id": "p10",
+      "x": 18,
+      "y": 12,
+      "kind": "shower"
+    },
+    {
+      "id": "p11",
+      "x": 19,
+      "y": 12,
+      "kind": "sink"
+    },
+    {
+      "id": "p12",
+      "x": 33,
+      "y": 5,
+      "kind": "shop"
+    },
+    {
+      "id": "p13",
+      "x": 36,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p14",
+      "x": 39,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p15",
+      "x": 43,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p16",
+      "x": 46,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p17",
+      "x": 36,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p18",
+      "x": 39,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p19",
+      "x": 43,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p20",
+      "x": 46,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p21",
+      "x": 48,
+      "y": 5,
+      "kind": "sink"
+    },
+    {
+      "id": "p22",
+      "x": 48,
+      "y": 11,
+      "kind": "bookshelf"
+    },
+    {
+      "id": "p23",
+      "x": 49,
+      "y": 11,
+      "kind": "radio"
+    },
+    {
+      "id": "p24",
+      "x": 33,
+      "y": 11,
+      "kind": "note",
+      "lore": "w_sc1"
+    },
+    {
+      "id": "p25",
+      "x": 49,
+      "y": 12,
+      "kind": "newspaper",
+      "lore": "n_sc1"
+    },
+    {
+      "id": "p26",
+      "x": 26,
+      "y": 6,
+      "kind": "medbay"
+    },
+    {
+      "id": "p27",
+      "x": 29,
+      "y": 6,
+      "kind": "sink"
+    },
+    {
+      "id": "p28",
+      "x": 30,
+      "y": 10,
+      "kind": "note",
+      "lore": "w_sc2"
+    },
+    {
+      "id": "p29",
+      "x": 39,
+      "y": 19,
+      "kind": "work",
+      "job": "Kabel pflegen"
+    },
+    {
+      "id": "p30",
+      "x": 39,
+      "y": 23,
+      "kind": "work",
+      "job": "Kabel pflegen"
+    },
+    {
+      "id": "p31",
+      "x": 50,
+      "y": 18,
+      "kind": "crate"
+    },
+    {
+      "id": "p32",
+      "x": 50,
+      "y": 24,
+      "kind": "crate"
+    },
+    {
+      "id": "p33",
+      "x": 51,
+      "y": 17,
+      "kind": "locker"
+    },
+    {
+      "id": "p34",
+      "x": 51,
+      "y": 25,
+      "kind": "note",
+      "lore": "w_sc3"
+    },
+    {
+      "id": "p35",
+      "x": 7,
+      "y": 24,
+      "kind": "work",
+      "job": "Öfen befeuern"
+    },
+    {
+      "id": "p36",
+      "x": 7,
+      "y": 29,
+      "kind": "work",
+      "job": "Öfen befeuern"
+    },
+    {
+      "id": "p37",
+      "x": 6,
+      "y": 31,
+      "kind": "crate"
+    },
+    {
+      "id": "p38",
+      "x": 20,
+      "y": 24,
+      "kind": "crate"
+    },
+    {
+      "id": "p39",
+      "x": 20,
+      "y": 31,
+      "kind": "crate"
+    },
+    {
+      "id": "p40",
+      "x": 19,
+      "y": 23,
+      "kind": "locker"
+    },
+    {
+      "id": "p41",
+      "x": 21,
+      "y": 30,
+      "kind": "note",
+      "lore": "w_sc4"
+    },
+    {
+      "id": "p42",
+      "x": 30,
+      "y": 24,
+      "kind": "appell"
+    },
+    {
+      "id": "p43",
+      "x": 26,
+      "y": 26,
+      "kind": "weights"
+    },
+    {
+      "id": "p44",
+      "x": 28,
+      "y": 26,
+      "kind": "treadmill"
+    },
+    {
+      "id": "p45",
+      "x": 31,
+      "y": 29,
+      "kind": "table"
+    },
+    {
+      "id": "p46",
+      "x": 24,
+      "y": 19,
+      "kind": "pine"
+    },
+    {
+      "id": "p47",
+      "x": 34,
+      "y": 19,
+      "kind": "pine"
+    },
+    {
+      "id": "p48",
+      "x": 52,
+      "y": 28,
+      "kind": "pine"
+    },
+    {
+      "id": "p49",
+      "x": 24,
+      "y": 33,
+      "kind": "pine"
+    },
+    {
+      "id": "p50",
+      "x": 52,
+      "y": 14,
+      "kind": "pine"
+    },
+    {
+      "id": "p51",
+      "x": 23,
+      "y": 14,
+      "kind": "pine"
+    },
+    {
+      "id": "p52",
+      "x": 32,
+      "y": 25,
+      "kind": "snowman"
+    },
+    {
+      "id": "p53",
+      "x": 23,
+      "y": 17,
+      "kind": "snowman"
+    },
+    {
+      "id": "p54",
+      "x": 22,
+      "y": 17,
+      "kind": "bush"
+    },
+    {
+      "id": "p55",
+      "x": 35,
+      "y": 30,
+      "kind": "bush"
+    },
+    {
+      "id": "p56",
+      "x": 26,
+      "y": 20,
+      "kind": "clothesline"
+    },
+    {
+      "id": "p57",
+      "x": 34,
+      "y": 14,
+      "kind": "flag"
+    },
+    {
+      "id": "p58",
+      "x": 25,
+      "y": 16,
+      "kind": "lamp"
+    },
+    {
+      "id": "p59",
+      "x": 33,
+      "y": 16,
+      "kind": "lamp"
+    },
+    {
+      "id": "p60",
+      "x": 24,
+      "y": 30,
+      "kind": "lamp"
+    },
+    {
+      "id": "p61",
+      "x": 52,
+      "y": 33,
+      "kind": "lamp"
+    },
+    {
+      "id": "p62",
+      "x": 53,
+      "y": 22,
+      "kind": "rock"
+    },
+    {
+      "id": "p63",
+      "x": 3,
+      "y": 19,
+      "kind": "rock"
+    },
+    {
+      "id": "p64",
+      "x": 29,
+      "y": 18,
+      "kind": "puddle"
+    },
+    {
+      "id": "p65",
+      "x": 35,
+      "y": 26,
+      "kind": "barrel"
+    }
+  ],
+  "routeObjs": [
+    {
+      "id": "sc_cable_control",
+      "routeId": "schnee_cable",
+      "step": "s3",
+      "x": 43,
+      "y": 18,
+      "sprite": "panel",
+      "label": "Seilbahn-Steuerung"
+    },
+    {
+      "id": "sc_cable_car",
+      "routeId": "schnee_cable",
+      "step": "s4",
+      "x": 46,
+      "y": 21,
+      "sprite": "cablecar",
+      "label": "Seilbahngondel"
+    },
+    {
+      "id": "sc_av_spot",
+      "routeId": "schnee_avalanche",
+      "step": "s3",
+      "x": 37,
+      "y": 29,
+      "sprite": "alarm",
+      "label": "Sprengsatz-Stelle am Hang"
+    },
+    {
+      "id": "sc_snow_gate",
+      "routeId": "schnee_avalanche",
+      "step": "s4",
+      "x": 38,
+      "y": 33,
+      "sprite": "gate",
+      "label": "Verschneites Südtor"
+    },
+    {
+      "id": "sc_snowmobile_ign",
+      "routeId": "schnee_snowmobile",
+      "step": "s3",
+      "x": 46,
+      "y": 30,
+      "sprite": "panel",
+      "label": "Snowmobil-Zündung"
+    },
+    {
+      "id": "sc_snowmobile",
+      "routeId": "schnee_snowmobile",
+      "step": "s4",
+      "x": 48,
+      "y": 30,
+      "sprite": "snowmobile",
+      "label": "Snowmobil"
+    },
+    {
+      "id": "sc_bribe",
+      "routeId": "schnee_bribe",
+      "step": "s2",
+      "x": 33,
+      "y": 31,
+      "sprite": "guard",
+      "label": "Wache Frost"
+    },
+    {
+      "id": "sc_supply_truck",
+      "routeId": "schnee_bribe",
+      "step": "s3",
+      "x": 42,
+      "y": 33,
+      "sprite": "truck",
+      "label": "Versorgungslaster"
+    },
+    {
+      "id": "sc_disguise",
+      "routeId": "schnee_gate",
+      "step": "s3",
+      "x": 35,
+      "y": 24,
+      "sprite": "locker",
+      "label": "Umkleidekabine"
+    },
+    {
+      "id": "sc_guard_cable",
+      "routeId": "schnee_gate",
+      "step": "s4",
+      "x": 48,
+      "y": 22,
+      "sprite": "guard",
+      "label": "Seilbahn-Wache"
+    },
+    {
+      "id": "sc_mountain_anchor",
+      "routeId": "schnee_mountain",
+      "step": "s4",
+      "x": 25,
+      "y": 29,
+      "sprite": "anchor",
+      "label": "Felsanker am Nordhang"
+    },
+    {
+      "id": "sc_mountain_exit",
+      "routeId": "schnee_mountain",
+      "step": "s5",
+      "x": 26,
+      "y": 32,
+      "sprite": "cliff",
+      "label": "Nordhang"
+    },
+    {
+      "id": "sc_vent",
+      "routeId": "schnee_vent",
+      "step": "s3",
+      "x": 21,
+      "y": 11,
+      "sprite": "vent",
+      "label": "Lüftungsgitter Baracke"
+    },
+    {
+      "id": "sc_vent_out",
+      "routeId": "schnee_vent",
+      "step": "s4",
+      "x": 21,
+      "y": 14,
+      "sprite": "vent",
+      "label": "Schachtausgang hinter der Baracke"
+    },
+    {
+      "id": "sc_gorge_anchor",
+      "routeId": "schnee_gorge",
+      "step": "s2",
+      "x": 34,
+      "y": 28,
+      "sprite": "anchor",
+      "label": "Schluchtanker"
+    },
+    {
+      "id": "sc_gorge_exit",
+      "routeId": "schnee_gorge",
+      "step": "s3",
+      "x": 35,
+      "y": 33,
+      "sprite": "cliff",
+      "label": "Schlucht"
+    }
+  ],
+  "routes": [
+    {
+      "id": "schnee_cable",
+      "title": "Mit der Seilbahngondel talwärts",
+      "tag": "Seilbahn",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "cable_token",
+          "text": "Seilbahn-Marke besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "cable_key",
+          "text": "Seilbahn-Schlüssel besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "sc_cable_control",
+          "text": "Steuerung überbrücken",
+          "duration": 3,
+          "noise": 3
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "sc_cable_car",
+          "text": "Mit der Gondel ins Tal fahren",
+          "duration": 3
+        }
+      ],
+      "desc": "Die Seilbahn fährt nur mit Marke und Schlüssel. Die Steuerung steht in der Station – und die Station ist nachts gesperrt.",
+      "ending": "Die Gondel schwebt über verschneite Tannen. Die Bergfestung wird klein, das Tal groß, und du fährst in die Freiheit."
+    },
+    {
+      "id": "schnee_avalanche",
+      "title": "Lawine als Ablenkung",
+      "tag": "Lawine",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "snow_goggles",
+          "text": "Schneebrille bauen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "avalanche_charge",
+          "text": "Lawinensprengsatz bauen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "sc_av_spot",
+          "text": "Lawinensprengsatz zünden",
+          "tool": "avalanche_charge",
+          "duration": 2,
+          "setFlag": "schnee_avalanche",
+          "flagTtl": 90
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "sc_snow_gate",
+          "text": "Im Schneechaos durch das Südtor",
+          "duration": 3,
+          "flag": "schnee_avalanche"
+        }
+      ],
+      "desc": "Über der Feste hängt ein Schneehang. Eine kontrollierte Sprengung reißt das Südtor auf – und alle Wachen zum Hang.",
+      "ending": "Ein Donnern, dann weiße Stille. Du steigst über die Lawine direkt durch das zerstörte Tor und in den Schneesturm hinaus."
+    },
+    {
+      "id": "schnee_snowmobile",
+      "title": "Snowmobil über die Eisfläche",
+      "tag": "Fahrzeug",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "hotwire_kit",
+          "text": "Heißverdrahtung bauen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "fuel",
+          "text": "Treibstoff besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "sc_snowmobile_ign",
+          "text": "Snowmobil überbrücken",
+          "duration": 2.5,
+          "noise": 5
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "sc_snowmobile",
+          "text": "Über die Eisfläche entkommen",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Auf der Eisfläche beim Hof steht ein Snowmobil. Mit Sprit und zwei Kabeln wird daraus eine Lawine aus Blech und Benzin.",
+      "ending": "Das Snowmobil schießt über das Glatteis, Schnee stiebt auf. Du rast den Berg hinunter, bevor die Wachen überhaupt die Tür erreichen."
+    },
+    {
+      "id": "schnee_bribe",
+      "title": "Bestechung & Versorgungslaster",
+      "tag": "Bestechung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "money",
+          "amount": 100,
+          "text": "100 $ Bestechungsgeld besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "sc_bribe",
+          "text": "Wache Frost bestechen",
+          "duration": 2
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "sc_supply_truck",
+          "text": "Auf dem Versorgungslaster mitfahren",
+          "duration": 3
+        }
+      ],
+      "desc": "Wache Frost friert immer. Für 100 $ und eine Geschichte über warme Stuben lässt er dich auf den Versorgungslaster.",
+      "ending": "Zwischen Wolldecken und Konservendosen rollt der Laster den Berg hinunter. Du steigst ab, als die Feste längst im Nebel verschwunden ist."
+    },
+    {
+      "id": "schnee_gate",
+      "title": "Als Wärter an die Seilbahn",
+      "tag": "Verkleidung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "uniform",
+          "text": "Wachenuniform besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "idcard",
+          "text": "Falschen Ausweis besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "sc_disguise",
+          "text": "Uniform anlegen",
+          "duration": 1.5
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "sc_guard_cable",
+          "text": "Die Seilbahn-Wache passieren und talwärts gehen",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Wer wie ein Wärter aussieht, darf zur Seilbahn. Wer zusätzlich einen Ausweis hat, wird nicht einmal gefragt.",
+      "ending": "Der Posten an der Seilbahn salutiert. Du salutierst zurück, so gut du kannst, und verschwindest im Treppenhaus bergab."
+    },
+    {
+      "id": "schnee_mountain",
+      "title": "Nordhang mit Seil & Eispickel",
+      "tag": "Bergsteigen",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "escape_rope",
+          "text": "Fluchtseil besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "ice_axe",
+          "text": "Eispickel besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "have",
+          "item": "winter_coat",
+          "text": "Wintermantel nähen"
+        },
+        {
+          "id": "s4",
+          "type": "use",
+          "obj": "sc_mountain_anchor",
+          "text": "Seil am Felsanker befestigen",
+          "tool": "ice_axe",
+          "duration": 3,
+          "noise": 3
+        },
+        {
+          "id": "s5",
+          "type": "exit",
+          "obj": "sc_mountain_exit",
+          "text": "Den Nordhang hinabsteigen",
+          "duration": 3
+        }
+      ],
+      "desc": "Der Nordhang ist steil, eisig und unbewacht. Mit Seil, Eispickel und Wintermantel wird er zu deiner privaten Abfahrt.",
+      "ending": "Der Wind heult, deine Finger sind taub, aber das Seil hält. Unten angekommen, drehst du dich um: Die Feste ist nur noch ein Schatten im Schnee."
+    },
+    {
+      "id": "schnee_vent",
+      "title": "Lüftungsschacht der Baracke",
+      "tag": "Lüftung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "screwdriver",
+          "text": "Schraubendreher besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "lighter",
+          "text": "Feuerzeug besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "sc_vent",
+          "text": "Lüftungsgitter lösen",
+          "tool": "screwdriver",
+          "duration": 2.5,
+          "noise": 3
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "sc_vent_out",
+          "text": "Durch den Schacht kriechen",
+          "duration": 3
+        }
+      ],
+      "desc": "Im Korridor der Baracke sitzt ein Lüftungsschacht. Er führt unter der Mauer hindurch auf die Rückseite – direkt in den Schnee.",
+      "ending": "Du kriechst durch eisige Blechrohre und fällst am Ende in eine Schneewehe. Kalt, nass – und frei."
+    },
+    {
+      "id": "schnee_gorge",
+      "title": "Durch die Gletscherschlucht",
+      "tag": "Schlucht",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "grappling_hook",
+          "text": "Enterhaken besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "sc_gorge_anchor",
+          "text": "Enterhaken an der Schlucht befestigen",
+          "duration": 2.5,
+          "noise": 2
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "sc_gorge_exit",
+          "text": "In die Schlucht hinabklettern",
+          "duration": 3
+        }
+      ],
+      "desc": "Hinter dem Hof gähnt eine Gletscherschlucht. Ein Enterhaken genügt, um aus dem Abgrund einen Fluchtweg zu machen.",
+      "ending": "Der Haken krallt sich in den Fels. Hand über Hand kletterst du hinab, bis die Schlucht dich schluckt und hinter der Feste wieder ausspuckt."
+    }
+  ],
+  "npcs": [
+    {
+      "npc": "general",
+      "x": 30,
+      "y": 22
+    },
+    {
+      "npc": "yuki",
+      "x": 14,
+      "y": 27
+    },
+    {
+      "npc": "sven",
+      "x": 41,
+      "y": 21
+    },
+    {
+      "npc": "koch_gulasch",
+      "x": 47,
+      "y": 7
+    },
+    {
+      "npc": "schwester_flocke",
+      "x": 27,
+      "y": 8
+    },
+    {
+      "npc": "bergfuehrer_bertl",
+      "x": 38,
+      "y": 6
+    },
+    {
+      "npc": "schach_selma",
+      "x": 25,
+      "y": 8
+    },
+    {
+      "npc": "komiker_kalle",
+      "x": 42,
+      "y": 9
+    },
+    {
+      "npc": "kuenstler_klara",
+      "x": 14,
+      "y": 11
+    },
+    {
+      "npc": "einzelgaenger_egon",
+      "x": 41,
+      "y": 13
+    },
+    {
+      "npc": "bandenmitglied_birte",
+      "x": 50,
+      "y": 17
+    },
+    {
+      "npc": "alter_hase_anton",
+      "x": 34,
+      "y": 20
+    },
+    {
+      "npc": "hubschrauberpilot_hektor",
+      "x": 41,
+      "y": 22,
+      "guard": true
+    },
+    {
+      "npc": "faul_fritz",
+      "x": 10,
+      "y": 24,
+      "guard": true
+    },
+    {
+      "npc": "nacht_nando",
+      "x": 27,
+      "y": 25,
+      "guard": true
+    },
+    {
+      "npc": "hof_hilda",
+      "x": 12,
+      "y": 27,
+      "guard": true
+    },
+    {
+      "npc": "bergwaechter_baldur",
+      "x": 14,
+      "y": 29,
+      "guard": true
+    },
+    {
+      "npc": "seilbahn_steffi",
+      "x": 18,
+      "y": 31
+    }
+  ],
+  "guards": [
+    {
+      "npc": "wache_frost",
+      "route": [
+        {
+          "x": 13,
+          "y": 21
+        },
+        {
+          "x": 23,
+          "y": 27
+        },
+        {
+          "x": 30,
+          "y": 27
+        },
+        {
+          "x": 34,
+          "y": 22
+        },
+        {
+          "x": 30,
+          "y": 18
+        },
+        {
+          "x": 23,
+          "y": 21
+        }
+      ]
+    },
+    {
+      "npc": "wache_lawine",
+      "route": [
+        {
+          "x": 35,
+          "y": 21
+        },
+        {
+          "x": 35,
+          "y": 27
+        },
+        {
+          "x": 40,
+          "y": 28
+        },
+        {
+          "x": 44,
+          "y": 28
+        },
+        {
+          "x": 48,
+          "y": 28
+        }
+      ]
+    }
+  ],
+  "spawn": {
+    "x": 6,
+    "y": 6
+  },
+  "appell": {
+    "x": 30,
+    "y": 24
+  },
+  "playerBed": {
+    "x": 5,
+    "y": 5
+  },
+  "playerDesk": {
+    "x": 6,
+    "y": 7
+  },
+  "cell": {
+    "x": 5,
+    "y": 5,
+    "w": 3,
+    "h": 4
+  },
+  "decorSpots": {
+    "poster": {
+      "x": 6,
+      "y": 4
+    },
+    "flag": {
+      "x": 5,
+      "y": 4
+    },
+    "rug": {
+      "x": 6,
+      "y": 8
+    },
+    "plant": {
+      "x": 7,
+      "y": 8
+    },
+    "desk": {
+      "x": 6,
+      "y": 7
+    }
+  },
+  "schedule": [
+    {
+      "start": 360,
+      "end": 420,
+      "label": "Wecken",
+      "type": "wake",
+      "time": "06:00"
+    },
+    {
+      "start": 420,
+      "end": 480,
+      "label": "Frühstück",
+      "type": "meal",
+      "time": "07:00"
+    },
+    {
+      "start": 480,
+      "end": 540,
+      "label": "Appell",
+      "type": "rollcall",
+      "time": "08:00"
+    },
+    {
+      "start": 540,
+      "end": 720,
+      "label": "Arbeitszeit",
+      "type": "work",
+      "time": "09:00"
+    },
+    {
+      "start": 720,
+      "end": 780,
+      "label": "Mittagessen",
+      "type": "meal",
+      "time": "12:00"
+    },
+    {
+      "start": 780,
+      "end": 900,
+      "label": "Hofgang",
+      "type": "yard",
+      "time": "13:00"
+    },
+    {
+      "start": 900,
+      "end": 960,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "15:00"
+    },
+    {
+      "start": 960,
+      "end": 1020,
+      "label": "Duschen",
+      "type": "shower",
+      "time": "16:00"
+    },
+    {
+      "start": 1020,
+      "end": 1080,
+      "label": "Zellenkontrolle",
+      "type": "search",
+      "time": "17:00"
+    },
+    {
+      "start": 1080,
+      "end": 1140,
+      "label": "Abendessen",
+      "type": "meal",
+      "time": "18:00"
+    },
+    {
+      "start": 1140,
+      "end": 1320,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "19:00"
+    },
+    {
+      "start": 1320,
+      "end": 360,
+      "label": "Nachtruhe",
+      "type": "night",
+      "time": "22:00"
+    }
+  ],
+  "maxGuards": 5
+}

@@ -1,0 +1,760 @@
+{
+  "version": 1,
+  "note": "66 Achievements mit Icon, Beschreibung, Seltenheit, Fortschritt und Kontospeicherung.",
+  "rarities": [
+    "common",
+    "uncommon",
+    "rare",
+    "epic",
+    "legendary"
+  ],
+  "achievements": [
+    {
+      "id": "escape_first",
+      "title": "Erste Flucht",
+      "desc": "Entkomme zum ersten Mal aus einem Gefängnis.",
+      "icon": "ach_escape",
+      "category": "Flucht",
+      "rarity": "common",
+      "metric": "totalEscapes",
+      "goal": 1
+    },
+    {
+      "id": "escape_no_violence",
+      "title": "Flucht ohne Gewalt",
+      "desc": "Entkomme, ohne in dieser Flucht jemanden anzugreifen.",
+      "icon": "ach_peace",
+      "category": "Flucht",
+      "rarity": "rare",
+      "metric": "counters.escapesNoViolence",
+      "goal": 1
+    },
+    {
+      "id": "escape_under_5_days",
+      "title": "Flucht in unter 5 Tagen",
+      "desc": "Entkomme spätestens an Tag 4.",
+      "icon": "ach_fast",
+      "category": "Flucht",
+      "rarity": "rare",
+      "metric": "counters.escapesFast",
+      "goal": 1
+    },
+    {
+      "id": "escape_all_maps",
+      "title": "Fünf Gefängnisse, fünf Fluchten",
+      "desc": "Entkomme aus allen fünf Gefängnissen mindestens einmal.",
+      "icon": "ach_maps",
+      "category": "Flucht",
+      "rarity": "legendary",
+      "metric": "mapsEscaped",
+      "goal": 5
+    },
+    {
+      "id": "escape_all_routes_map",
+      "title": "Acht Wege hinaus",
+      "desc": "Schließe alle 8 Fluchtwege einer Karte ab.",
+      "icon": "ach_routes",
+      "category": "Flucht",
+      "rarity": "epic",
+      "metric": "maxEscapedInMap",
+      "goal": 8
+    },
+    {
+      "id": "escape_guard_uniform",
+      "title": "Als Wache verkleidet",
+      "desc": "Entkomme in Wachenuniform.",
+      "icon": "ach_uniform",
+      "category": "Flucht",
+      "rarity": "rare",
+      "metric": "counters.escapesGuardUniform",
+      "goal": 1
+    },
+    {
+      "id": "escape_laundry_cart",
+      "title": "Flucht im Wäschewagen",
+      "desc": "Entkomme über den Wäschewagen.",
+      "icon": "ach_laundry",
+      "category": "Flucht",
+      "rarity": "uncommon",
+      "metric": "counters.escapesLaundry",
+      "goal": 1
+    },
+    {
+      "id": "escape_no_heat",
+      "title": "Kalte Füße, kühler Kopf",
+      "desc": "Entkomme mit weniger als 20 Heat.",
+      "icon": "ach_cool",
+      "category": "Flucht",
+      "rarity": "uncommon",
+      "metric": "counters.escapesLowHeat",
+      "goal": 1
+    },
+    {
+      "id": "prison_clean_7_days",
+      "title": "7 Tage ohne Heat",
+      "desc": "Überstehe 7 Tage in Folge mit weniger als 5 Heat.",
+      "icon": "ach_clean",
+      "category": "Gefängnisalltag",
+      "rarity": "rare",
+      "metric": "counters.cleanDays",
+      "goal": 7
+    },
+    {
+      "id": "prison_rollcalls",
+      "title": "Immer pünktlich",
+      "desc": "Nimm an 10 Appellen teil.",
+      "icon": "ach_rollcall",
+      "category": "Gefängnisalltag",
+      "rarity": "uncommon",
+      "metric": "counters.rollcalls",
+      "goal": 10
+    },
+    {
+      "id": "prison_meals_100",
+      "title": "Hundert Mahlzeiten",
+      "desc": "Iss 100 Mahlzeiten in der Kantine.",
+      "icon": "ach_meal",
+      "category": "Gefängnisalltag",
+      "rarity": "epic",
+      "metric": "counters.meals",
+      "goal": 100
+    },
+    {
+      "id": "prison_training_50",
+      "title": "Fünfzig Trainingseinheiten",
+      "desc": "Trainiere 50 Mal an Geräten oder Büchern.",
+      "icon": "ach_train",
+      "category": "Gefängnisalltag",
+      "rarity": "epic",
+      "metric": "counters.trainings",
+      "goal": 50
+    },
+    {
+      "id": "prison_cell_decorated",
+      "title": "Zelle komplett eingerichtet",
+      "desc": "Richte alle fünf Deko-Plätze deiner Zelle ein.",
+      "icon": "ach_decor",
+      "category": "Gefängnisalltag",
+      "rarity": "uncommon",
+      "metric": "decorCount",
+      "goal": 5
+    },
+    {
+      "id": "prison_work_10",
+      "title": "Fleißige Hände",
+      "desc": "Arbeite 10 Schichten.",
+      "icon": "ach_work",
+      "category": "Gefängnisalltag",
+      "rarity": "uncommon",
+      "metric": "counters.workShifts",
+      "goal": 10
+    },
+    {
+      "id": "prison_shower_10",
+      "title": "Sauberer Ruf",
+      "desc": "Dusche dich 10 Mal.",
+      "icon": "ach_shower",
+      "category": "Gefängnisalltag",
+      "rarity": "common",
+      "metric": "counters.showers",
+      "goal": 10
+    },
+    {
+      "id": "prison_survive_30",
+      "title": "Alter Hase",
+      "desc": "Überstehe 30 Tage im Gefängnis.",
+      "icon": "ach_calendar",
+      "category": "Gefängnisalltag",
+      "rarity": "rare",
+      "metric": "maxDay",
+      "goal": 30
+    },
+    {
+      "id": "prison_search_25",
+      "title": "Gründlicher Sucher",
+      "desc": "Durchsuche 25 Möbelstücke.",
+      "icon": "ach_search",
+      "category": "Gefängnisalltag",
+      "rarity": "common",
+      "metric": "counters.searches",
+      "goal": 25
+    },
+    {
+      "id": "prison_work_first",
+      "title": "Erste Schicht",
+      "desc": "Arbeite deine erste Schicht.",
+      "icon": "ach_hammer",
+      "category": "Gefängnisalltag",
+      "rarity": "common",
+      "metric": "counters.workShifts",
+      "goal": 1
+    },
+    {
+      "id": "prison_rollcall_first",
+      "title": "Antreten!",
+      "desc": "Nimm an deinem ersten Appell teil.",
+      "icon": "ach_flag",
+      "category": "Gefängnisalltag",
+      "rarity": "common",
+      "metric": "counters.rollcalls",
+      "goal": 1
+    },
+    {
+      "id": "prison_sleep_10",
+      "title": "Ausgeschlafen",
+      "desc": "Schlafe 10 Nächte in deiner Zelle.",
+      "icon": "ach_sleep",
+      "category": "Gefängnisalltag",
+      "rarity": "common",
+      "metric": "counters.sleeps",
+      "goal": 10
+    },
+    {
+      "id": "craft_recipes_10",
+      "title": "Erste Rezepte",
+      "desc": "Stelle 10 verschiedene Rezepte her.",
+      "icon": "ach_craft",
+      "category": "Crafting",
+      "rarity": "common",
+      "metric": "uniqueRecipes",
+      "goal": 10
+    },
+    {
+      "id": "craft_recipes_30",
+      "title": "Werkstattprofi",
+      "desc": "Stelle 30 verschiedene Rezepte her.",
+      "icon": "ach_craft2",
+      "category": "Crafting",
+      "rarity": "rare",
+      "metric": "uniqueRecipes",
+      "goal": 30
+    },
+    {
+      "id": "craft_recipes_60",
+      "title": "Meister der Werkstatt",
+      "desc": "Stelle 60 verschiedene Rezepte her.",
+      "icon": "ach_craft3",
+      "category": "Crafting",
+      "rarity": "epic",
+      "metric": "uniqueRecipes",
+      "goal": 60
+    },
+    {
+      "id": "craft_items_100",
+      "title": "Hundert gebaut",
+      "desc": "Stelle insgesamt 100 Gegenstände her.",
+      "icon": "ach_anvil",
+      "category": "Crafting",
+      "rarity": "epic",
+      "metric": "counters.craftedTotal",
+      "goal": 100
+    },
+    {
+      "id": "craft_smuggler_master",
+      "title": "Meisterschmuggler",
+      "desc": "Verstecke 50 illegale Gegenstände unentdeckt.",
+      "icon": "ach_smuggler",
+      "category": "Crafting",
+      "rarity": "legendary",
+      "metric": "counters.illegalSmuggled",
+      "goal": 50
+    },
+    {
+      "id": "craft_tools_10",
+      "title": "Werkzeugkiste",
+      "desc": "Stelle 10 Werkzeuge her.",
+      "icon": "ach_tools",
+      "category": "Crafting",
+      "rarity": "uncommon",
+      "metric": "counters.craftedTools",
+      "goal": 10
+    },
+    {
+      "id": "craft_weapons_5",
+      "title": "Bewaffnet",
+      "desc": "Stelle 5 Waffen her.",
+      "icon": "ach_weapon",
+      "category": "Crafting",
+      "rarity": "uncommon",
+      "metric": "counters.craftedWeapons",
+      "goal": 5
+    },
+    {
+      "id": "craft_electronics_5",
+      "title": "Elektronikbastler",
+      "desc": "Stelle 5 Elektronik-Gegenstände her.",
+      "icon": "ach_chip",
+      "category": "Crafting",
+      "rarity": "uncommon",
+      "metric": "counters.craftedElectronics",
+      "goal": 5
+    },
+    {
+      "id": "craft_food_20",
+      "title": "Kantinenkonkurrenz",
+      "desc": "Stelle 10 Essens- oder Medizinrezepte her.",
+      "icon": "ach_cook",
+      "category": "Crafting",
+      "rarity": "uncommon",
+      "metric": "counters.craftedFood",
+      "goal": 10
+    },
+    {
+      "id": "craft_decor_5",
+      "title": "Zellenarchitekt",
+      "desc": "Stelle 5 Dekorationsgegenstände her.",
+      "icon": "ach_paint",
+      "category": "Crafting",
+      "rarity": "common",
+      "metric": "counters.craftedDecor",
+      "goal": 5
+    },
+    {
+      "id": "social_all_npcs",
+      "title": "Mit allen gesprochen",
+      "desc": "Sprich mit allen 100 benannten NPCs.",
+      "icon": "ach_people",
+      "category": "Soziales",
+      "rarity": "legendary",
+      "metric": "metNpcs",
+      "goal": 100
+    },
+    {
+      "id": "social_quests_20",
+      "title": "Zwanzig Aufträge",
+      "desc": "Erfülle 20 Aufträge.",
+      "icon": "ach_quest",
+      "category": "Soziales",
+      "rarity": "rare",
+      "metric": "counters.questsCompleted",
+      "goal": 20
+    },
+    {
+      "id": "social_gang_friend",
+      "title": "Freund der Banden",
+      "desc": "Erreiche bei einer Bande mindestens 50 Ruf.",
+      "icon": "ach_gang",
+      "category": "Soziales",
+      "rarity": "rare",
+      "metric": "maxGangRep",
+      "goal": 50
+    },
+    {
+      "id": "social_guard_darling",
+      "title": "Liebling der Wachen",
+      "desc": "Erreiche bei den Wachen mindestens 50 Ruf.",
+      "icon": "ach_guard",
+      "category": "Soziales",
+      "rarity": "rare",
+      "metric": "repWachen",
+      "goal": 50
+    },
+    {
+      "id": "social_spy_exposed",
+      "title": "Spitzel enttarnt",
+      "desc": "Enttarne Spitzel Ede mit einem ungesehenen Angriff.",
+      "icon": "ach_spy",
+      "category": "Soziales",
+      "rarity": "uncommon",
+      "metric": "counters.spyExposed",
+      "goal": 1
+    },
+    {
+      "id": "social_barter_10",
+      "title": "Handelspartner",
+      "desc": "Tausche 10 Mal mit NPCs.",
+      "icon": "ach_trade",
+      "category": "Soziales",
+      "rarity": "common",
+      "metric": "counters.barters",
+      "goal": 10
+    },
+    {
+      "id": "social_bribe_3",
+      "title": "Offene Hände",
+      "desc": "Bestich 3 Wachen.",
+      "icon": "ach_bribe",
+      "category": "Soziales",
+      "rarity": "uncommon",
+      "metric": "counters.bribes",
+      "goal": 3
+    },
+    {
+      "id": "social_steal_5",
+      "title": "Leichte Finger",
+      "desc": "Bestehle 5 NPCs erfolgreich.",
+      "icon": "ach_steal",
+      "category": "Soziales",
+      "rarity": "uncommon",
+      "metric": "counters.steals",
+      "goal": 5
+    },
+    {
+      "id": "social_talk_50",
+      "title": "Gesprächig",
+      "desc": "Führe 50 Dialoge mit NPCs.",
+      "icon": "ach_chat",
+      "category": "Soziales",
+      "rarity": "common",
+      "metric": "counters.dialogues",
+      "goal": 50
+    },
+    {
+      "id": "social_rumors_10",
+      "title": "Gerüchteküche",
+      "desc": "Höre dir 10 Gerüchte an.",
+      "icon": "ach_rumor",
+      "category": "Soziales",
+      "rarity": "common",
+      "metric": "counters.rumorsHeard",
+      "goal": 10
+    },
+    {
+      "id": "humor_caught_naked",
+      "title": "Nackt erwischt",
+      "desc": "Werde beim Duschen von einer Wache überrascht.",
+      "icon": "ach_naked",
+      "category": "Humor & Geheim",
+      "rarity": "rare",
+      "metric": "counters.caughtNaked",
+      "goal": 1,
+      "secret": true
+    },
+    {
+      "id": "humor_solitary_10",
+      "title": "Stammgast in Einzelhaft",
+      "desc": "Lande 10 Mal in Einzelhaft.",
+      "icon": "ach_solitary",
+      "category": "Humor & Geheim",
+      "rarity": "epic",
+      "metric": "counters.solitary",
+      "goal": 10,
+      "secret": true
+    },
+    {
+      "id": "humor_meal_refused",
+      "title": "Kantinenessen verweigert",
+      "desc": "Lehne eine Mahlzeit in der Kantine ab.",
+      "icon": "ach_refuse",
+      "category": "Humor & Geheim",
+      "rarity": "common",
+      "metric": "counters.mealsRefused",
+      "goal": 1,
+      "secret": true
+    },
+    {
+      "id": "humor_soap_sock",
+      "title": "Seifensocken-Sieger",
+      "desc": "Besiege eine Wache mit der Socke mit Seife.",
+      "icon": "ach_sock",
+      "category": "Humor & Geheim",
+      "rarity": "rare",
+      "metric": "counters.soapSockWins",
+      "goal": 1,
+      "secret": true
+    },
+    {
+      "id": "humor_guard_cap",
+      "title": "Mützendieb",
+      "desc": "Stiehl die Dienstmütze einer Wache.",
+      "icon": "ach_cap",
+      "category": "Humor & Geheim",
+      "rarity": "uncommon",
+      "metric": "counters.capsStolen",
+      "goal": 1,
+      "secret": true
+    },
+    {
+      "id": "humor_radio_song",
+      "title": "Radio-DJ",
+      "desc": "Höre 10 Radio-Durchsagen.",
+      "icon": "ach_radio",
+      "category": "Humor & Geheim",
+      "rarity": "common",
+      "metric": "counters.radioHeard",
+      "goal": 10
+    },
+    {
+      "id": "humor_newspaper",
+      "title": "Zeitungsleser",
+      "desc": "Lies 5 Zeitungen.",
+      "icon": "ach_news",
+      "category": "Humor & Geheim",
+      "rarity": "common",
+      "metric": "counters.newspapersRead",
+      "goal": 5
+    },
+    {
+      "id": "humor_notes",
+      "title": "Zettelsammler",
+      "desc": "Lies 10 Wandzettel.",
+      "icon": "ach_note",
+      "category": "Humor & Geheim",
+      "rarity": "uncommon",
+      "metric": "counters.notesRead",
+      "goal": 10
+    },
+    {
+      "id": "humor_dance",
+      "title": "Hofparty",
+      "desc": "Lass dreimal das Gefängnisradio laufen – die Party kommt von allein.",
+      "icon": "ach_party",
+      "category": "Humor & Geheim",
+      "rarity": "common",
+      "metric": "counters.hofParties",
+      "goal": 3,
+      "secret": true
+    },
+    {
+      "id": "humor_snitch",
+      "title": "Petzen verboten",
+      "desc": "Melde drei Geheimnisse an die Wachen.",
+      "icon": "ach_snitch",
+      "category": "Humor & Geheim",
+      "rarity": "uncommon",
+      "metric": "counters.snitched",
+      "goal": 3,
+      "secret": true
+    },
+    {
+      "id": "explore_all_maps",
+      "title": "Fünf Anstalten gesehen",
+      "desc": "Besuche alle fünf Gefängnisse.",
+      "icon": "ach_compass",
+      "category": "Erkundung",
+      "rarity": "rare",
+      "metric": "visitedMaps",
+      "goal": 5
+    },
+    {
+      "id": "explore_rooms_20",
+      "title": "Kartograf",
+      "desc": "Entdecke 20 Räume.",
+      "icon": "ach_map",
+      "category": "Erkundung",
+      "rarity": "uncommon",
+      "metric": "roomsDiscovered",
+      "goal": 20
+    },
+    {
+      "id": "explore_rooms_50",
+      "title": "Ortskenner",
+      "desc": "Entdecke 30 Räume.",
+      "icon": "ach_map2",
+      "category": "Erkundung",
+      "rarity": "epic",
+      "metric": "roomsDiscovered",
+      "goal": 30
+    },
+    {
+      "id": "explore_notes_5",
+      "title": "Spurensucher",
+      "desc": "Lies 5 Wandzettel.",
+      "icon": "ach_note2",
+      "category": "Erkundung",
+      "rarity": "common",
+      "metric": "counters.notesRead",
+      "goal": 5
+    },
+    {
+      "id": "explore_weather",
+      "title": "Wetterfest",
+      "desc": "Erlebe Regen, Schnee, Sandsturm und Nebel.",
+      "icon": "ach_weather",
+      "category": "Erkundung",
+      "rarity": "uncommon",
+      "metric": "weatherTypes",
+      "goal": 4
+    },
+    {
+      "id": "explore_water",
+      "title": "Am Wasser gebaut",
+      "desc": "Besuche die Insel Totenklippe.",
+      "icon": "ach_water",
+      "category": "Erkundung",
+      "rarity": "common",
+      "metric": "counters.visitedInsel",
+      "goal": 1
+    },
+    {
+      "id": "explore_snow",
+      "title": "Frostbeule",
+      "desc": "Besuche die Bergfestung im Schnee.",
+      "icon": "ach_snow",
+      "category": "Erkundung",
+      "rarity": "common",
+      "metric": "counters.visitedSchnee",
+      "goal": 1
+    },
+    {
+      "id": "explore_desert",
+      "title": "Wüstenläufer",
+      "desc": "Besuche die Festung Sandsturm.",
+      "icon": "ach_desert",
+      "category": "Erkundung",
+      "rarity": "common",
+      "metric": "counters.visitedWueste",
+      "goal": 1
+    },
+    {
+      "id": "combat_first_ko",
+      "title": "Erste Runde",
+      "desc": "Schlage einen NPC bewusstlos.",
+      "icon": "ach_fist",
+      "category": "Kampf & Risiko",
+      "rarity": "common",
+      "metric": "counters.knockouts",
+      "goal": 1
+    },
+    {
+      "id": "combat_guard_ko",
+      "title": "Wache außer Gefecht",
+      "desc": "Besiege eine Wache im Nahkampf.",
+      "icon": "ach_guard_ko",
+      "category": "Kampf & Risiko",
+      "rarity": "rare",
+      "metric": "counters.guardKnockouts",
+      "goal": 1
+    },
+    {
+      "id": "combat_10_ko",
+      "title": "Harter Hund",
+      "desc": "Besiege 10 Gegner.",
+      "icon": "ach_fight10",
+      "category": "Kampf & Risiko",
+      "rarity": "uncommon",
+      "metric": "counters.knockouts",
+      "goal": 10
+    },
+    {
+      "id": "combat_escape_chase",
+      "title": "Entwischt",
+      "desc": "Entkomme einer Verfolgung durch eine Wache.",
+      "icon": "ach_run",
+      "category": "Kampf & Risiko",
+      "rarity": "uncommon",
+      "metric": "counters.escapedChases",
+      "goal": 1
+    },
+    {
+      "id": "combat_heat_100",
+      "title": "Am Limit",
+      "desc": "Erreiche 100 Heat und überlebe.",
+      "icon": "ach_heat",
+      "category": "Kampf & Risiko",
+      "rarity": "rare",
+      "metric": "counters.maxHeatReached",
+      "goal": 1
+    },
+    {
+      "id": "combat_solitary_first",
+      "title": "Erste Einzelhaft",
+      "desc": "Lande zum ersten Mal in Einzelhaft.",
+      "icon": "ach_jail",
+      "category": "Kampf & Risiko",
+      "rarity": "common",
+      "metric": "counters.solitary",
+      "goal": 1
+    },
+    {
+      "id": "combat_contraband",
+      "title": "Beschlagnahmt",
+      "desc": "Lass dir bei einer Kontrolle Schmuggelware abnehmen.",
+      "icon": "ach_confiscate",
+      "category": "Kampf & Risiko",
+      "rarity": "common",
+      "metric": "counters.confiscations",
+      "goal": 1
+    },
+    {
+      "id": "combat_transfer",
+      "title": "Verlegt",
+      "desc": "Werde als Strafe auf eine Hochsicherheits-Map verlegt.",
+      "icon": "ach_transfer",
+      "category": "Kampf & Risiko",
+      "rarity": "rare",
+      "metric": "counters.transfers",
+      "goal": 1
+    },
+    {
+      "id": "collect_money_1000",
+      "title": "Tausend Dollar",
+      "desc": "Verdiene insgesamt 1000 $.",
+      "icon": "ach_money",
+      "category": "Sammeln",
+      "rarity": "rare",
+      "metric": "counters.moneyEarned",
+      "goal": 1000
+    },
+    {
+      "id": "collect_items_50",
+      "title": "Sammler",
+      "desc": "Besitze 50 verschiedene Gegenstände.",
+      "icon": "ach_box",
+      "category": "Sammeln",
+      "rarity": "uncommon",
+      "metric": "uniqueItemsSeen",
+      "goal": 50
+    },
+    {
+      "id": "collect_illegal_10",
+      "title": "Schmuggelware",
+      "desc": "Besitze 10 verschiedene illegale Gegenstände.",
+      "icon": "ach_illegal",
+      "category": "Sammeln",
+      "rarity": "uncommon",
+      "metric": "uniqueIllegalSeen",
+      "goal": 10
+    },
+    {
+      "id": "collect_legal_30",
+      "title": "Braver Bürger",
+      "desc": "Besitze 30 verschiedene legale Gegenstände.",
+      "icon": "ach_legal",
+      "category": "Sammeln",
+      "rarity": "common",
+      "metric": "uniqueLegalSeen",
+      "goal": 30
+    },
+    {
+      "id": "collect_recipes_100",
+      "title": "Rezeptbuch",
+      "desc": "Entdecke 100 Rezepte.",
+      "icon": "ach_book",
+      "category": "Sammeln",
+      "rarity": "epic",
+      "metric": "uniqueRecipes",
+      "goal": 100
+    },
+    {
+      "id": "collect_decor_10",
+      "title": "Innenarchitekt",
+      "desc": "Besitze 10 verschiedene Deko-Gegenstände.",
+      "icon": "ach_lamp",
+      "category": "Sammeln",
+      "rarity": "uncommon",
+      "metric": "uniqueDecorSeen",
+      "goal": 10
+    },
+    {
+      "id": "collect_weapons_5",
+      "title": "Waffensammlung",
+      "desc": "Besitze 5 verschiedene Waffen.",
+      "icon": "ach_arsenal",
+      "category": "Sammeln",
+      "rarity": "uncommon",
+      "metric": "uniqueWeaponsSeen",
+      "goal": 5
+    },
+    {
+      "id": "collect_escape_10",
+      "title": "Fluchtgepäck",
+      "desc": "Besitze 10 verschiedene Fluchtmittel.",
+      "icon": "ach_bag",
+      "category": "Sammeln",
+      "rarity": "rare",
+      "metric": "uniqueEscapeSeen",
+      "goal": 10
+    }
+  ]
+}

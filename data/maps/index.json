@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "order": [
+    "stadt",
+    "hochsicherheit",
+    "insel",
+    "wueste",
+    "schnee"
+  ],
+  "maps": [
+    {
+      "id": "stadt",
+      "name": "STADTGEFÄNGNIS GRAUSTEIN",
+      "short": "Stadtgefängnis · Einsteiger",
+      "difficulty": 1,
+      "blurb": "Ein alter roter Backsteinbau mitten in der Stadt. Zellenblock, Kantine, Waschraum, Werkstatt und ein Hof mit Blick auf die Mauer. Drei gelangweilte Wachen, acht sehr unterschiedliche Ideen.",
+      "insight": "Der Boden im Waschraum ist weich. Und der Kiosk verkauft fast alles, was man zum Graben braucht.",
+      "routes": 8
+    },
+    {
+      "id": "hochsicherheit",
+      "name": "ZITADELLE EISENKLAMM",
+      "short": "Hochsicherheitsgefängnis · Schwer",
+      "difficulty": 3,
+      "blurb": "Stahlbeton, Laserschranken, Kameras und fünf Wachen. Hier gibt es keine Zufälle – nur Pläne. Die Sicherheitszentrale und die Direktion sind rund um die Uhr gesperrt.",
+      "insight": "Die Sicherheitszentrale ist gesperrt, aber nicht unzugänglich. Der Professor hat eine Meinung zu Lasern.",
+      "routes": 8
+    },
+    {
+      "id": "insel",
+      "name": "INSEL TOTENKLIPPE",
+      "short": "Insel-Gefängnis · Mittel",
+      "difficulty": 2,
+      "blurb": "Eine grüne Insel inmitten von Meer und Klippen. Baracke, Strandkantine, Bootswerft, ein Steg und zwei Wachen, die das Wasser mehr fürchten als dich. Boote, Klippen, Kanäle – der Weg hinaus ist nass.",
+      "insight": "Am Steg liegen Boote. In der Bootswerft liegen die Mittel, sie flottzumachen.",
+      "routes": 8
+    },
+    {
+      "id": "wueste",
+      "name": "FESTUNG SANDSTURM",
+      "short": "Wüstengefängnis · Mittel",
+      "difficulty": 2,
+      "blurb": "Eine Festung aus Sandstein in der Wüste. Zellenblock, Kantine, Fahrzeughalle, Stollen und eine Oase mit Palmen. Zwei Wachen, viel Sand und Gelegenheiten, die mit dem Wind kommen.",
+      "insight": "Die Fahrzeughalle ist nachts gesperrt. Carlos weiß, wie man Motoren weckt – oder du baust den Verteiler selbst.",
+      "routes": 8
+    },
+    {
+      "id": "schnee",
+      "name": "BERGFESTUNG WEISSES SCHWEIGEN",
+      "short": "Schnee-Bergfestung · Schwer",
+      "difficulty": 3,
+      "blurb": "Eine graue Festung hoch über dem Tal. Baracke, Kantine, Sanitätsstube, Werkstatt und eine Seilbahnstation, die nachts dichtmacht. Zwei Wachen, beißende Kälte und Schnee, der deine Spuren verweht.",
+      "insight": "Die Seilbahnstation ist nachts gesperrt. Sven kennt den Dienstplan – und die Wache an der Gondel trinkt gern heißen Tee.",
+      "routes": 8
+    }
+  ]
+}

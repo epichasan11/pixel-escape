@@ -1,0 +1,1294 @@
+{
+  "version": 1,
+  "id": "wueste",
+  "name": "FESTUNG SANDSTURM",
+  "short": "Wüstengefängnis · Mittel",
+  "difficulty": 2,
+  "theme": "wueste",
+  "blurb": "Eine Festung aus Sandstein in der Wüste. Zellenblock, Kantine, Fahrzeughalle, Stollen und eine Oase mit Palmen. Zwei Wachen, viel Sand und Gelegenheiten, die mit dem Wind kommen.",
+  "insight": "Die Fahrzeughalle ist nachts gesperrt. Carlos weiß, wie man Motoren weckt – oder du baust den Verteiler selbst.",
+  "w": 56,
+  "h": 36,
+  "tileLegend": {
+    ".": "void",
+    "g": "grass",
+    "r": "road",
+    "c": "concrete",
+    "t": "tarmac",
+    "d": "dirt",
+    "s": "sand",
+    "n": "snow",
+    "i": "ice",
+    "w": "wood",
+    "W": "water",
+    "b": "brick",
+    "x": "wall",
+    "f": "fence",
+    "B": "bars",
+    "D": "door",
+    "k": "weak",
+    "C": "cliff",
+    "S": "stone",
+    "M": "metal",
+    "F": "fliesen",
+    "G": "gravel"
+  },
+  "tiles": [
+    "........................................................",
+    ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    ".xssssssssssssssssssssssssssssssssssssssssssssssssssssx.",
+    ".xssssssssssssssssssssssssssssssssssssssssssssssssssssx.",
+    ".xssbbbbbbbbbbbbbbbbbbbsbbbbbbbbbsbbbbbbbbbbbbbbbbbbbsx.",
+    ".xssbdddxdddxdddxdddxdbsbFFFFFFFbsbFFFFFFFFFFFFFFFFFbsx.",
+    ".xssbdddxdddxdddxdddxdbsbFFFFFFFbsbFFFFFFFFFFFFFFFFFbsx.",
+    ".xssbdddxdddxdddxdddxdbsbFFFFFFFbsbFFFFFFFFFFFFFFFFFbsx.",
+    ".xssbdddxdddxdddxdddxdbsbFFFFFFFbsDFFFFFFFFFFFFFFFFFbsx.",
+    ".xssbdddddddddddddddddDsbFFFFFFFbsbFFFFFFFFFFFFFFFFFbsx.",
+    ".xssbdddddddddddddddddbsbFFFFFFFbsbFFFFFFFFFFFFFFFFFbsx.",
+    ".xssbdddddddddddddddddbsbbbbDbbbbsbFFFFFFFFFFFFFFFFFbsx.",
+    ".xssbdddddddddddddddddbsssssssssssbFFFFFFFFFFFFFFFFFbsx.",
+    ".xssbbbbbbbbbDbbbbbbbbbsssssssssssbbbbbbbbbDbbbbbbbbbsx.",
+    ".xsssssssssssdsssssssssdddddddddddssssssssssssssssssssx.",
+    ".xsssssssssssdsssssssssdddddddddddssssssssssssssssssssx.",
+    ".xsssssssssssdsssssssssdddddddddddssbbbbbbbbbbbbbbbbbsx.",
+    ".xsssssssssssdsssssssssdddddddddddssbMMMMMMMMMMMMMMMbsx.",
+    ".xsssssssssssdsssssssssdddddddddddssbMMMMMMMMMMMMMMMbsx.",
+    ".xsssssssssssdsssssssssdddddddddddssbMMMMMMMMMMMMMMMbsx.",
+    ".xsssssssssssdsssssssssdddddddddddssbMMMMMMMMMMMMMMMbsx.",
+    ".xsssssssssssdsssssssssdddddddddddssDMMMMMMMMMMMMMMMbsx.",
+    ".xssbbbbbbbbbDbbbbbbbbbdddddddddddssbMMMMMMMMMMMMMMMbsx.",
+    ".xssbdddddddddddddddddbdddddddddddssbMMMMMMMMMMMMMMMbsx.",
+    ".xssbdddddddddddddddddbdddddddddddssbMMMMMMMMMMMMMMMbsx.",
+    ".xssbdddddddddddddddddbdddddddddddssbMMMMMMMMMMMMMMMbsx.",
+    ".xssbdddddddddddddddddDdddddddddddssbbbbbbbbDbbbbbbbbsx.",
+    ".xssbdddddddddddddddddbdddddddWWddssssssssssssssssssssx.",
+    ".xssbdddddddddddddddddbdddddddWWddssssssssssssssssssssx.",
+    ".xssbdddddddddddddddddbdddddddddddssssssssssssssssssssx.",
+    ".xssbdddddddddddddddddbdddddddddddssssssssssssssssssssx.",
+    ".xssbbbbbbbbbbbbbbbbbbbsssssssssssssssssssssssssssssssx.",
+    ".xssssssssssssssssssssssssssssssssssssssssssssssssssssx.",
+    ".xssssssssssssssssssssssssssssssssssssssssssssssssssssx.",
+    ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    "........................................................"
+  ],
+  "rooms": [
+    {
+      "id": "zelle",
+      "name": "Zellenblock",
+      "x": 4,
+      "y": 4,
+      "w": 19,
+      "h": 10,
+      "type": "cell"
+    },
+    {
+      "id": "kranken",
+      "name": "Krankenstation",
+      "x": 24,
+      "y": 4,
+      "w": 9,
+      "h": 8,
+      "type": "med"
+    },
+    {
+      "id": "kantine",
+      "name": "Kantine",
+      "x": 34,
+      "y": 4,
+      "w": 19,
+      "h": 10,
+      "type": "food"
+    },
+    {
+      "id": "garage",
+      "name": "Fahrzeughalle",
+      "x": 36,
+      "y": 16,
+      "w": 17,
+      "h": 11,
+      "type": "work"
+    },
+    {
+      "id": "stollen",
+      "name": "Stollen",
+      "x": 4,
+      "y": 22,
+      "w": 19,
+      "h": 10,
+      "type": "mine"
+    },
+    {
+      "id": "oase",
+      "name": "Oase & Hof",
+      "x": 23,
+      "y": 14,
+      "w": 11,
+      "h": 17,
+      "type": "yard"
+    }
+  ],
+  "zones": [
+    {
+      "x": 36,
+      "y": 16,
+      "w": 17,
+      "h": 11,
+      "label": "Fahrzeughalle (nachts gesperrt)",
+      "from": 23,
+      "to": 6
+    }
+  ],
+  "props": [
+    {
+      "id": "p1",
+      "x": 5,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p2",
+      "x": 9,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p3",
+      "x": 13,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p4",
+      "x": 17,
+      "y": 5,
+      "kind": "bed"
+    },
+    {
+      "id": "p5",
+      "x": 6,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p6",
+      "x": 10,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p7",
+      "x": 14,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p8",
+      "x": 18,
+      "y": 7,
+      "kind": "desk"
+    },
+    {
+      "id": "p9",
+      "x": 26,
+      "y": 6,
+      "kind": "medbay"
+    },
+    {
+      "id": "p10",
+      "x": 30,
+      "y": 6,
+      "kind": "sink"
+    },
+    {
+      "id": "p11",
+      "x": 30,
+      "y": 9,
+      "kind": "bookshelf"
+    },
+    {
+      "id": "p12",
+      "x": 31,
+      "y": 10,
+      "kind": "note",
+      "lore": "w_wu1"
+    },
+    {
+      "id": "p13",
+      "x": 35,
+      "y": 5,
+      "kind": "shop"
+    },
+    {
+      "id": "p14",
+      "x": 38,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p15",
+      "x": 41,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p16",
+      "x": 45,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p17",
+      "x": 48,
+      "y": 6,
+      "kind": "table"
+    },
+    {
+      "id": "p18",
+      "x": 38,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p19",
+      "x": 41,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p20",
+      "x": 45,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p21",
+      "x": 48,
+      "y": 9,
+      "kind": "table"
+    },
+    {
+      "id": "p22",
+      "x": 50,
+      "y": 5,
+      "kind": "sink"
+    },
+    {
+      "id": "p23",
+      "x": 51,
+      "y": 11,
+      "kind": "radio"
+    },
+    {
+      "id": "p24",
+      "x": 35,
+      "y": 11,
+      "kind": "note",
+      "lore": "w_wu2"
+    },
+    {
+      "id": "p25",
+      "x": 49,
+      "y": 12,
+      "kind": "newspaper",
+      "lore": "n_wu1"
+    },
+    {
+      "id": "p26",
+      "x": 40,
+      "y": 19,
+      "kind": "work",
+      "job": "Reifen wechseln"
+    },
+    {
+      "id": "p27",
+      "x": 40,
+      "y": 23,
+      "kind": "work",
+      "job": "Reifen wechseln"
+    },
+    {
+      "id": "p28",
+      "x": 50,
+      "y": 18,
+      "kind": "crate"
+    },
+    {
+      "id": "p29",
+      "x": 50,
+      "y": 24,
+      "kind": "crate"
+    },
+    {
+      "id": "p30",
+      "x": 37,
+      "y": 25,
+      "kind": "crate"
+    },
+    {
+      "id": "p31",
+      "x": 39,
+      "y": 17,
+      "kind": "locker"
+    },
+    {
+      "id": "p32",
+      "x": 51,
+      "y": 17,
+      "kind": "locker"
+    },
+    {
+      "id": "p33",
+      "x": 51,
+      "y": 25,
+      "kind": "note",
+      "lore": "w_wu3"
+    },
+    {
+      "id": "p34",
+      "x": 6,
+      "y": 24,
+      "kind": "work",
+      "job": "Gestein bearbeiten"
+    },
+    {
+      "id": "p35",
+      "x": 6,
+      "y": 29,
+      "kind": "crate"
+    },
+    {
+      "id": "p36",
+      "x": 20,
+      "y": 24,
+      "kind": "crate"
+    },
+    {
+      "id": "p37",
+      "x": 20,
+      "y": 29,
+      "kind": "crate"
+    },
+    {
+      "id": "p38",
+      "x": 5,
+      "y": 28,
+      "kind": "barrel"
+    },
+    {
+      "id": "p39",
+      "x": 5,
+      "y": 23,
+      "kind": "note",
+      "lore": "w_wu4"
+    },
+    {
+      "id": "p40",
+      "x": 28,
+      "y": 20,
+      "kind": "appell"
+    },
+    {
+      "id": "p41",
+      "x": 25,
+      "y": 22,
+      "kind": "weights"
+    },
+    {
+      "id": "p42",
+      "x": 27,
+      "y": 22,
+      "kind": "treadmill"
+    },
+    {
+      "id": "p43",
+      "x": 24,
+      "y": 24,
+      "kind": "shower"
+    },
+    {
+      "id": "p44",
+      "x": 24,
+      "y": 25,
+      "kind": "shower"
+    },
+    {
+      "id": "p45",
+      "x": 25,
+      "y": 24,
+      "kind": "sink"
+    },
+    {
+      "id": "p46",
+      "x": 25,
+      "y": 25,
+      "kind": "sink"
+    },
+    {
+      "id": "p47",
+      "x": 33,
+      "y": 15,
+      "kind": "palm"
+    },
+    {
+      "id": "p48",
+      "x": 23,
+      "y": 16,
+      "kind": "palm"
+    },
+    {
+      "id": "p49",
+      "x": 33,
+      "y": 24,
+      "kind": "palm"
+    },
+    {
+      "id": "p50",
+      "x": 24,
+      "y": 29,
+      "kind": "palm"
+    },
+    {
+      "id": "p51",
+      "x": 23,
+      "y": 30,
+      "kind": "lamp"
+    },
+    {
+      "id": "p52",
+      "x": 33,
+      "y": 14,
+      "kind": "lamp"
+    },
+    {
+      "id": "p53",
+      "x": 29,
+      "y": 18,
+      "kind": "puddle"
+    },
+    {
+      "id": "p54",
+      "x": 31,
+      "y": 20,
+      "kind": "flag"
+    },
+    {
+      "id": "p55",
+      "x": 24,
+      "y": 15,
+      "kind": "graffiti"
+    },
+    {
+      "id": "p56",
+      "x": 5,
+      "y": 16,
+      "kind": "cactus"
+    },
+    {
+      "id": "p57",
+      "x": 9,
+      "y": 18,
+      "kind": "cactus"
+    },
+    {
+      "id": "p58",
+      "x": 30,
+      "y": 3,
+      "kind": "cactus"
+    },
+    {
+      "id": "p59",
+      "x": 53,
+      "y": 12,
+      "kind": "cactus"
+    },
+    {
+      "id": "p60",
+      "x": 53,
+      "y": 28,
+      "kind": "cactus"
+    },
+    {
+      "id": "p61",
+      "x": 10,
+      "y": 33,
+      "kind": "cactus"
+    },
+    {
+      "id": "p62",
+      "x": 33,
+      "y": 33,
+      "kind": "rock"
+    },
+    {
+      "id": "p63",
+      "x": 20,
+      "y": 15,
+      "kind": "rock"
+    },
+    {
+      "id": "p64",
+      "x": 18,
+      "y": 3,
+      "kind": "rock"
+    },
+    {
+      "id": "p65",
+      "x": 3,
+      "y": 33,
+      "kind": "rock"
+    },
+    {
+      "id": "p66",
+      "x": 36,
+      "y": 31,
+      "kind": "lamp"
+    },
+    {
+      "id": "p67",
+      "x": 45,
+      "y": 30,
+      "kind": "lamp"
+    }
+  ],
+  "routeObjs": [
+    {
+      "id": "wu_tunnel_dig1",
+      "routeId": "wueste_tunnel",
+      "step": "s2",
+      "x": 10,
+      "y": 28,
+      "sprite": "tunnel",
+      "label": "Stollenansatz"
+    },
+    {
+      "id": "wu_tunnel_dig2",
+      "routeId": "wueste_tunnel",
+      "step": "s3",
+      "x": 12,
+      "y": 28,
+      "sprite": "tunnel",
+      "label": "Stollenvortrieb"
+    },
+    {
+      "id": "wu_tunnel_exit",
+      "routeId": "wueste_tunnel",
+      "step": "s4",
+      "x": 14,
+      "y": 28,
+      "sprite": "hole",
+      "label": "Stollenausgang"
+    },
+    {
+      "id": "wu_storm_door",
+      "routeId": "wueste_storm",
+      "step": "s3",
+      "x": 34,
+      "y": 32,
+      "sprite": "vent",
+      "label": "Sturmklappe"
+    },
+    {
+      "id": "wu_storm_gate",
+      "routeId": "wueste_storm",
+      "step": "s4",
+      "x": 43,
+      "y": 32,
+      "sprite": "gate",
+      "label": "Tor im Sandsturm"
+    },
+    {
+      "id": "wu_pickup_engine",
+      "routeId": "wueste_pickup",
+      "step": "s4",
+      "x": 42,
+      "y": 21,
+      "sprite": "panel",
+      "label": "Pick-up-Motorraum"
+    },
+    {
+      "id": "wu_pickup",
+      "routeId": "wueste_pickup",
+      "step": "s5",
+      "x": 44,
+      "y": 22,
+      "sprite": "pickup",
+      "label": "Alter Pick-up"
+    },
+    {
+      "id": "wu_valve",
+      "routeId": "wueste_water",
+      "step": "s3",
+      "x": 30,
+      "y": 26,
+      "sprite": "valve",
+      "label": "Wasserventil an der Oase"
+    },
+    {
+      "id": "wu_pipe_entry",
+      "routeId": "wueste_water",
+      "step": "s4",
+      "x": 32,
+      "y": 29,
+      "sprite": "manhole",
+      "label": "Kanaldeckel"
+    },
+    {
+      "id": "wu_pipe_exit",
+      "routeId": "wueste_water",
+      "step": "s5",
+      "x": 34,
+      "y": 30,
+      "sprite": "pipe",
+      "label": "Wasserleitungs-Auslauf"
+    },
+    {
+      "id": "wu_moto_ignition",
+      "routeId": "wueste_moto",
+      "step": "s3",
+      "x": 47,
+      "y": 21,
+      "sprite": "panel",
+      "label": "Motorrad-Zündung"
+    },
+    {
+      "id": "wu_moto",
+      "routeId": "wueste_moto",
+      "step": "s4",
+      "x": 49,
+      "y": 20,
+      "sprite": "moto",
+      "label": "Motorrad"
+    },
+    {
+      "id": "wu_bribe",
+      "routeId": "wueste_bribe",
+      "step": "s2",
+      "x": 31,
+      "y": 32,
+      "sprite": "guard",
+      "label": "Wache Ochs"
+    },
+    {
+      "id": "wu_tank_truck",
+      "routeId": "wueste_bribe",
+      "step": "s3",
+      "x": 47,
+      "y": 32,
+      "sprite": "truck",
+      "label": "Wassertankwagen"
+    },
+    {
+      "id": "wu_disguise",
+      "routeId": "wueste_uniform",
+      "step": "s3",
+      "x": 35,
+      "y": 29,
+      "sprite": "locker",
+      "label": "Umkleidekabine"
+    },
+    {
+      "id": "wu_gate",
+      "routeId": "wueste_uniform",
+      "step": "s4",
+      "x": 51,
+      "y": 32,
+      "sprite": "gate",
+      "label": "Wüstentor"
+    },
+    {
+      "id": "wu_trash_hide",
+      "routeId": "wueste_trash",
+      "step": "s3",
+      "x": 37,
+      "y": 29,
+      "sprite": "hide",
+      "label": "Müllcontainer"
+    },
+    {
+      "id": "wu_trash_truck",
+      "routeId": "wueste_trash",
+      "step": "s4",
+      "x": 39,
+      "y": 32,
+      "sprite": "truck",
+      "label": "Müllauto"
+    }
+  ],
+  "routes": [
+    {
+      "id": "wueste_tunnel",
+      "title": "Fluchttunnel aus dem Stollen",
+      "tag": "Tunnel",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "pickaxe",
+          "text": "Spitzhacke besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "wu_tunnel_dig1",
+          "text": "Stollen ansetzen",
+          "tool": "pickaxe",
+          "duration": 3,
+          "noise": 6
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "wu_tunnel_dig2",
+          "text": "Tunnel vortreiben",
+          "tool": "pickaxe",
+          "duration": 4,
+          "noise": 6
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "wu_tunnel_exit",
+          "text": "Durch den Stollen ins Freie",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Der alte Stollen endet an einer dünnen Wand. Mit einer Spitzhacke wird daraus in zwei Etappen ein Weg in die Dünen.",
+      "ending": "Du brichst durch die letzte Wand, Sand rieselt von der Decke. Vor dir liegen Dünen, Freiheit und ein sehr weiter Weg."
+    },
+    {
+      "id": "wueste_storm",
+      "title": "Im Sandsturm verschwinden",
+      "tag": "Sandsturm",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "sand_goggles",
+          "text": "Sandbrille bauen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "desert_cloak",
+          "text": "Wüstenumhang nähen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "wu_storm_door",
+          "text": "Sturmklappe öffnen",
+          "duration": 2,
+          "setFlag": "wueste_storm",
+          "flagTtl": 85
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "wu_storm_gate",
+          "text": "Im Sandsturm nach Süden entkommen",
+          "duration": 2.5,
+          "flag": "wueste_storm"
+        }
+      ],
+      "desc": "Ein Sandsturm zieht auf. Mit Brille und Umhang siehst du zwar nichts – aber die Wachen sehen dich genauso wenig.",
+      "ending": "Der Sturm heult, Sand peitscht gegen deine Brille. Du gehst einfach geradeaus, bis die Feste hinter dir verschwindet."
+    },
+    {
+      "id": "wueste_pickup",
+      "title": "Alter Pick-up in der Fahrzeughalle",
+      "tag": "Fahrzeug",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "engine_part",
+          "text": "Motorteil (Zündverteiler) besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "hotwire_kit",
+          "text": "Heißverdrahtung bauen"
+        },
+        {
+          "id": "s3",
+          "type": "have",
+          "item": "fuel",
+          "text": "Treibstoff besorgen"
+        },
+        {
+          "id": "s4",
+          "type": "use",
+          "obj": "wu_pickup_engine",
+          "text": "Motor einbauen und überbrücken",
+          "duration": 3.5,
+          "noise": 5
+        },
+        {
+          "id": "s5",
+          "type": "exit",
+          "obj": "wu_pickup",
+          "text": "Mit dem Pick-up durch das Tor",
+          "duration": 3
+        }
+      ],
+      "desc": "In der Fahrzeughalle wartet ein alter Pick-up. Mit Verteiler, Sprit und einer Heißverdrahtung wird aus ihm dein Fluchtwagen.",
+      "ending": "Der Motor röhrt, die Reifen drehen durch. Du reißt das Tor auf und fährst in die Abendsonne hinaus."
+    },
+    {
+      "id": "wueste_water",
+      "title": "Wasserleitung unter der Oase",
+      "tag": "Wasserleitung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "wrench",
+          "text": "Schraubenschlüssel besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "plan",
+          "text": "Fluchtplan besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "wu_valve",
+          "text": "Wasserventil aufdrehen",
+          "tool": "wrench",
+          "duration": 2.5,
+          "noise": 3
+        },
+        {
+          "id": "s4",
+          "type": "use",
+          "obj": "wu_pipe_entry",
+          "text": "In die Wasserleitung steigen",
+          "duration": 2,
+          "noise": 2
+        },
+        {
+          "id": "s5",
+          "type": "exit",
+          "obj": "wu_pipe_exit",
+          "text": "Durch die Leitung ans Ende der Feste",
+          "duration": 3
+        }
+      ],
+      "desc": "Unter der Oase verläuft eine alte Wasserleitung. Ein Ventil, ein Plan und ein kräftiger Schluck Mut – schon führt sie dich hinaus.",
+      "ending": "Es ist eng, nass und dunkel. Dann siehst du Licht am Ende des Rohrs und kriechst in die Freiheit."
+    },
+    {
+      "id": "wueste_moto",
+      "title": "Motorrad aus der Fahrzeughalle",
+      "tag": "Fahrzeug",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "hotwire_kit",
+          "text": "Heißverdrahtung bauen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "fuel",
+          "text": "Treibstoff besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "wu_moto_ignition",
+          "text": "Motorrad überbrücken",
+          "duration": 2.5,
+          "noise": 5
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "wu_moto",
+          "text": "Über die Düne",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Zwischen den Regalen der Fahrzeughalle steht ein altes Motorrad. Zwei Kabel, ein Schluck Sprit, und der Wüstenwind ruft.",
+      "ending": "Der Motor heult auf, Sand spritzt hinter dir auf. Du jagst über die Düne, bis die Feste nur noch ein Punkt am Horizont ist."
+    },
+    {
+      "id": "wueste_bribe",
+      "title": "Bestechung & Wassertankwagen",
+      "tag": "Bestechung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "money",
+          "amount": 90,
+          "text": "90 $ Bestechungsgeld besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "wu_bribe",
+          "text": "Wache Ochs bestechen",
+          "duration": 2
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "wu_tank_truck",
+          "text": "Auf dem Wassertankwagen mitfahren",
+          "duration": 3
+        }
+      ],
+      "desc": "Wache Ochs isst für sein Leben gern. Für 90 $ und ein freundliches Wort drückt er beide Augen zu – und du verschwindest im Wassertankwagen.",
+      "ending": "Zwischen leeren Kanistern und lauwarmem Wasser rollt der Tankwagen los. Als er hält, bist du längst in den Dünen verschwunden."
+    },
+    {
+      "id": "wueste_uniform",
+      "title": "Als Wärter durch das Wüstentor",
+      "tag": "Verkleidung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "uniform",
+          "text": "Wachenuniform besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "idcard",
+          "text": "Falschen Ausweis besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "wu_disguise",
+          "text": "Uniform anlegen",
+          "duration": 1.5
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "wu_gate",
+          "text": "Durch das Wüstentor spazieren",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Das Wüstentor wird nur bei Sandsturm geschlossen. An einem normalen Tag reicht eine Uniform und ein freundliches Nicken.",
+      "ending": "„Schon Feierabend?“, fragt der Posten. Du nickst. Er hebt die Schranke. Die Wüste liegt vor dir."
+    },
+    {
+      "id": "wueste_trash",
+      "title": "Im Müllauto verstecken",
+      "tag": "Wäschewagen",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "sheet",
+          "text": "Laken besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "laundry_pass",
+          "text": "Dienstmarke besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "wu_trash_hide",
+          "text": "Zwischen den Säcken verstecken",
+          "duration": 2
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "wu_trash_truck",
+          "text": "Im Müllauto verschwinden",
+          "duration": 3
+        }
+      ],
+      "desc": "Das Müllauto hält jeden Nachmittag an der Fahrzeughalle. Ein Laken über dem Kopf und eine Dienstmarke in der Hand machen dich unsichtbar.",
+      "ending": "Es raschelt, es riecht, es holpert. Als die Klappe aufgeht, stehst du hinter der Feste – allein mit dem Wind."
+    }
+  ],
+  "npcs": [
+    {
+      "npc": "scheich",
+      "x": 30,
+      "y": 22
+    },
+    {
+      "npc": "doris",
+      "x": 31,
+      "y": 18
+    },
+    {
+      "npc": "carlos",
+      "x": 46,
+      "y": 20
+    },
+    {
+      "npc": "koch_scharf",
+      "x": 49,
+      "y": 11
+    },
+    {
+      "npc": "doktor_sand",
+      "x": 28,
+      "y": 7
+    },
+    {
+      "npc": "wuesten_schmuggler_wadi",
+      "x": 36,
+      "y": 6
+    },
+    {
+      "npc": "verschwoerung_vera",
+      "x": 15,
+      "y": 8
+    },
+    {
+      "npc": "bandenmitglied_bashir",
+      "x": 29,
+      "y": 9
+    },
+    {
+      "npc": "boxer_bilal",
+      "x": 49,
+      "y": 10
+    },
+    {
+      "npc": "koch_khalil",
+      "x": 35,
+      "y": 12
+    },
+    {
+      "npc": "hacker_hakim",
+      "x": 29,
+      "y": 17
+    },
+    {
+      "npc": "tagedieb_tarek",
+      "x": 37,
+      "y": 19
+    },
+    {
+      "npc": "sonder_samir",
+      "x": 43,
+      "y": 21,
+      "guard": true
+    },
+    {
+      "npc": "funker_fred",
+      "x": 28,
+      "y": 23,
+      "guard": true
+    },
+    {
+      "npc": "fahrer_farid",
+      "x": 47,
+      "y": 24,
+      "guard": true
+    },
+    {
+      "npc": "sanitaeter_salma",
+      "x": 14,
+      "y": 26,
+      "guard": true
+    },
+    {
+      "npc": "kameltreiber_kasimir",
+      "x": 16,
+      "y": 28
+    },
+    {
+      "npc": "oasenwirt_omar",
+      "x": 18,
+      "y": 30
+    }
+  ],
+  "guards": [
+    {
+      "npc": "wache_duerr",
+      "route": [
+        {
+          "x": 13,
+          "y": 21
+        },
+        {
+          "x": 23,
+          "y": 21
+        },
+        {
+          "x": 28,
+          "y": 17
+        },
+        {
+          "x": 31,
+          "y": 23
+        },
+        {
+          "x": 23,
+          "y": 27
+        }
+      ]
+    },
+    {
+      "npc": "wache_ochs",
+      "route": [
+        {
+          "x": 35,
+          "y": 21
+        },
+        {
+          "x": 35,
+          "y": 27
+        },
+        {
+          "x": 44,
+          "y": 28
+        },
+        {
+          "x": 50,
+          "y": 28
+        }
+      ]
+    }
+  ],
+  "spawn": {
+    "x": 6,
+    "y": 6
+  },
+  "appell": {
+    "x": 28,
+    "y": 20
+  },
+  "playerBed": {
+    "x": 5,
+    "y": 5
+  },
+  "playerDesk": {
+    "x": 6,
+    "y": 7
+  },
+  "cell": {
+    "x": 5,
+    "y": 5,
+    "w": 3,
+    "h": 4
+  },
+  "decorSpots": {
+    "poster": {
+      "x": 6,
+      "y": 4
+    },
+    "flag": {
+      "x": 5,
+      "y": 4
+    },
+    "rug": {
+      "x": 6,
+      "y": 8
+    },
+    "plant": {
+      "x": 7,
+      "y": 8
+    },
+    "desk": {
+      "x": 6,
+      "y": 7
+    }
+  },
+  "schedule": [
+    {
+      "start": 360,
+      "end": 420,
+      "label": "Wecken",
+      "type": "wake",
+      "time": "06:00"
+    },
+    {
+      "start": 420,
+      "end": 480,
+      "label": "Frühstück",
+      "type": "meal",
+      "time": "07:00"
+    },
+    {
+      "start": 480,
+      "end": 540,
+      "label": "Appell",
+      "type": "rollcall",
+      "time": "08:00"
+    },
+    {
+      "start": 540,
+      "end": 720,
+      "label": "Arbeitszeit",
+      "type": "work",
+      "time": "09:00"
+    },
+    {
+      "start": 720,
+      "end": 780,
+      "label": "Mittagessen",
+      "type": "meal",
+      "time": "12:00"
+    },
+    {
+      "start": 780,
+      "end": 870,
+      "label": "Hofgang",
+      "type": "yard",
+      "time": "13:00"
+    },
+    {
+      "start": 870,
+      "end": 960,
+      "label": "Siesta & Freizeit",
+      "type": "free",
+      "time": "14:30"
+    },
+    {
+      "start": 960,
+      "end": 1020,
+      "label": "Duschen",
+      "type": "shower",
+      "time": "16:00"
+    },
+    {
+      "start": 1020,
+      "end": 1080,
+      "label": "Zellenkontrolle",
+      "type": "search",
+      "time": "17:00"
+    },
+    {
+      "start": 1080,
+      "end": 1140,
+      "label": "Abendessen",
+      "type": "meal",
+      "time": "18:00"
+    },
+    {
+      "start": 1140,
+      "end": 1320,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "19:00"
+    },
+    {
+      "start": 1320,
+      "end": 360,
+      "label": "Nachtruhe",
+      "type": "night",
+      "time": "22:00"
+    }
+  ],
+  "maxGuards": 5
+}

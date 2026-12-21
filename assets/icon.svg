@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" rx="10" fill="#0d1220"/>
+  <rect x="4" y="4" width="56" height="56" rx="8" fill="none" stroke="#f0a638" stroke-width="3"/>
+  <rect x="10" y="12" width="44" height="40" fill="#1a2646"/>
+  <!-- brick wall -->
+  <g fill="#733c31">
+    <rect x="10" y="12" width="18" height="7"/><rect x="32" y="12" width="22" height="7"/>
+    <rect x="10" y="21" width="8" height="7"/><rect x="22" y="21" width="20" height="7"/><rect x="46" y="21" width="8" height="7"/>
+    <rect x="10" y="30" width="16" height="7"/><rect x="30" y="30" width="12" height="7"/><rect x="46" y="30" width="8" height="7"/>
+  </g>
+  <g fill="#2a1512">
+    <rect x="10" y="19" width="44" height="2"/><rect x="10" y="28" width="44" height="2"/>
+    <rect x="28" y="12" width="2" height="7"/><rect x="20" y="21" width="2" height="7"/><rect x="42" y="21" width="2" height="7"/>
+  </g>
+  <!-- floor -->
+  <rect x="10" y="39" width="44" height="13" fill="#6e717b"/>
+  <rect x="10" y="39" width="44" height="3" fill="#8d9099"/>
+  <!-- open gate -->
+  <rect x="14" y="16" width="3" height="30" fill="#b8c1d1"/>
+  <rect x="47" y="16" width="3" height="30" fill="#b8c1d1"/>
+  <g fill="#b8c1d1">
+    <rect x="20" y="18" width="2" height="24"/>
+    <rect x="26" y="18" width="2" height="24"/>
+    <rect x="36" y="18" width="2" height="24"/>
+  </g>
+  <rect x="18" y="19" width="12" height="2" fill="#eef2f8"/>
+  <!-- broken center bars -->
+  <rect x="30" y="18" width="2" height="9" fill="#6a7489"/>
+  <rect x="32" y="28" width="2" height="14" fill="#6a7489"/>
+  <rect x="30" y="26" width="6" height="2" fill="#f0a638"/>
+  <!-- key -->
+  <g fill="#ffd257">
+    <rect x="40" y="44" width="6" height="6"/>
+    <rect x="42" y="45" width="2" height="2" fill="#0d1220"/>
+    <rect x="46" y="46" width="6" height="2"/>
+    <rect x="50" y="48" width="2" height="2"/>
+    <rect x="48" y="48" width="2" height="2"/>
+  </g>
+  <!-- spotlight beam -->
+  <polygon points="10,12 24,12 40,52 10,52" fill="#ffe08a" opacity="0.12"/>
+</svg>

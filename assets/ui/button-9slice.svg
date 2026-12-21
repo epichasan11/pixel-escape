@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" shape-rendering="crispEdges">
+  <!-- 9-slice pixel button frame: 2px outline, inner highlight/shadow, small corner rivets -->
+  <path d="M2 0h32v2H2zM2 34h32v2H2zM0 2h2v32H0zM34 2h2v32h-2z" fill="#070b16"/>
+  <path d="M2 2h32v2H2zM2 32h32v2H2zM2 2h2v32H2zM32 2h2v32h-2z" fill="#6f86b8"/>
+  <path d="M4 4h28v2H4zM4 4h2v28H4z" fill="#0b1222" opacity="0.7"/>
+  <path d="M4 30h28v2H4zM30 4h2v28h-2z" fill="#c7d6f5" opacity="0.3"/>
+  <path d="M5 5h2v2H5zM29 5h2v2h-2zM5 29h2v2H5zM29 29h2v2h-2z" fill="#0a0f1c"/>
+  <path d="M6 6h1v1H6zM30 6h1v1h-1zM6 30h1v1H6zM30 30h1v1h-1z" fill="#e6eeff"/>
+</svg>

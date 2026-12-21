@@ -1,0 +1,1282 @@
+{
+  "version": 1,
+  "id": "hochsicherheit",
+  "name": "ZITADELLE EISENKLAMM",
+  "short": "Hochsicherheitsgefängnis · Schwer",
+  "difficulty": 3,
+  "theme": "hochsicherheit",
+  "blurb": "Stahlbeton, Laserschranken, Kameras und fünf Wachen. Hier gibt es keine Zufälle – nur Pläne. Die Sicherheitszentrale und die Direktion sind rund um die Uhr gesperrt.",
+  "insight": "Die Sicherheitszentrale ist gesperrt, aber nicht unzugänglich. Der Professor hat eine Meinung zu Lasern.",
+  "w": 56,
+  "h": 36,
+  "tileLegend": {
+    ".": "void",
+    "g": "grass",
+    "r": "road",
+    "c": "concrete",
+    "t": "tarmac",
+    "d": "dirt",
+    "s": "sand",
+    "n": "snow",
+    "i": "ice",
+    "w": "wood",
+    "W": "water",
+    "b": "brick",
+    "x": "wall",
+    "f": "fence",
+    "B": "bars",
+    "D": "door",
+    "k": "weak",
+    "C": "cliff",
+    "S": "stone",
+    "M": "metal",
+    "F": "fliesen",
+    "G": "gravel"
+  },
+  "tiles": [
+    "........................................................",
+    ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    ".xccccccccccccccccccccccccccccccccccccccccccccccccccccx.",
+    ".xccbbbbbbbbbbbbbbbbbccbbbbbbbbbbccbbbbbbbbbbbbbbbbbbcx.",
+    ".xccbMMMMMMMMMMMMMMMbccbFFFFFFFFbccbMMMMMMMMMMMMMMMMbcx.",
+    ".xccbMMMMMMMMMMMMMMMbccbFFFFFFFFbccbMMMMMMMMMMMMMMMMbcx.",
+    ".xccbMMMMMMMMMMMMMMMbccbFFFFFFFFbccbMMMMMMMMMMMMMMMMbcx.",
+    ".xccbMMMMMMMMMMMMMMMbccbFFFFFFFFbccDMMMMMMMMMMMMMMMMbcx.",
+    ".xccbMMMMMMMMMMMMMMMbccbFFFFFFFFbccbMMMMMMMMMMMMMMMMbcx.",
+    ".xccbMMMMMMMMMMMMMMMbccbFFFFFFFFbccbMMMMMMMMMMMMMMMMbcx.",
+    ".xccbbbbbbbbDbbbbbbbbccbbbbDbbbbbccbbbbbbbbDbbbbbbbbbcx.",
+    ".xccccccccccccccccccccccccccccccccccccccccccccccccccccx.",
+    ".xcccbbbbDbbbbbbbbbbbbbbbbccccccccccccccccccccccccccccx.",
+    ".xcccbccccxcccxcccxcccxccbccccccccccccccccccccccccccccx.",
+    ".xcccbccccxcccxcccxcccxccbccccccccccccbbbbbbbbbbbbbbbcx.",
+    ".xcccbccccxcccxcccxcccxccbccccccccccccbwwwwwwwwwwwwwbcx.",
+    ".xcccbccccxcccxcccxcccxccbccccccccccccbwwwwwwwwwwwwwbcx.",
+    ".xcccbcccccccccccccccccccbccccccccccccDwwwwwwwwwwwwwbcx.",
+    ".xcccbcccccccccccccccccccDccccccccccccbwwwwwwwwwwwwwbcx.",
+    ".xcccbcccccccccccccccccccbccccccccccccbwwwwwwwwwwwwwbcx.",
+    ".xcccbcccccccccccccccccccbccccccccccccbbbbbbbbbbbbbbbcx.",
+    ".xcccbbbbbbbbbbDbbbbbbbbbbccccccccccccccccccccccccccccx.",
+    ".xccccccccccccccccccccccccccccccccccccccccccccccccccccx.",
+    ".xccbbbbbbbbDbbbbbbbbbbcccttttttttttttttttttttttttttccx.",
+    ".xccbMMMMMMMMMMMMMMMMMbcccttttttttttttttttttttttttttccx.",
+    ".xccbMMMMMMMMMMMMMMMMMbcccttttttttttttttttttttttttttccx.",
+    ".xccbMMMMMMMMMMMMMMMMMbcccttttttttttttttttttttttttttccx.",
+    ".xccbMMMMMMMMMMMMMMMMMDcccttttttttttttttttttttttttttccx.",
+    ".xccbMMMMMMMMMMMMMMMMMbcccttttttttttttttttttttttttttccx.",
+    ".xccbMMMMMMMMMMMMMMMMMbcccttttttttttttttttttttttttttccx.",
+    ".xccbMMMMMMMMMMMMMMMMMbcccttttttttttttttttttttttttttccx.",
+    ".xccbMMMMMMMMMMMMMMMMMbcccttttttttttttttttttttttttttccx.",
+    ".xccbbbbbbbbbbbbbbbbbbbcccttttttttttttttttttttttttttccx.",
+    ".xccccccccccccccccccccccccccccccccccccccccccccccccccccx.",
+    ".xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    "........................................................"
+  ],
+  "rooms": [
+    {
+      "id": "zelle",
+      "name": "Zellenblock A",
+      "x": 5,
+      "y": 12,
+      "w": 21,
+      "h": 10,
+      "type": "cell"
+    },
+    {
+      "id": "kantine",
+      "name": "Kantine",
+      "x": 4,
+      "y": 3,
+      "w": 17,
+      "h": 8,
+      "type": "food"
+    },
+    {
+      "id": "kranken",
+      "name": "Krankenstation",
+      "x": 23,
+      "y": 3,
+      "w": 10,
+      "h": 8,
+      "type": "med"
+    },
+    {
+      "id": "sicherheit",
+      "name": "Sicherheitszentrale",
+      "x": 35,
+      "y": 3,
+      "w": 18,
+      "h": 8,
+      "type": "restricted"
+    },
+    {
+      "id": "direktion",
+      "name": "Direktion",
+      "x": 38,
+      "y": 14,
+      "w": 15,
+      "h": 7,
+      "type": "restricted"
+    },
+    {
+      "id": "werkstatt",
+      "name": "Werkstatt",
+      "x": 4,
+      "y": 23,
+      "w": 19,
+      "h": 10,
+      "type": "work"
+    },
+    {
+      "id": "hof",
+      "name": "Hof",
+      "x": 26,
+      "y": 23,
+      "w": 26,
+      "h": 10,
+      "type": "yard"
+    }
+  ],
+  "zones": [
+    {
+      "x": 35,
+      "y": 3,
+      "w": 18,
+      "h": 8,
+      "label": "Sicherheitszentrale (gesperrt)",
+      "from": 0,
+      "to": 24
+    },
+    {
+      "x": 38,
+      "y": 14,
+      "w": 15,
+      "h": 7,
+      "label": "Direktion (gesperrt)",
+      "from": 0,
+      "to": 24
+    }
+  ],
+  "props": [
+    {
+      "id": "p1",
+      "x": 6,
+      "y": 13,
+      "kind": "bed"
+    },
+    {
+      "id": "p2",
+      "x": 11,
+      "y": 13,
+      "kind": "bed"
+    },
+    {
+      "id": "p3",
+      "x": 15,
+      "y": 13,
+      "kind": "bed"
+    },
+    {
+      "id": "p4",
+      "x": 19,
+      "y": 13,
+      "kind": "bed"
+    },
+    {
+      "id": "p5",
+      "x": 7,
+      "y": 15,
+      "kind": "desk"
+    },
+    {
+      "id": "p6",
+      "x": 12,
+      "y": 15,
+      "kind": "desk"
+    },
+    {
+      "id": "p7",
+      "x": 16,
+      "y": 15,
+      "kind": "desk"
+    },
+    {
+      "id": "p8",
+      "x": 20,
+      "y": 15,
+      "kind": "desk"
+    },
+    {
+      "id": "p9",
+      "x": 22,
+      "y": 18,
+      "kind": "shower"
+    },
+    {
+      "id": "p10",
+      "x": 22,
+      "y": 19,
+      "kind": "shower"
+    },
+    {
+      "id": "p11",
+      "x": 24,
+      "y": 18,
+      "kind": "sink"
+    },
+    {
+      "id": "p12",
+      "x": 24,
+      "y": 19,
+      "kind": "sink"
+    },
+    {
+      "id": "p13",
+      "x": 5,
+      "y": 4,
+      "kind": "shop"
+    },
+    {
+      "id": "p14",
+      "x": 8,
+      "y": 5,
+      "kind": "table"
+    },
+    {
+      "id": "p15",
+      "x": 11,
+      "y": 5,
+      "kind": "table"
+    },
+    {
+      "id": "p16",
+      "x": 14,
+      "y": 5,
+      "kind": "table"
+    },
+    {
+      "id": "p17",
+      "x": 17,
+      "y": 5,
+      "kind": "table"
+    },
+    {
+      "id": "p18",
+      "x": 8,
+      "y": 8,
+      "kind": "table"
+    },
+    {
+      "id": "p19",
+      "x": 11,
+      "y": 8,
+      "kind": "table"
+    },
+    {
+      "id": "p20",
+      "x": 14,
+      "y": 8,
+      "kind": "table"
+    },
+    {
+      "id": "p21",
+      "x": 17,
+      "y": 8,
+      "kind": "table"
+    },
+    {
+      "id": "p22",
+      "x": 19,
+      "y": 4,
+      "kind": "sink"
+    },
+    {
+      "id": "p23",
+      "x": 19,
+      "y": 7,
+      "kind": "radio"
+    },
+    {
+      "id": "p24",
+      "x": 6,
+      "y": 4,
+      "kind": "note",
+      "lore": "w_ho1"
+    },
+    {
+      "id": "p25",
+      "x": 18,
+      "y": 7,
+      "kind": "newspaper",
+      "lore": "n_ho1"
+    },
+    {
+      "id": "p26",
+      "x": 25,
+      "y": 5,
+      "kind": "medbay"
+    },
+    {
+      "id": "p27",
+      "x": 24,
+      "y": 9,
+      "kind": "sink"
+    },
+    {
+      "id": "p28",
+      "x": 30,
+      "y": 9,
+      "kind": "bookshelf"
+    },
+    {
+      "id": "p29",
+      "x": 37,
+      "y": 4,
+      "kind": "locker",
+      "loot": "guard"
+    },
+    {
+      "id": "p30",
+      "x": 39,
+      "y": 4,
+      "kind": "locker",
+      "loot": "guard"
+    },
+    {
+      "id": "p31",
+      "x": 41,
+      "y": 4,
+      "kind": "locker",
+      "loot": "guard"
+    },
+    {
+      "id": "p32",
+      "x": 51,
+      "y": 4,
+      "kind": "locker",
+      "loot": "guard"
+    },
+    {
+      "id": "p33",
+      "x": 36,
+      "y": 9,
+      "kind": "crate"
+    },
+    {
+      "id": "p34",
+      "x": 51,
+      "y": 9,
+      "kind": "note",
+      "lore": "w_ho3"
+    },
+    {
+      "id": "p35",
+      "x": 42,
+      "y": 16,
+      "kind": "table"
+    },
+    {
+      "id": "p36",
+      "x": 50,
+      "y": 15,
+      "kind": "bookshelf"
+    },
+    {
+      "id": "p37",
+      "x": 51,
+      "y": 19,
+      "kind": "radio"
+    },
+    {
+      "id": "p38",
+      "x": 39,
+      "y": 19,
+      "kind": "note",
+      "lore": "w_ho2"
+    },
+    {
+      "id": "p39",
+      "x": 6,
+      "y": 25,
+      "kind": "work",
+      "job": "Schrauben & Ölen"
+    },
+    {
+      "id": "p40",
+      "x": 6,
+      "y": 29,
+      "kind": "work",
+      "job": "Schrauben & Ölen"
+    },
+    {
+      "id": "p41",
+      "x": 20,
+      "y": 25,
+      "kind": "locker"
+    },
+    {
+      "id": "p42",
+      "x": 20,
+      "y": 29,
+      "kind": "locker"
+    },
+    {
+      "id": "p43",
+      "x": 5,
+      "y": 31,
+      "kind": "crate"
+    },
+    {
+      "id": "p44",
+      "x": 21,
+      "y": 31,
+      "kind": "crate"
+    },
+    {
+      "id": "p45",
+      "x": 28,
+      "y": 25,
+      "kind": "weights"
+    },
+    {
+      "id": "p46",
+      "x": 31,
+      "y": 25,
+      "kind": "treadmill"
+    },
+    {
+      "id": "p47",
+      "x": 38,
+      "y": 27,
+      "kind": "appell"
+    },
+    {
+      "id": "p48",
+      "x": 47,
+      "y": 25,
+      "kind": "table"
+    },
+    {
+      "id": "p49",
+      "x": 34,
+      "y": 24,
+      "kind": "note",
+      "lore": "w_ho4"
+    },
+    {
+      "id": "p50",
+      "x": 44,
+      "y": 23,
+      "kind": "flag"
+    },
+    {
+      "id": "p51",
+      "x": 33,
+      "y": 29,
+      "kind": "puddle"
+    },
+    {
+      "id": "p52",
+      "x": 39,
+      "y": 30,
+      "kind": "puddle"
+    },
+    {
+      "id": "p53",
+      "x": 27,
+      "y": 23,
+      "kind": "lamp"
+    },
+    {
+      "id": "p54",
+      "x": 50,
+      "y": 23,
+      "kind": "lamp"
+    },
+    {
+      "id": "p55",
+      "x": 27,
+      "y": 32,
+      "kind": "lamp"
+    },
+    {
+      "id": "p56",
+      "x": 50,
+      "y": 32,
+      "kind": "lamp"
+    },
+    {
+      "id": "p57",
+      "x": 27,
+      "y": 12,
+      "kind": "camera"
+    },
+    {
+      "id": "p58",
+      "x": 34,
+      "y": 13,
+      "kind": "camera"
+    },
+    {
+      "id": "p59",
+      "x": 43,
+      "y": 26,
+      "kind": "camera"
+    },
+    {
+      "id": "p60",
+      "x": 52,
+      "y": 21,
+      "kind": "camera"
+    },
+    {
+      "id": "p61",
+      "x": 33,
+      "y": 19,
+      "kind": "laser"
+    },
+    {
+      "id": "p62",
+      "x": 33,
+      "y": 20,
+      "kind": "laser"
+    },
+    {
+      "id": "p63",
+      "x": 52,
+      "y": 32,
+      "kind": "watchtower"
+    },
+    {
+      "id": "p64",
+      "x": 3,
+      "y": 2,
+      "kind": "watchtower"
+    },
+    {
+      "id": "p65",
+      "x": 38,
+      "y": 22,
+      "kind": "crate"
+    }
+  ],
+  "routeObjs": [
+    {
+      "id": "hi_bribe",
+      "routeId": "hoch_bribe",
+      "step": "s2",
+      "x": 30,
+      "y": 22,
+      "sprite": "guard",
+      "label": "Hauptwachtmeister Brocken"
+    },
+    {
+      "id": "hi_truck",
+      "routeId": "hoch_bribe",
+      "step": "s3",
+      "x": 49,
+      "y": 33,
+      "sprite": "truck",
+      "label": "Gefangenentransporter"
+    },
+    {
+      "id": "hi_laser_panel",
+      "routeId": "hoch_laser",
+      "step": "s3",
+      "x": 48,
+      "y": 7,
+      "sprite": "panel",
+      "label": "Lasersteuerung"
+    },
+    {
+      "id": "hi_laser_gate",
+      "routeId": "hoch_laser",
+      "step": "s4",
+      "x": 52,
+      "y": 11,
+      "sprite": "gate",
+      "label": "Laser-Schleuse Ostgang"
+    },
+    {
+      "id": "hi_cell_vent",
+      "routeId": "hoch_vent",
+      "step": "s3",
+      "x": 22,
+      "y": 20,
+      "sprite": "vent",
+      "label": "Lüftungsgitter Zellenblock"
+    },
+    {
+      "id": "hi_vent_out",
+      "routeId": "hoch_vent",
+      "step": "s4",
+      "x": 22,
+      "y": 22,
+      "sprite": "vent",
+      "label": "Schachtausgang"
+    },
+    {
+      "id": "hi_heli_panel",
+      "routeId": "hoch_heli",
+      "step": "s3",
+      "x": 36,
+      "y": 30,
+      "sprite": "console",
+      "label": "Helikopter-Konsole"
+    },
+    {
+      "id": "hi_heli",
+      "routeId": "hoch_heli",
+      "step": "s4",
+      "x": 38,
+      "y": 30,
+      "sprite": "heli",
+      "label": "Helikopter im Hof"
+    },
+    {
+      "id": "hi_disguise",
+      "routeId": "hoch_gate",
+      "step": "s3",
+      "x": 34,
+      "y": 12,
+      "sprite": "locker",
+      "label": "Umkleidekabine"
+    },
+    {
+      "id": "hi_gate",
+      "routeId": "hoch_gate",
+      "step": "s4",
+      "x": 50,
+      "y": 22,
+      "sprite": "gate",
+      "label": "Sicherheitsschleuse"
+    },
+    {
+      "id": "hi_bars_saw",
+      "routeId": "hoch_saw",
+      "step": "s3",
+      "x": 44,
+      "y": 11,
+      "sprite": "bars",
+      "label": "Ostgang-Gitter"
+    },
+    {
+      "id": "hi_bars_out",
+      "routeId": "hoch_saw",
+      "step": "s4",
+      "x": 44,
+      "y": 12,
+      "sprite": "bars",
+      "label": "Gitterlücke"
+    },
+    {
+      "id": "hi_fire_alarm",
+      "routeId": "hoch_fire",
+      "step": "s2",
+      "x": 18,
+      "y": 9,
+      "sprite": "alarm",
+      "label": "Feueralarm Kantine"
+    },
+    {
+      "id": "hi_fire_exit",
+      "routeId": "hoch_fire",
+      "step": "s3",
+      "x": 33,
+      "y": 22,
+      "sprite": "gate",
+      "label": "Betriebshof-Tor"
+    },
+    {
+      "id": "hi_manhole",
+      "routeId": "hoch_sewer",
+      "step": "s3",
+      "x": 29,
+      "y": 31,
+      "sprite": "manhole",
+      "label": "Kanaldeckel im Hof"
+    },
+    {
+      "id": "hi_sewer_mid",
+      "routeId": "hoch_sewer",
+      "step": "s4",
+      "x": 31,
+      "y": 31,
+      "sprite": "manhole",
+      "label": "Kanalgitter"
+    },
+    {
+      "id": "hi_sewer_exit",
+      "routeId": "hoch_sewer",
+      "step": "s5",
+      "x": 33,
+      "y": 31,
+      "sprite": "pipe",
+      "label": "Kanalauslauf"
+    }
+  ],
+  "routes": [
+    {
+      "id": "hoch_bribe",
+      "title": "Brocken bestechen & Transporter",
+      "tag": "Bestechung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "money",
+          "amount": 120,
+          "text": "120 $ Bestechungsgeld besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "hi_bribe",
+          "text": "Hauptwachtmeister Brocken bestechen",
+          "duration": 2
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "hi_truck",
+          "text": "Im Gefangenentransporter verschwinden",
+          "duration": 3
+        }
+      ],
+      "desc": "Brocken ist eisern – bis auf seinen Preis. 120 $ und ein guter Moment im Hof genügen für einen Platz im Transporter.",
+      "ending": "Zwischen Gitterstäben und müden Wachen rollt der Transporter los. An der ersten Ampel springst du ab und läufst."
+    },
+    {
+      "id": "hoch_laser",
+      "title": "Lasersteuerung hacken",
+      "tag": "Laser",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "laser_chip",
+          "text": "Laser-Chip bauen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "plan",
+          "text": "Fluchtplan besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "hi_laser_panel",
+          "text": "Lasersteuerung hacken",
+          "duration": 3,
+          "noise": 2
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "hi_laser_gate",
+          "text": "Durch die Laser-Schleuse schlüpfen",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Der Ostgang ist mit Laserschranken gesichert. Die Steuerung steht in der gesperrten Sicherheitszentrale – ein Chip mit Plan öffnet sie.",
+      "ending": "Die roten Strahlen flackern und erlöschen. Du gehst durch die Schleuse, als wäre sie nie bewacht gewesen."
+    },
+    {
+      "id": "hoch_vent",
+      "title": "Lüftungsschacht aus der Zelle",
+      "tag": "Lüftung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "screwdriver",
+          "text": "Schraubendreher besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "lighter",
+          "text": "Feuerzeug besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "hi_cell_vent",
+          "text": "Lüftungsgitter lösen",
+          "tool": "screwdriver",
+          "duration": 2.5,
+          "noise": 3
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "hi_vent_out",
+          "text": "Durch den dunklen Schacht kriechen",
+          "duration": 3
+        }
+      ],
+      "desc": "Im Zellenkorridor sitzt ein alter Lüftungsschacht. Er ist eng, stickig und führt unter der Mauer hindurch.",
+      "ending": "Du ziehst dich durch kalte Blechrohre, bis deine Hände Schnee berühren. Der Schacht endet hinter der Mauer."
+    },
+    {
+      "id": "hoch_heli",
+      "title": "Helikopter im Hof",
+      "tag": "Helikopter",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "fuel",
+          "text": "Treibstoff besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "hotwire_kit",
+          "text": "Heißverdrahtung bauen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "hi_heli_panel",
+          "text": "Konsole überbrücken",
+          "duration": 3,
+          "noise": 5
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "hi_heli",
+          "text": "Abheben",
+          "duration": 3
+        }
+      ],
+      "desc": "Im Hof steht ein Helikopter. Er gehört der Direktion. Bald vielleicht dir – Treibstoff und eine Heißverdrahtung vorausgesetzt.",
+      "ending": "Der Rotor dreht sich, der Hubschrauber hebt ab. Von oben sieht die Zitadelle aus wie ein Schachbrett, das du gerade verlassen hast."
+    },
+    {
+      "id": "hoch_gate",
+      "title": "Uniform & Schlüsselkarte: Schleuse",
+      "tag": "Verkleidung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "uniform",
+          "text": "Wachenuniform besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "keycard",
+          "text": "Gefälschte Schlüsselkarte besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "hi_disguise",
+          "text": "Uniform anlegen",
+          "duration": 1.5
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "hi_gate",
+          "text": "Sicherheitsschleuse passieren",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Die Sicherheitsschleuse prüft Uniform und Karte. Wer beides hat, wird nicht kontrolliert, sondern gegrüßt.",
+      "ending": "Die Schleuse summt, die Anzeige springt auf Grün. Du nickst dem Posten zu und verlässt die Zitadelle durch den Haupteingang."
+    },
+    {
+      "id": "hoch_saw",
+      "title": "Gitter am Ostgang durchsägen",
+      "tag": "Gitter",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "saw",
+          "text": "Eisensäge besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "escape_rope",
+          "text": "Fluchtseil besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "hi_bars_saw",
+          "text": "Gitter durchsägen",
+          "tool": "saw",
+          "duration": 3.5,
+          "noise": 6
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "hi_bars_out",
+          "text": "Durch die Lücke klettern",
+          "duration": 2.5
+        }
+      ],
+      "desc": "Am Ostgang trennt ein Gitter die Anstalt von der Außenmauer. Eine Säge und ein Seil machen daraus eine Tür.",
+      "ending": "Das Gitter gibt nach. Du kletterst durch die Lücke, seilst dich an der Außenmauer ab und landest im Nebel."
+    },
+    {
+      "id": "hoch_fire",
+      "title": "Feueralarm in der Kantine",
+      "tag": "Ablenkung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "lighter",
+          "text": "Feuerzeug besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "hi_fire_alarm",
+          "text": "Feueralarm auslösen",
+          "tool": "lighter",
+          "duration": 1.5,
+          "setFlag": "hoch_fire",
+          "flagTtl": 80
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "hi_fire_exit",
+          "text": "In der Panik durch den Betriebshof",
+          "duration": 2.5,
+          "flag": "hoch_fire"
+        }
+      ],
+      "desc": "Alle Wachen rennen zur Kantine, sobald der Alarm losgeht. Der Betriebshof liegt dann für eine Minute im Blindflug.",
+      "ending": "Hinter dir heulen Sirenen. Vor dir öffnet sich das Betriebshof-Tor. Du läufst, ohne dich umzudrehen."
+    },
+    {
+      "id": "hoch_sewer",
+      "title": "Kanalisation im Hof",
+      "tag": "Kanal",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "wrench",
+          "text": "Schraubenschlüssel besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "cloth",
+          "text": "Stofffetzen als Atemschutz"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "hi_manhole",
+          "text": "Kanaldeckel lösen",
+          "tool": "wrench",
+          "duration": 2.5,
+          "noise": 4
+        },
+        {
+          "id": "s4",
+          "type": "use",
+          "obj": "hi_sewer_mid",
+          "text": "Kanalgitter aufstemmen",
+          "duration": 2.5,
+          "noise": 4
+        },
+        {
+          "id": "s5",
+          "type": "exit",
+          "obj": "hi_sewer_exit",
+          "text": "Durch die Kanalisation entkommen",
+          "duration": 3
+        }
+      ],
+      "desc": "Im Hof liegt ein Kanaldeckel. Darunter: Dunkelheit, Gestank und der direkteste Weg aus der Zitadelle.",
+      "ending": "Mit Stoff vor Mund und Nase watest du durch die Kanalisation, bis ein Gitter den Weg freigibt. Frische Luft. Freiheit."
+    }
+  ],
+  "npcs": [
+    {
+      "npc": "baronin",
+      "x": 30,
+      "y": 28
+    },
+    {
+      "npc": "professor",
+      "x": 15,
+      "y": 26
+    },
+    {
+      "npc": "direktor",
+      "x": 46,
+      "y": 17
+    },
+    {
+      "npc": "koch_ferdl",
+      "x": 5,
+      "y": 8
+    },
+    {
+      "npc": "schwester_adele",
+      "x": 27,
+      "y": 7
+    },
+    {
+      "npc": "falscher_felix",
+      "x": 40,
+      "y": 5
+    },
+    {
+      "npc": "ex_soldat_jaeger",
+      "x": 11,
+      "y": 7
+    },
+    {
+      "npc": "ex_polizist_lotz",
+      "x": 45,
+      "y": 8
+    },
+    {
+      "npc": "ex_arzt_doktor_brum",
+      "x": 7,
+      "y": 14
+    },
+    {
+      "npc": "schach_siegfried",
+      "x": 46,
+      "y": 16
+    },
+    {
+      "npc": "musiker_mika",
+      "x": 40,
+      "y": 18
+    },
+    {
+      "npc": "alter_hase_hans",
+      "x": 24,
+      "y": 20
+    },
+    {
+      "npc": "hof_horst",
+      "x": 41,
+      "y": 24,
+      "guard": true
+    },
+    {
+      "npc": "nacht_nessa",
+      "x": 13,
+      "y": 26,
+      "guard": true
+    },
+    {
+      "npc": "hundefuehrer_heiko",
+      "x": 32,
+      "y": 27,
+      "guard": true
+    },
+    {
+      "npc": "sniper_sina",
+      "x": 48,
+      "y": 28,
+      "guard": true
+    },
+    {
+      "npc": "techniker_timo",
+      "x": 19,
+      "y": 30
+    },
+    {
+      "npc": "geistlicher_gideon",
+      "x": 45,
+      "y": 31
+    }
+  ],
+  "guards": [
+    {
+      "npc": "wache_brocken",
+      "route": [
+        {
+          "x": 8,
+          "y": 11
+        },
+        {
+          "x": 34,
+          "y": 11
+        },
+        {
+          "x": 34,
+          "y": 17
+        },
+        {
+          "x": 34,
+          "y": 22
+        },
+        {
+          "x": 30,
+          "y": 22
+        }
+      ]
+    },
+    {
+      "npc": "wache_fink",
+      "route": [
+        {
+          "x": 6,
+          "y": 22
+        },
+        {
+          "x": 24,
+          "y": 22
+        },
+        {
+          "x": 44,
+          "y": 22
+        },
+        {
+          "x": 44,
+          "y": 29
+        }
+      ]
+    }
+  ],
+  "spawn": {
+    "x": 7,
+    "y": 16
+  },
+  "appell": {
+    "x": 38,
+    "y": 27
+  },
+  "playerBed": {
+    "x": 6,
+    "y": 13
+  },
+  "playerDesk": {
+    "x": 7,
+    "y": 15
+  },
+  "cell": {
+    "x": 6,
+    "y": 13,
+    "w": 4,
+    "h": 4
+  },
+  "decorSpots": {
+    "poster": {
+      "x": 7,
+      "y": 12
+    },
+    "flag": {
+      "x": 6,
+      "y": 12
+    },
+    "rug": {
+      "x": 7,
+      "y": 17
+    },
+    "plant": {
+      "x": 8,
+      "y": 17
+    },
+    "desk": {
+      "x": 7,
+      "y": 15
+    }
+  },
+  "schedule": [
+    {
+      "start": 360,
+      "end": 420,
+      "label": "Wecken (elektrisch)",
+      "type": "wake",
+      "time": "06:00"
+    },
+    {
+      "start": 420,
+      "end": 480,
+      "label": "Frühstück",
+      "type": "meal",
+      "time": "07:00"
+    },
+    {
+      "start": 480,
+      "end": 540,
+      "label": "Appell",
+      "type": "rollcall",
+      "time": "08:00"
+    },
+    {
+      "start": 540,
+      "end": 720,
+      "label": "Arbeitszeit",
+      "type": "work",
+      "time": "09:00"
+    },
+    {
+      "start": 720,
+      "end": 780,
+      "label": "Mittagessen",
+      "type": "meal",
+      "time": "12:00"
+    },
+    {
+      "start": 780,
+      "end": 900,
+      "label": "Hofgang",
+      "type": "yard",
+      "time": "13:00"
+    },
+    {
+      "start": 900,
+      "end": 960,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "15:00"
+    },
+    {
+      "start": 960,
+      "end": 1020,
+      "label": "Duschen",
+      "type": "shower",
+      "time": "16:00"
+    },
+    {
+      "start": 1020,
+      "end": 1080,
+      "label": "Zellenkontrolle",
+      "type": "search",
+      "time": "17:00"
+    },
+    {
+      "start": 1080,
+      "end": 1140,
+      "label": "Abendessen",
+      "type": "meal",
+      "time": "18:00"
+    },
+    {
+      "start": 1140,
+      "end": 1320,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "19:00"
+    },
+    {
+      "start": 1320,
+      "end": 360,
+      "label": "Nachtruhe",
+      "type": "night",
+      "time": "22:00"
+    }
+  ],
+  "maxGuards": 5
+}

@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "note": "Radio-Durchsagen, Zeitungen, Wandzettel, Tutorial-Tipps und Einleitungstext.",
+  "intro": {
+    "title": "PIXEL ESCAPE",
+    "text": "Fünf Gefängnisse. Acht Wege hinaus. Ein Kopf voller schlechter Ideen. Arbeite tagsüber, schmuggle nachts, bastle Werkzeug, tausche, stehle, bestich – und finde deinen eigenen Weg in die Freiheit."
+  },
+  "radio": [
+    {
+      "id": "r_st1",
+      "map": "stadt",
+      "station": "Radio Graustein 104,2",
+      "text": "Achtung, Insassen: Das Wetter bleibt wechselhaft. Passen Sie auf Ihre Wäsche auf – und auf alles andere."
+    },
+    {
+      "id": "r_st2",
+      "map": "stadt",
+      "station": "Radio Graustein 104,2",
+      "text": "Der Kiosk meldet: Schokoriegel sind wieder vorrätig. Die Warteliste ist lang. Sehr lang."
+    },
+    {
+      "id": "r_st3",
+      "map": "stadt",
+      "station": "Radio Graustein 104,2",
+      "text": "Die Anstaltsleitung erinnert daran, dass Appell um 08:00 und 20:00 stattfindet. Pünktlichkeit ist eine Tugend. Fehlen kostet Verdacht."
+    },
+    {
+      "id": "r_st4",
+      "map": "stadt",
+      "station": "Radio Graustein 104,2",
+      "text": "Verkehrsmeldung: Auf dem Hof steht ein Müllwagen. Bitte nicht einsteigen. Wir wiederholen: Bitte nicht einsteigen."
+    },
+    {
+      "id": "r_ho1",
+      "map": "hochsicherheit",
+      "station": "Zitadelle FM 88,8",
+      "text": "Sicherheitsstufe Rot bleibt bestehen. Die Laserschranken im Ostgang sind scharf. Bitte nicht berühren. Bitte nicht austricksen."
+    },
+    {
+      "id": "r_ho2",
+      "map": "hochsicherheit",
+      "station": "Zitadelle FM 88,8",
+      "text": "Die Direktion weist darauf hin: Das Betreten der Sicherheitszentrale ist nur mit Genehmigung gestattet. Und mit einem sehr guten Grund."
+    },
+    {
+      "id": "r_ho3",
+      "map": "hochsicherheit",
+      "station": "Zitadelle FM 88,8",
+      "text": "Wetterbericht: Dichter Nebel. Die Sicht beträgt weniger als sieben Meter. Die Wachen sehen weniger. Wir sagen das nur ungern."
+    },
+    {
+      "id": "r_ho4",
+      "map": "hochsicherheit",
+      "station": "Zitadelle FM 88,8",
+      "text": "Der Professor wird gebeten, sein Experiment mit Seife einzustellen. Der Hausmeister wird gebeten, nicht zu fragen."
+    },
+    {
+      "id": "r_in1",
+      "map": "insel",
+      "station": "Inselwelle 91,5",
+      "text": "Sturmwarnung für die Totenklippe. Bei Gewitter bitte drinnen bleiben. Oder draußen, wenn Sie einen sehr guten Grund haben."
+    },
+    {
+      "id": "r_in2",
+      "map": "insel",
+      "station": "Inselwelle 91,5",
+      "text": "Der Versorgungskahn läuft heute Abend aus. Die Wache am Kai sucht noch nach ihrem Kuchen. Oder nach Mut."
+    },
+    {
+      "id": "r_in3",
+      "map": "insel",
+      "station": "Inselwelle 91,5",
+      "text": "Die Klippen im Westen sind rutschig. Das ist kein Unfall. Das ist Geologie."
+    },
+    {
+      "id": "r_in4",
+      "map": "insel",
+      "station": "Inselwelle 91,5",
+      "text": "Koch Ananas-Anna gibt bekannt: Ab heute gibt es Ananas zu jeder Mahlzeit. Die Insassen bitten um Gnade."
+    },
+    {
+      "id": "r_wu1",
+      "map": "wueste",
+      "station": "Wüstenfunk 107,1",
+      "text": "Hitzewarnung! Trinken Sie Wasser. Nein, mehr Wasser. Wir meinen es ernst."
+    },
+    {
+      "id": "r_wu2",
+      "map": "wueste",
+      "station": "Wüstenfunk 107,1",
+      "text": "Ein Sandsturm nähert sich aus Südwesten. Die Sicht sinkt auf unter fünf Meter. Perfekt für einen Spaziergang, wenn Sie einen Umhang haben."
+    },
+    {
+      "id": "r_wu3",
+      "map": "wueste",
+      "station": "Wüstenfunk 107,1",
+      "text": "Die Fahrzeughalle bleibt gesperrt. Besonders für Carlos. Besonders für alle anderen."
+    },
+    {
+      "id": "r_wu4",
+      "map": "wueste",
+      "station": "Wüstenfunk 107,1",
+      "text": "Wache Dürr bittet um eine Spende in Flaschenform. Jede Flasche zählt. Wirklich jede."
+    },
+    {
+      "id": "r_sc1",
+      "map": "schnee",
+      "station": "Gletscherfunk 99,9",
+      "text": "Schneetreiben erwartet. Die Sicht sinkt. Die Temperaturen sinken schneller."
+    },
+    {
+      "id": "r_sc2",
+      "map": "schnee",
+      "station": "Gletscherfunk 99,9",
+      "text": "Die Seilbahn verkehrt planmäßig – sobald jemand die Steuerung aktiviert, eine Marke vorzeigt und den Schlüssel dabeihat."
+    },
+    {
+      "id": "r_sc3",
+      "map": "schnee",
+      "station": "Gletscherfunk 99,9",
+      "text": "Lawinenwarnstufe Zwei. Bitte nicht schreien. Bitte nicht sprengen. Wir meinen Sie."
+    },
+    {
+      "id": "r_sc4",
+      "map": "schnee",
+      "station": "Gletscherfunk 99,9",
+      "text": "Schwester Flocke strickt wieder Socken. Wer sie verliert, kommt barfuß zurück. Wache Frostbeule kann ein Lied davon singen."
+    }
+  ],
+  "newspapers": [
+    {
+      "id": "n_st1",
+      "map": "stadt",
+      "title": "Der Grausteinbote",
+      "issue": "Ausgabe 412",
+      "headline": "Beton hält länger als Versprechen",
+      "text": "Die Stadtverwaltung lobt die Sanierung des Gefängnisses Graustein. Besonders die Mauern seien „außergewöhnlich stabil“. Ein Sprecher der Insassen widersprach: „Man muss nur lange genug schaben.“ Die Anstaltsleitung dementiert Gerüchte über einen Wäschewagen, der angeblich jeden Abend das Gelände verlässt. Der Kiosk meldet Rekordumsätze bei Klebeband."
+    },
+    {
+      "id": "n_ho1",
+      "map": "hochsicherheit",
+      "title": "Zitadellen-Anzeiger",
+      "issue": "Ausgabe 77",
+      "headline": "Sicherheitszentrale jetzt noch sicherer",
+      "text": "Nach einer Reihe „bedauerlicher Zwischenfälle“ hat die Zitadelle Eisenklamm ihre Laser neu kalibriert. Die Direktorin spricht von „Zuständen wie im Museum“. Der Professor für angewandte Physik bot an, die Anlage zu begutachten. Das Angebot wurde „wohlwollend ignoriert“. Ein Hubschrauber im Hof dient ausschließlich dienstlichen Zwecken."
+    },
+    {
+      "id": "n_in1",
+      "map": "insel",
+      "title": "Totenklippen-Kurier",
+      "issue": "Ausgabe 19",
+      "headline": "Insel sucht dringend neue Ananas-Rezepte",
+      "text": "Die Küche der Strafkolonie Totenklippe meldet einen dramatischen Mangel an Abwechslung. Köchin Anna kündigte an, das Problem mit noch mehr Ananas zu lösen. Unterdessen warnen Fischer vor einem „sehr höflichen“ Versorgungskahn, der angeblich jeden Abend am Steg anlegt. Die Wache am Kai war für eine Stellungnahme nicht zu erreichen – sie sucht Kuchen."
+    },
+    {
+      "id": "n_wu1",
+      "map": "wueste",
+      "title": "Die Oase",
+      "issue": "Ausgabe 203",
+      "headline": "Wasser wird knapp – Sand im Überfluss",
+      "text": "Die Festung Sandsturm kämpft mit anhaltender Trockenheit. Der Scheich rief zum sparsamen Umgang mit Wasser auf und kündigte gleichzeitig eine Preiserhöhung an. Mechaniker Carlos versichert, dass der alte Pick-up „nur noch ein kleines Zündproblem“ habe. Die Fahrzeughalle bleibt gesperrt. Ein Sandsturm wird für Donnerstag erwartet; die Wachen freuen sich auf schlechte Sicht."
+    },
+    {
+      "id": "n_sc1",
+      "map": "schnee",
+      "title": "Gipfelblick",
+      "issue": "Ausgabe 64",
+      "headline": "Seilbahn fährt wieder – angeblich",
+      "text": "Die Bergfestung Frostgipfel meldet Fortschritte bei der Instandsetzung der Seilbahn. Techniker Sven zeigt sich „vorsichtig optimistisch“. General Frost kündigte eine Inspektion der Hänge an. Eine Lawine wurde für das Wochenende nicht ausgeschlossen; die Küche empfiehlt warme Suppe. Schwester Flocke verteilt Socken."
+    },
+    {
+      "id": "n_all1",
+      "map": "stadt",
+      "title": "Die Ausbruchs-Zeitung",
+      "issue": "Sonderausgabe",
+      "headline": "Acht Wege aus jedem Gefängnis – Experten raten zu Geduld",
+      "text": "Eine Studie der Vereinigung unabhängiger Gefängnisexperten kommt zu dem Ergebnis, dass jedes Gefängnis mindestens acht rationale Fluchtwege besitzt. Die meisten davon führen an Wachen vorbei. Die zweitbeste Methode sei Bestechung, die beste ein guter Plan. Die schlechteste Methode sei, den Plan laut im Hof zu erzählen. Der Kiosk verkauft dazu passend Klebeband, Papier und Schokolade."
+    }
+  ],
+  "notes": [
+    {
+      "id": "w_st1",
+      "map": "stadt",
+      "title": "Zettel an der Zellenwand",
+      "text": "Tag 12: Der Boden im Waschraum ist weicher, als er aussieht. Wenn du eine Löffel-Schaufel hast, grabe nicht direkt neben der Maschine. Die Zwei-Waschgang-Wache ist dann noch wacher."
+    },
+    {
+      "id": "w_st2",
+      "map": "stadt",
+      "title": "Kritzelei im Hof",
+      "text": "Der Zaun im Süden ist alt. Drahtschneider nehmen, drei Sekunden sägen, durchschlüpfen. Aber die Wache im Hof mag keine lauten Geräusche."
+    },
+    {
+      "id": "w_st3",
+      "map": "stadt",
+      "title": "Kantinen-Notiz",
+      "text": "Lüftungsschacht hinter dem Kiosk: Schraubendreher, Licht, ein Seil. Dann kann dich niemand mehr sehen. Außer der Koch. Der winkt aber nur."
+    },
+    {
+      "id": "w_st4",
+      "map": "stadt",
+      "title": "Brief eines Unbekannten",
+      "text": "Wer eine Uniform und einen falschen Ausweis hat, kommt am Haupttor vorbei. Der Trick ist nicht, selbstsicher zu gehen. Der Trick ist, gelangweilt zu gehen."
+    },
+    {
+      "id": "w_ho1",
+      "map": "hochsicherheit",
+      "title": "Wandritzung am Zellenkorridor",
+      "text": "Die Laserschranken im Ostgang sind mit der Sicherheitszentrale verbunden. Ein Laser-Chip überlistet sie. Die Zentrale ist gesperrt. Viel Glück."
+    },
+    {
+      "id": "w_ho2",
+      "map": "hochsicherheit",
+      "title": "Zettel im Spind",
+      "text": "Heli im Hof: Treibstoff, Heißverdrahtung, Konsole. Drei Schritte, dann Himmel. Der Lärm ist egal, wenn du schon weg bist."
+    },
+    {
+      "id": "w_ho3",
+      "map": "hochsicherheit",
+      "title": "Kantine, unterer Tisch",
+      "text": "Feueralarm zieht alle Wachen an. Alle. Wenn du einen Feuerzeug hast und schnell bist, gehört der Betriebshof für eine Minute dir."
+    },
+    {
+      "id": "w_ho4",
+      "map": "hochsicherheit",
+      "title": "Tagebuchseite",
+      "text": "Die Kanalisation im Hof riecht schlimmer als die Kantine. Der Deckel braucht einen Schraubenschlüssel. Stoff vor Mund und Nase hilft. Ein wenig."
+    },
+    {
+      "id": "w_in1",
+      "map": "insel",
+      "title": "Flaschenpost am Strand",
+      "text": "Das Ruderboot am Steg braucht ein Reparatur-Set und ein Paar Ruder. Wenn du beides hast, rudere nach Süden. Die Strömung hilft."
+    },
+    {
+      "id": "w_in2",
+      "map": "insel",
+      "title": "Kritzelei an der Baracke",
+      "text": "Kanalgitter unter der Baracke: Schraubenschlüssel, Stoff für die Nase. Drei Schritte, dann bist du am Ufer. Frische Luft inklusive."
+    },
+    {
+      "id": "w_in3",
+      "map": "insel",
+      "title": "Klippenwarnung",
+      "text": "Westklippe: Seil befestigen, abseilen, unten links weiter. Nur für Leute mit starken Nerven und einem guten Knoten."
+    },
+    {
+      "id": "w_in4",
+      "map": "insel",
+      "title": "Sturmglocken-Notiz",
+      "text": "Bei Sturmglocke rennen alle zur Kantine. Der Rettungsbootsteg ist dann unbewacht. Eine Leuchtfackel wäre ein guter Anfang."
+    },
+    {
+      "id": "w_wu1",
+      "map": "wueste",
+      "title": "In den Stollen geritzt",
+      "text": "Spitzhacke, zwei Stöße, dann ins Freie. Der Stollen ist alt, aber er hält. Meistens."
+    },
+    {
+      "id": "w_wu2",
+      "map": "wueste",
+      "title": "Sandiges Papier",
+      "text": "Sandsturm = unsichtbar. Sandbrille und Umhang, dann durch die Sturmklappe. Die Wachen sehen dich nicht. Du siehst sie auch nicht. Fair."
+    },
+    {
+      "id": "w_wu3",
+      "map": "wueste",
+      "title": "Werkstattkritzelei",
+      "text": "Der Pick-up läuft, wenn der Verteiler drin ist und die Heißverdrahtung sitzt. Sprit nicht vergessen. Der Motor säuft wie Ochs."
+    },
+    {
+      "id": "w_wu4",
+      "map": "wueste",
+      "title": "Oasen-Nachricht",
+      "text": "Wasserventil an der Oase: Schraubenschlüssel und Plan. Dann in die Leitung steigen. Nicht elegant, aber trocken."
+    },
+    {
+      "id": "w_sc1",
+      "map": "schnee",
+      "title": "In Eis geritzt",
+      "text": "Seilbahn: Marke und Schlüssel. Steuerung aktivieren, einsteigen, Tal. Einfach. Wenn man beides hat."
+    },
+    {
+      "id": "w_sc2",
+      "map": "schnee",
+      "title": "Notiz am Gletscher",
+      "text": "Lawine: Sprengsatz an der Rinne, Schneebrille auf, durch den Osthang. Der Knall ist gewollt."
+    },
+    {
+      "id": "w_sc3",
+      "map": "schnee",
+      "title": "Werkstattzettel",
+      "text": "Das Schneemobil springt mit Heißverdrahtung und Sprit. Der Rest ist Gleichgewicht. Und Mut."
+    },
+    {
+      "id": "w_sc4",
+      "map": "schnee",
+      "title": "Zettel unter dem Kissen",
+      "text": "Heizungsschacht in der Baracke: Schraubendreher und Licht. Danach ist es warm und still. Und draußen."
+    }
+  ],
+  "tips": [
+    "Bewege dich mit WASD oder den Pfeiltasten. Mit Shift rennst du, solange du Ausdauer hast.",
+    "Drücke E, um mit Möbeln, NPCs, Fluchtobjekten und Hinweisen zu interagieren. Der gelbe Rahmen zeigt dein Ziel.",
+    "Drücke I für Inventar, Werte, Ruf und Aufträge. Du hast 12 Plätze in der Tasche.",
+    "Drücke C für das Crafting-Menü. 103 Rezepte in 7 Kategorien warten auf dich – filtere nach „herstellbar“.",
+    "Drücke M für die große Karte: Zoomen, Marker setzen, Fluchtroute einzeichnen und Räume entdecken.",
+    "Die Minimap oben rechts zeigt nur Räume, die du schon betreten hast. Wachen sind rot, NPCs gelb, Ziele blau.",
+    "Der Verdachtsbalken steigt, wenn Wachen dich in Sperrzonen oder bei Straftaten sehen. Bei 100% wird Alarm ausgelöst.",
+    "Wachen in der Nähe können dich festnehmen. Wehre dich mit der Leertaste – aber gegen zwei Wachen hilft Weglaufen besser.",
+    "Bei einer Festnahme landest du in Einzelhaft. Schmuggelware wird konfisziert und du verlierst etwas Geld.",
+    "Zweimal täglich (laut Tagesplan) findet eine Zellenkontrolle statt. Verstecke Schmuggelware vorher im Schreibtisch.",
+    "Dein Schreibtisch in der Zelle ist Versteck und Einrichtungsmenü zugleich: Poster, Teppich, Pflanze, Radio und Fahne.",
+    "Arbeite während der Arbeitszeit (laut Tagesplan) am Arbeitstisch, um Geld zu verdienen. Geld brauchst du für den Kiosk und für Bestechungen.",
+    "Beim Händler kannst du kaufen und verkaufen. Bei NPCs kannst du tauschen – jede Wache und jeder Insasse hat eine Schwäche.",
+    "Bestehlen kannst du jeden NPC. Das klappt öfter mit hoher Intelligenz und Stärke. Bei Fehlschlag steigt dein Verdacht.",
+    "Trainiere an Hantelbank, Laufband, Bücherregal, Krankenstation und Waschbecken deine fünf Werte.",
+    "Jedes Gefängnis hat acht Ausbruchspläne. Öffne den Ausbruchsplan-HUD unten rechts für Schritte und Tipps.",
+    "Fluchtobjekte sind mit einem blauen Diamanten markiert, wenn du sie als Nächstes brauchst. Drücke E, um sie zu benutzen.",
+    "Mahlzeiten gibt es in der Kantine zu den Essenszeiten. Ein voller Magen bedeutet mehr Ausdauer.",
+    "Nachts (22:00–06:00) kannst du in deinem Bett schlafen, um zum nächsten Tag zu springen. Das spart Wartezeit.",
+    "Ab 22:00 solltest du nicht mehr in Sperrzonen erwischt werden. Wachen sehen nachts kürzer, aber aufmerksamer.",
+    "Jeder NPC hat eine Nebenquest. Erledige sie für Geld, Ruf und nützliche Gegenstände.",
+    "Ruf bei einer Gruppe senkt die Preise im Laden und macht Bestechungen günstiger. Stehlen senkt den Ruf.",
+    "Dein Spielstand wird automatisch gespeichert. Du kannst jederzeit eine Pause machen und später weiterspielen.",
+    "Nach einer gelungenen Flucht kannst du im Endlosmodus weiterspielen und weitere Wege ausprobieren."
+  ]
+}

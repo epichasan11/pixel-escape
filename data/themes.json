@@ -1,0 +1,169 @@
+{
+  "version": 2,
+  "note": "Wetter, Musik und Theme-Metadaten. Alle Farbpaletten liegen zentral in /assets/palettes.json.",
+  "themes": {
+    "stadt": {
+      "name": "Stadtgefängnis",
+      "weather": [
+        {
+          "type": "rain",
+          "label": "Regen",
+          "vision": 0.88,
+          "weight": 3
+        },
+        {
+          "type": "fog",
+          "label": "Nebel",
+          "vision": 0.72,
+          "weight": 2
+        },
+        {
+          "type": "clear",
+          "label": "Bewölkt",
+          "vision": 1,
+          "weight": 2
+        },
+        {
+          "type": "storm",
+          "label": "Gewitter",
+          "vision": 0.8,
+          "weight": 1
+        }
+      ],
+      "audio": {
+        "tempo": 118,
+        "wave": "square",
+        "root": 0,
+        "mood": "stadt"
+      }
+    },
+    "hochsicherheit": {
+      "name": "Hochsicherheitsgefängnis",
+      "weather": [
+        {
+          "type": "fog",
+          "label": "Dichter Nebel",
+          "vision": 0.7,
+          "weight": 3
+        },
+        {
+          "type": "clear",
+          "label": "Klar",
+          "vision": 1,
+          "weight": 2
+        },
+        {
+          "type": "rain",
+          "label": "Nieselregen",
+          "vision": 0.88,
+          "weight": 2
+        }
+      ],
+      "audio": {
+        "tempo": 132,
+        "wave": "square",
+        "root": -3,
+        "mood": "hochsicherheit"
+      }
+    },
+    "insel": {
+      "name": "Insel-Gefängnis",
+      "weather": [
+        {
+          "type": "storm",
+          "label": "Sturm",
+          "vision": 0.78,
+          "weight": 3
+        },
+        {
+          "type": "rain",
+          "label": "Regenschauer",
+          "vision": 0.88,
+          "weight": 2
+        },
+        {
+          "type": "fog",
+          "label": "Seenebel",
+          "vision": 0.72,
+          "weight": 2
+        },
+        {
+          "type": "clear",
+          "label": "Sonnig",
+          "vision": 1,
+          "weight": 2
+        }
+      ],
+      "audio": {
+        "tempo": 106,
+        "wave": "triangle",
+        "root": -5,
+        "mood": "insel"
+      }
+    },
+    "wueste": {
+      "name": "Wüstengefängnis",
+      "weather": [
+        {
+          "type": "sandstorm",
+          "label": "Sandsturm",
+          "vision": 0.68,
+          "weight": 3
+        },
+        {
+          "type": "clear",
+          "label": "Sengende Hitze",
+          "vision": 1,
+          "weight": 3
+        },
+        {
+          "type": "fog",
+          "label": "Staubdunst",
+          "vision": 0.78,
+          "weight": 1
+        }
+      ],
+      "audio": {
+        "tempo": 112,
+        "wave": "square",
+        "root": -7,
+        "mood": "wueste"
+      }
+    },
+    "schnee": {
+      "name": "Schnee-Bergfestung",
+      "weather": [
+        {
+          "type": "snow",
+          "label": "Schneetreiben",
+          "vision": 0.8,
+          "weight": 3
+        },
+        {
+          "type": "fog",
+          "label": "Eisnebel",
+          "vision": 0.68,
+          "weight": 2
+        },
+        {
+          "type": "clear",
+          "label": "Klirrende Kälte",
+          "vision": 1,
+          "weight": 2
+        },
+        {
+          "type": "storm",
+          "label": "Schneesturm",
+          "vision": 0.66,
+          "weight": 1
+        }
+      ],
+      "audio": {
+        "tempo": 96,
+        "wave": "triangle",
+        "root": 2,
+        "mood": "schnee"
+      }
+    }
+  }
+}

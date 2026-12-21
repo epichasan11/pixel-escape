@@ -1,0 +1,1158 @@
+{
+  "version": 1,
+  "note": "103 Rezepte in 7 Kategorien (je mindestens 10). needs = Zutaten-IDs aus items.json, out = Ergebnis-ID.",
+  "recipes": [
+    {
+      "id": "r01",
+      "out": "rope",
+      "needs": [
+        "sheet",
+        "sheet",
+        "sheet"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Drei Laken, fest geflochten."
+    },
+    {
+      "id": "r02",
+      "out": "escape_rope",
+      "needs": [
+        "rope",
+        "sheet",
+        "tape"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Fluchtseil mit Schlaufe."
+    },
+    {
+      "id": "r03",
+      "out": "grappling_hook",
+      "needs": [
+        "bar",
+        "file",
+        "rope"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Haken für Klippen und Schluchten."
+    },
+    {
+      "id": "r04",
+      "out": "shovel",
+      "needs": [
+        "bar",
+        "plank",
+        "tape"
+      ],
+      "category": "werkzeug",
+      "hint": "Zum Graben. Sehr laut."
+    },
+    {
+      "id": "r05",
+      "out": "pickaxe",
+      "needs": [
+        "shovel",
+        "bar"
+      ],
+      "category": "werkzeug",
+      "hint": "Die schnellere Schaufel."
+    },
+    {
+      "id": "r06",
+      "out": "cutters",
+      "needs": [
+        "bar",
+        "bar",
+        "spring"
+      ],
+      "category": "werkzeug",
+      "hint": "Für Zäune und Maschendraht."
+    },
+    {
+      "id": "r07",
+      "out": "saw",
+      "needs": [
+        "file",
+        "bar",
+        "tape"
+      ],
+      "category": "werkzeug",
+      "hint": "Sägt Gitterstäbe durch."
+    },
+    {
+      "id": "r08",
+      "out": "lockpick",
+      "needs": [
+        "file",
+        "bar"
+      ],
+      "category": "werkzeug",
+      "hint": "Dietrich aus Federstahl."
+    },
+    {
+      "id": "r09",
+      "out": "screwdriver",
+      "needs": [
+        "bar",
+        "plastic",
+        "file"
+      ],
+      "category": "werkzeug",
+      "hint": "Für Lüftungsgitter und Schrauben."
+    },
+    {
+      "id": "r10",
+      "out": "hammer",
+      "needs": [
+        "bar",
+        "plank",
+        "tape"
+      ],
+      "category": "werkzeug",
+      "hint": "Macht alles passend."
+    },
+    {
+      "id": "r11",
+      "out": "wrench",
+      "needs": [
+        "bar",
+        "bolt",
+        "file"
+      ],
+      "category": "werkzeug",
+      "hint": "Für Ventile, Muttern und Rohre."
+    },
+    {
+      "id": "r12",
+      "out": "shiv",
+      "needs": [
+        "bar",
+        "file",
+        "cloth"
+      ],
+      "category": "waffen",
+      "hint": "Nahkampfwaffe mit Griff."
+    },
+    {
+      "id": "r13",
+      "out": "slingshot",
+      "needs": [
+        "plank",
+        "spring",
+        "cloth"
+      ],
+      "category": "waffen",
+      "hint": "Für Ablenkungen aus der Ferne."
+    },
+    {
+      "id": "r14",
+      "out": "ladder",
+      "needs": [
+        "plank",
+        "plank",
+        "plank",
+        "rope"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Sturmleiter für hohe Mauern."
+    },
+    {
+      "id": "r15",
+      "out": "tunnel_support",
+      "needs": [
+        "plank",
+        "plank",
+        "nail"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Stützt jeden Stollen."
+    },
+    {
+      "id": "r16",
+      "out": "idcard",
+      "needs": [
+        "paper",
+        "pen",
+        "tape"
+      ],
+      "category": "verkleidung",
+      "hint": "Fast ein echter Ausweis."
+    },
+    {
+      "id": "r17",
+      "out": "keycard",
+      "needs": [
+        "plastic",
+        "wire",
+        "dye"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Schlüsselkarte zum Selbermachen."
+    },
+    {
+      "id": "r18",
+      "out": "uniform",
+      "needs": [
+        "sheet",
+        "sheet",
+        "dye",
+        "tape"
+      ],
+      "category": "verkleidung",
+      "hint": "Blaue Uniform aus Bettwäsche."
+    },
+    {
+      "id": "r19",
+      "out": "lighter",
+      "needs": [
+        "plastic",
+        "spring",
+        "battery"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Funken aus Feder und Batterie."
+    },
+    {
+      "id": "r20",
+      "out": "accelerant",
+      "needs": [
+        "fuel",
+        "cloth",
+        "glass"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Macht Feuer schneller."
+    },
+    {
+      "id": "r21",
+      "out": "smoke_bomb",
+      "needs": [
+        "chemicals",
+        "paper",
+        "tape"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Nebel für den großen Auftritt."
+    },
+    {
+      "id": "r22",
+      "out": "stink_bomb",
+      "needs": [
+        "chemicals",
+        "tin",
+        "cloth"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Riecht schlimmer als die Kantine."
+    },
+    {
+      "id": "r23",
+      "out": "firecracker",
+      "needs": [
+        "paper",
+        "chemicals",
+        "matches"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Lauter Knall, kurzer Schreck."
+    },
+    {
+      "id": "r24",
+      "out": "flare",
+      "needs": [
+        "chemicals",
+        "cloth",
+        "paper"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Rote Leuchtfackel für Alarme."
+    },
+    {
+      "id": "r25",
+      "out": "fake_gun",
+      "needs": [
+        "plank",
+        "tape",
+        "dye"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Attrappe mit großer Wirkung."
+    },
+    {
+      "id": "r26",
+      "out": "plan",
+      "needs": [
+        "paper",
+        "pen",
+        "chalk"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Fluchtplan mit Pfeilen."
+    },
+    {
+      "id": "r27",
+      "out": "hotwire_kit",
+      "needs": [
+        "wire",
+        "plastic",
+        "battery"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Für Motoren ohne Schlüssel."
+    },
+    {
+      "id": "r28",
+      "out": "laser_chip",
+      "needs": [
+        "plastic",
+        "wire",
+        "spring",
+        "glass"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Chip gegen Laserschranken."
+    },
+    {
+      "id": "r29",
+      "out": "toolbox",
+      "needs": [
+        "scrap",
+        "bar",
+        "tape"
+      ],
+      "category": "werkzeug",
+      "hint": "Werkzeugkasten als Geschenk."
+    },
+    {
+      "id": "r30",
+      "out": "boat_kit",
+      "needs": [
+        "plank",
+        "tape",
+        "glue"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Macht Ruderboote flott."
+    },
+    {
+      "id": "r31",
+      "out": "oars",
+      "needs": [
+        "plank",
+        "plank",
+        "tape"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Zwei Ruder für die Flucht."
+    },
+    {
+      "id": "r32",
+      "out": "snowshoes",
+      "needs": [
+        "plank",
+        "rope",
+        "tape"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Für tiefen Schnee."
+    },
+    {
+      "id": "r33",
+      "out": "ice_axe",
+      "needs": [
+        "pickaxe",
+        "bar",
+        "tape"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Pickel für Gletscher und Eis."
+    },
+    {
+      "id": "r34",
+      "out": "sand_goggles",
+      "needs": [
+        "cloth",
+        "plastic",
+        "tape"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Schutz gegen Sandstürme."
+    },
+    {
+      "id": "r35",
+      "out": "snow_goggles",
+      "needs": [
+        "cloth",
+        "glass",
+        "tape"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Schutz gegen Schneetreiben."
+    },
+    {
+      "id": "r36",
+      "out": "desert_cloak",
+      "needs": [
+        "sheet",
+        "sheet",
+        "cloth",
+        "dye"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Umhang gegen Sand und Sonne."
+    },
+    {
+      "id": "r37",
+      "out": "winter_coat",
+      "needs": [
+        "sheet",
+        "sheet",
+        "cloth",
+        "thread"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Warmer Mantel für Eis und Wind."
+    },
+    {
+      "id": "r38",
+      "out": "avalanche_charge",
+      "needs": [
+        "chemicals",
+        "fuel",
+        "firecracker"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Löst eine Lawine aus."
+    },
+    {
+      "id": "r39",
+      "out": "engine_part",
+      "needs": [
+        "scrap",
+        "bolt",
+        "wire"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Zündverteiler für alte Motoren."
+    },
+    {
+      "id": "r40",
+      "out": "cable_key",
+      "needs": [
+        "bolt",
+        "file",
+        "plastic"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Nachgemachter Seilbahnschlüssel."
+    },
+    {
+      "id": "r41",
+      "out": "sandwich",
+      "needs": [
+        "bread",
+        "cheese",
+        "bread"
+      ],
+      "category": "medizin_essen",
+      "hint": "Brot, Käse, Brot."
+    },
+    {
+      "id": "r42",
+      "out": "soup",
+      "needs": [
+        "tin",
+        "water",
+        "coal"
+      ],
+      "category": "medizin_essen",
+      "hint": "Dosensuppe auf dem Ofen."
+    },
+    {
+      "id": "r43",
+      "out": "cake",
+      "needs": [
+        "bread",
+        "choco",
+        "milk"
+      ],
+      "category": "medizin_essen",
+      "hint": "Schokokuchen für Bestechungen."
+    },
+    {
+      "id": "r44",
+      "out": "coffee",
+      "needs": [
+        "water",
+        "choco",
+        "coal"
+      ],
+      "category": "medizin_essen",
+      "hint": "Gefängnis-Mokka, extra stark."
+    },
+    {
+      "id": "r45",
+      "out": "energydrink",
+      "needs": [
+        "water",
+        "choco",
+        "chemicals",
+        "tin"
+      ],
+      "category": "medizin_essen",
+      "hint": "Nicht nachmachen. Wirklich."
+    },
+    {
+      "id": "r46",
+      "out": "pruno",
+      "needs": [
+        "apple",
+        "apple",
+        "water",
+        "tin"
+      ],
+      "category": "medizin_essen",
+      "hint": "Selbstgebranntes aus Äpfeln."
+    },
+    {
+      "id": "r47",
+      "out": "cookie",
+      "needs": [
+        "bread",
+        "choco"
+      ],
+      "category": "medizin_essen",
+      "hint": "Kleiner Schoko-Keks."
+    },
+    {
+      "id": "r48",
+      "out": "prison_pizza",
+      "needs": [
+        "bread",
+        "cheese",
+        "tin"
+      ],
+      "category": "medizin_essen",
+      "hint": "Die Pizza der Wahrheit."
+    },
+    {
+      "id": "r49",
+      "out": "energy_bar",
+      "needs": [
+        "choco",
+        "choco",
+        "bread"
+      ],
+      "category": "medizin_essen",
+      "hint": "Extrem süße Energiereserve."
+    },
+    {
+      "id": "r50",
+      "out": "stew",
+      "needs": [
+        "tin",
+        "bread",
+        "water",
+        "apple"
+      ],
+      "category": "medizin_essen",
+      "hint": "Hafteintopf aus Resten."
+    },
+    {
+      "id": "r51",
+      "out": "bandage",
+      "needs": [
+        "cloth",
+        "water",
+        "soap"
+      ],
+      "category": "medizin_essen",
+      "hint": "Sauberer Verband."
+    },
+    {
+      "id": "r52",
+      "out": "painkillers",
+      "needs": [
+        "paper",
+        "chalk",
+        "water"
+      ],
+      "category": "medizin_essen",
+      "hint": "Placebo mit Nebenwirkungen."
+    },
+    {
+      "id": "r53",
+      "out": "vitamin_shot",
+      "needs": [
+        "apple",
+        "chemicals",
+        "water"
+      ],
+      "category": "medizin_essen",
+      "hint": "Vitamin-Kur aus der Apotheke des Vertrauens."
+    },
+    {
+      "id": "r54",
+      "out": "poster",
+      "needs": [
+        "paper",
+        "dye",
+        "pen"
+      ],
+      "category": "deko",
+      "hint": "Poster für die Zelle."
+    },
+    {
+      "id": "r55",
+      "out": "rug",
+      "needs": [
+        "cloth",
+        "cloth",
+        "sheet"
+      ],
+      "category": "deko",
+      "hint": "Weicher Zellteppich."
+    },
+    {
+      "id": "r56",
+      "out": "plant",
+      "needs": [
+        "tin",
+        "seed",
+        "water"
+      ],
+      "category": "deko",
+      "hint": "Topfpflanze in der Blechdose."
+    },
+    {
+      "id": "r57",
+      "out": "desk_radio",
+      "needs": [
+        "plastic",
+        "wire",
+        "battery",
+        "tin"
+      ],
+      "category": "elektronik",
+      "hint": "Kofferradio für den Tisch."
+    },
+    {
+      "id": "r58",
+      "out": "desk_lamp",
+      "needs": [
+        "tin",
+        "wire",
+        "battery",
+        "plastic"
+      ],
+      "category": "deko",
+      "hint": "Schreibtischlampe."
+    },
+    {
+      "id": "r59",
+      "out": "photo_frame",
+      "needs": [
+        "paper",
+        "glass",
+        "plank",
+        "tape"
+      ],
+      "category": "deko",
+      "hint": "Bilderrahmen für den Tisch."
+    },
+    {
+      "id": "r60",
+      "out": "cell_flag",
+      "needs": [
+        "cloth",
+        "dye",
+        "pen"
+      ],
+      "category": "deko",
+      "hint": "Zellenfahne zum Aufhängen."
+    },
+    {
+      "id": "r61",
+      "out": "plush_toy",
+      "needs": [
+        "cloth",
+        "thread",
+        "sheet"
+      ],
+      "category": "deko",
+      "hint": "Stoffhase mit einem Ohr."
+    },
+    {
+      "id": "r62",
+      "out": "bracelet",
+      "needs": [
+        "wire",
+        "plastic",
+        "tape"
+      ],
+      "category": "deko",
+      "hint": "Glücksarmband."
+    },
+    {
+      "id": "r63",
+      "out": "ring",
+      "needs": [
+        "bar",
+        "file",
+        "glass"
+      ],
+      "category": "deko",
+      "hint": "Klunker aus Glas und Eisen."
+    },
+    {
+      "id": "r64",
+      "out": "fishing_rod",
+      "needs": [
+        "plank",
+        "rope",
+        "wire"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Angel für die Insel."
+    },
+    {
+      "id": "r65",
+      "out": "water_filter",
+      "needs": [
+        "tin",
+        "cloth",
+        "sand",
+        "plastic"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Wasserfilter für schlimme Zeiten."
+    },
+    {
+      "id": "r66",
+      "out": "barbell",
+      "needs": [
+        "bar",
+        "bar",
+        "tape"
+      ],
+      "category": "werkzeug",
+      "hint": "Hantel aus zwei Stangen."
+    },
+    {
+      "id": "r67",
+      "out": "chess_set",
+      "needs": [
+        "plank",
+        "chalk",
+        "pen"
+      ],
+      "category": "deko",
+      "hint": "Schachbrett für kluge Köpfe."
+    },
+    {
+      "id": "r68",
+      "out": "muffin",
+      "needs": [
+        "bread",
+        "milk",
+        "choco"
+      ],
+      "category": "medizin_essen",
+      "hint": "Gefängnis-Muffin."
+    },
+    {
+      "id": "r69",
+      "out": "file",
+      "needs": [
+        "bar",
+        "scrap",
+        "bolt"
+      ],
+      "category": "werkzeug",
+      "hint": "Aus Eisenstange, Schrott und Schraube geschliffen."
+    },
+    {
+      "id": "r70",
+      "out": "crowbar",
+      "needs": [
+        "bar",
+        "bar",
+        "tape"
+      ],
+      "category": "werkzeug",
+      "hint": "Zwei Stangen, ein Knick, viel Hebelkraft."
+    },
+    {
+      "id": "r71",
+      "out": "dummy_puppet",
+      "needs": [
+        "sheet",
+        "cloth",
+        "tape"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Laken, Stoff und Klebeband formen einen überzeugenden Mitgefangenen."
+    },
+    {
+      "id": "r72",
+      "out": "key_imprint",
+      "needs": [
+        "soap",
+        "paper",
+        "chalk"
+      ],
+      "category": "fluchtmittel",
+      "hint": "Seife drückt, Papier hält, Kreide zeichnet den Schlüssel."
+    },
+    {
+      "id": "r73",
+      "out": "soap_sock",
+      "needs": [
+        "cloth",
+        "soap",
+        "tape"
+      ],
+      "category": "waffen",
+      "hint": "Stoff, Seife, Klebeband – der Duschklassiker."
+    },
+    {
+      "id": "r74",
+      "out": "toothbrush_shiv",
+      "needs": [
+        "plastic",
+        "file",
+        "tape"
+      ],
+      "category": "waffen",
+      "hint": "Zahnbürstengriff, Feile, Klebeband. Nicht zum Zähneputzen."
+    },
+    {
+      "id": "r75",
+      "out": "baton",
+      "needs": [
+        "plank",
+        "cloth",
+        "tape"
+      ],
+      "category": "waffen",
+      "hint": "Runder Stab mit Stoffgriff."
+    },
+    {
+      "id": "r76",
+      "out": "rolling_pin",
+      "needs": [
+        "plank",
+        "plank",
+        "glue"
+      ],
+      "category": "waffen",
+      "hint": "Zwei Bretter, verleimt und rund geschliffen."
+    },
+    {
+      "id": "r77",
+      "out": "broom_lance",
+      "needs": [
+        "plank",
+        "nail",
+        "tape"
+      ],
+      "category": "waffen",
+      "hint": "Besenstiel mit Nagelspitze."
+    },
+    {
+      "id": "r78",
+      "out": "belt_whip",
+      "needs": [
+        "cloth",
+        "cloth",
+        "spring"
+      ],
+      "category": "waffen",
+      "hint": "Geflochtenes Band mit federnder Schließe."
+    },
+    {
+      "id": "r79",
+      "out": "padlock_flail",
+      "needs": [
+        "bar",
+        "bolt",
+        "tape"
+      ],
+      "category": "waffen",
+      "hint": "Schloss am Stiel – schwer und einschüchternd."
+    },
+    {
+      "id": "r80",
+      "out": "pan_basher",
+      "needs": [
+        "scrap",
+        "tin",
+        "tape"
+      ],
+      "category": "waffen",
+      "hint": "Blech und Schrott, fest verbunden."
+    },
+    {
+      "id": "r81",
+      "out": "wig",
+      "needs": [
+        "cloth",
+        "thread",
+        "dye"
+      ],
+      "category": "verkleidung",
+      "hint": "Stoffreste, Faden und Farbe ergeben volles Haar."
+    },
+    {
+      "id": "r82",
+      "out": "fake_beard",
+      "needs": [
+        "cloth",
+        "thread",
+        "glue"
+      ],
+      "category": "verkleidung",
+      "hint": "Ein Bart, der hält, bis du hustest."
+    },
+    {
+      "id": "r83",
+      "out": "guard_cap",
+      "needs": [
+        "cloth",
+        "dye",
+        "pen"
+      ],
+      "category": "verkleidung",
+      "hint": "Dunkelblau gefärbt, mit selbst gemaltem Abzeichen."
+    },
+    {
+      "id": "r84",
+      "out": "staff_vest",
+      "needs": [
+        "cloth",
+        "cloth",
+        "dye"
+      ],
+      "category": "verkleidung",
+      "hint": "Zwei Stoffbahnen, grau gefärbt, viele Taschen."
+    },
+    {
+      "id": "r85",
+      "out": "kitchen_apron",
+      "needs": [
+        "sheet",
+        "thread",
+        "tape"
+      ],
+      "category": "verkleidung",
+      "hint": "Weiße Schürze mit extra langen Bändern."
+    },
+    {
+      "id": "r86",
+      "out": "nurse_scrubs",
+      "needs": [
+        "sheet",
+        "sheet",
+        "dye"
+      ],
+      "category": "verkleidung",
+      "hint": "Heller Kittel für den medizinischen Auftritt."
+    },
+    {
+      "id": "r87",
+      "out": "visitor_badge",
+      "needs": [
+        "paper",
+        "plastic",
+        "pen"
+      ],
+      "category": "verkleidung",
+      "hint": "Papier, Folie, Stift – fertig ist der Besucherausweis."
+    },
+    {
+      "id": "r88",
+      "out": "director_tie",
+      "needs": [
+        "cloth",
+        "dye",
+        "thread"
+      ],
+      "category": "verkleidung",
+      "hint": "Schmaler Streifen in Dunkelrot."
+    },
+    {
+      "id": "r89",
+      "out": "beach_poster",
+      "needs": [
+        "paper",
+        "paper",
+        "dye"
+      ],
+      "category": "deko",
+      "hint": "Zwei Blätter, bunte Farbe, ein Stück Urlaub."
+    },
+    {
+      "id": "r90",
+      "out": "fan_flag",
+      "needs": [
+        "cloth",
+        "cloth",
+        "dye"
+      ],
+      "category": "deko",
+      "hint": "Blockfahne aus zwei Stoffbahnen."
+    },
+    {
+      "id": "r91",
+      "out": "runners_rug",
+      "needs": [
+        "cloth",
+        "cloth",
+        "thread"
+      ],
+      "category": "deko",
+      "hint": "Gestreifter Läufer für die Zelle."
+    },
+    {
+      "id": "r92",
+      "out": "cactus_pot",
+      "needs": [
+        "tin",
+        "seed",
+        "sand"
+      ],
+      "category": "deko",
+      "hint": "Blechdose, Samen und Sand."
+    },
+    {
+      "id": "r93",
+      "out": "desk_photo",
+      "needs": [
+        "paper",
+        "glass",
+        "plank"
+      ],
+      "category": "deko",
+      "hint": "Ein Rahmen aus Holz und Glas."
+    },
+    {
+      "id": "r94",
+      "out": "jammer",
+      "needs": [
+        "wire",
+        "battery",
+        "plastic",
+        "spring"
+      ],
+      "category": "elektronik",
+      "hint": "Funkstörung aus Draht, Batterie, Kunststoff und Feder."
+    },
+    {
+      "id": "r95",
+      "out": "camera_blocker",
+      "needs": [
+        "plastic",
+        "battery",
+        "dye",
+        "tape"
+      ],
+      "category": "elektronik",
+      "hint": "Klebt sich auf Kameras und lässt sie alt aussehen."
+    },
+    {
+      "id": "r96",
+      "out": "walkie_talkie",
+      "needs": [
+        "plastic",
+        "wire",
+        "battery",
+        "tin"
+      ],
+      "category": "elektronik",
+      "hint": "Abgehörtes Funkgerät aus Einzelteilen."
+    },
+    {
+      "id": "r97",
+      "out": "radio_scanner",
+      "needs": [
+        "wire",
+        "battery",
+        "scrap",
+        "glass"
+      ],
+      "category": "elektronik",
+      "hint": "Sucht Frequenzen, findet Wachen."
+    },
+    {
+      "id": "r98",
+      "out": "signal_booster",
+      "needs": [
+        "tin",
+        "wire",
+        "battery",
+        "bolt"
+      ],
+      "category": "elektronik",
+      "hint": "Mehr Reichweite für jedes Signal."
+    },
+    {
+      "id": "r99",
+      "out": "loudspeaker",
+      "needs": [
+        "tin",
+        "wire",
+        "cloth",
+        "battery"
+      ],
+      "category": "elektronik",
+      "hint": "Membran, Spule, Verstärker – fertig ist der Krach."
+    },
+    {
+      "id": "r100",
+      "out": "motion_sensor",
+      "needs": [
+        "plastic",
+        "glass",
+        "battery",
+        "wire"
+      ],
+      "category": "elektronik",
+      "hint": "Sieht, was sich bewegt."
+    },
+    {
+      "id": "r101",
+      "out": "battery_pack",
+      "needs": [
+        "battery",
+        "battery",
+        "tape",
+        "scrap"
+      ],
+      "category": "elektronik",
+      "hint": "Mehrere Batterien, ein Paket, volle Ladung."
+    },
+    {
+      "id": "r102",
+      "out": "antenna",
+      "needs": [
+        "bar",
+        "wire",
+        "tape",
+        "scrap"
+      ],
+      "category": "elektronik",
+      "hint": "Richtantenne aus Stange und Draht."
+    },
+    {
+      "id": "r103",
+      "out": "keypad_cracker",
+      "needs": [
+        "wire",
+        "plastic",
+        "battery",
+        "pen"
+      ],
+      "category": "elektronik",
+      "hint": "Rechnet Tastencodes schneller als du."
+    }
+  ]
+}

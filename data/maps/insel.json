@@ -1,0 +1,1263 @@
+{
+  "version": 1,
+  "id": "insel",
+  "name": "INSEL TOTENKLIPPE",
+  "short": "Insel-Gefängnis · Mittel",
+  "difficulty": 2,
+  "theme": "insel",
+  "blurb": "Eine grüne Insel inmitten von Meer und Klippen. Baracke, Strandkantine, Bootswerft, ein Steg und zwei Wachen, die das Wasser mehr fürchten als dich. Boote, Klippen, Kanäle – der Weg hinaus ist nass.",
+  "insight": "Am Steg liegen Boote. In der Bootswerft liegen die Mittel, sie flottzumachen.",
+  "w": 56,
+  "h": 36,
+  "tileLegend": {
+    ".": "void",
+    "g": "grass",
+    "r": "road",
+    "c": "concrete",
+    "t": "tarmac",
+    "d": "dirt",
+    "s": "sand",
+    "n": "snow",
+    "i": "ice",
+    "w": "wood",
+    "W": "water",
+    "b": "brick",
+    "x": "wall",
+    "f": "fence",
+    "B": "bars",
+    "D": "door",
+    "k": "weak",
+    "C": "cliff",
+    "S": "stone",
+    "M": "metal",
+    "F": "fliesen",
+    "G": "gravel"
+  },
+  "tiles": [
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWssssssssssssssssssssssssssssssssssWWWWWWWWWWW",
+    "WWWWWWWWWWWsbbbbbbbbbbbbbbbbbbsssssssssssssssWWWWWWWWWWW",
+    "WWWWWWWWWWWsbwwwxwwwxwwwxwwwwbsssssssssssssssWWWWWWWWWWW",
+    "WWWWWWWWWWWgbwwwxwwwxwwwxwwwwbgggggggggggggggWWWWWWWWWWW",
+    "WWWWWWWWWWWgbwwwxwwwxwwwxwwwwbgggggggggggggggWWWWWWWWWWW",
+    "WWWWWsssggggbwwwxwwwxwwwxwwwwDcgggbbbbbbbbbbbbbbbbbWWWWW",
+    "WWWWWsssggggbwwwwwwwwwwwwwwwwbcgggbwwwwwwwwwwwwwwwbWWWWW",
+    "WWWWWsssggggbwwwwwwwwwwwwwwwwbcgggbwwwwwwwwwwwwwwwbWWWWW",
+    "WWWWWsssggggbwwwwwwwwwwwwwwwwbcgggbwwwwwwwwwwwwwwwbWWWWW",
+    "WWWWWsssggggbbbbbbbbDbbbbbbbbbcgggDwwwwwwwwwwwwwwwbWWWWW",
+    "WWWWWsssggggggggggggggggggggggcgggbwwwwwwwwwwwwwwwbWWWWW",
+    "WWWWWsssgbbbbbbDbbbbbbgccccccccgggbwwwwwwwwwwwwwwwbWWWWW",
+    "WWWWWsssgbFFFFFFFFFFFbggggggggggggbwwwwwwwwwwwwwwwbWWWWW",
+    "WWWWWsssgbFFFFFFFFFFFbggbbbbDbbbbgbbbbbbbbDbbbbbbbbWWWWW",
+    "WWWWWsssgbFFFFFFFFFFFDggbFFFFFFFbgggggggggggggggsssWWWWW",
+    "WWWWWsCsgbFFFFFFFFFFFbggbFFFFFFFbgggggggggggggggsssWWWWW",
+    "WWWWWsCsgbFFFFFFFFFFFbggDFFFFFFFbgggggggggggggggCCsWWWWW",
+    "WWWWWsssgbbbbbbbbbbbbbggbFFFFFFFbgggggggggggggggsCsWWWWW",
+    "WWWWWsssggggggggggggggggbFFFFFFFbgggggggggggggggsssWWWWW",
+    "WWWWWsssggggggggggggggggbbbbbbbbbgggggggggggggggsssWWWWW",
+    "WWWWWsssggbbbbbbbbbDbbbbbbbbbgggggggggggggggggggsssWWWWW",
+    "WWWWWWWWWgbMMMMMMMMMMMMMMMMMbggggggggggggggggggWWWWWWWWW",
+    "WWWWWWWWWgbMMMMMMMMMMMMMMMMMbggggggggggggggggggWWWWWWWWW",
+    "WWWWWWWWWsbMMMMMMMMMMMMMMMMMDssssssssssssssssssWWWWWWWWW",
+    "WWWWWWWWWsbMMMMMMMMMMMMMMMMMbssssssssssssssssssWWWWWWWWW",
+    "WWWWWWWWWsbbbbbbbbbbbbbbbbbbbssssssssssssssssssWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWwwwwWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWwwwwWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWwwwwWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+  ],
+  "rooms": [
+    {
+      "id": "baracke",
+      "name": "Baracke (Zellenblock)",
+      "x": 12,
+      "y": 6,
+      "w": 18,
+      "h": 9,
+      "type": "cell"
+    },
+    {
+      "id": "kantine",
+      "name": "Strandkantine",
+      "x": 34,
+      "y": 10,
+      "w": 17,
+      "h": 9,
+      "type": "food"
+    },
+    {
+      "id": "kranken",
+      "name": "Sanitätshütte",
+      "x": 24,
+      "y": 18,
+      "w": 9,
+      "h": 7,
+      "type": "med"
+    },
+    {
+      "id": "wasch",
+      "name": "Waschraum & Wäscherei",
+      "x": 9,
+      "y": 16,
+      "w": 13,
+      "h": 7,
+      "type": "work"
+    },
+    {
+      "id": "werft",
+      "name": "Bootswerft",
+      "x": 10,
+      "y": 25,
+      "w": 19,
+      "h": 6,
+      "type": "work"
+    },
+    {
+      "id": "hof",
+      "name": "Hof & Strand",
+      "x": 33,
+      "y": 19,
+      "w": 18,
+      "h": 12,
+      "type": "yard"
+    },
+    {
+      "id": "steg",
+      "name": "Bootssteg",
+      "x": 30,
+      "y": 31,
+      "w": 4,
+      "h": 3,
+      "type": "dock"
+    },
+    {
+      "id": "klippe",
+      "name": "Klippenpfad",
+      "x": 6,
+      "y": 12,
+      "w": 3,
+      "h": 13,
+      "type": "coast"
+    },
+    {
+      "id": "gelande",
+      "name": "Festungsgelände",
+      "x": 23,
+      "y": 15,
+      "w": 10,
+      "h": 3,
+      "type": "yard"
+    }
+  ],
+  "zones": [],
+  "props": [
+    {
+      "id": "p1",
+      "x": 13,
+      "y": 7,
+      "kind": "bed"
+    },
+    {
+      "id": "p2",
+      "x": 17,
+      "y": 7,
+      "kind": "bed"
+    },
+    {
+      "id": "p3",
+      "x": 21,
+      "y": 7,
+      "kind": "bed"
+    },
+    {
+      "id": "p4",
+      "x": 25,
+      "y": 7,
+      "kind": "bed"
+    },
+    {
+      "id": "p5",
+      "x": 14,
+      "y": 9,
+      "kind": "desk"
+    },
+    {
+      "id": "p6",
+      "x": 18,
+      "y": 9,
+      "kind": "desk"
+    },
+    {
+      "id": "p7",
+      "x": 22,
+      "y": 9,
+      "kind": "desk"
+    },
+    {
+      "id": "p8",
+      "x": 26,
+      "y": 9,
+      "kind": "desk"
+    },
+    {
+      "id": "p9",
+      "x": 35,
+      "y": 11,
+      "kind": "shop"
+    },
+    {
+      "id": "p10",
+      "x": 37,
+      "y": 12,
+      "kind": "table"
+    },
+    {
+      "id": "p11",
+      "x": 40,
+      "y": 12,
+      "kind": "table"
+    },
+    {
+      "id": "p12",
+      "x": 44,
+      "y": 12,
+      "kind": "table"
+    },
+    {
+      "id": "p13",
+      "x": 47,
+      "y": 12,
+      "kind": "table"
+    },
+    {
+      "id": "p14",
+      "x": 37,
+      "y": 15,
+      "kind": "table"
+    },
+    {
+      "id": "p15",
+      "x": 40,
+      "y": 15,
+      "kind": "table"
+    },
+    {
+      "id": "p16",
+      "x": 44,
+      "y": 15,
+      "kind": "table"
+    },
+    {
+      "id": "p17",
+      "x": 47,
+      "y": 15,
+      "kind": "table"
+    },
+    {
+      "id": "p18",
+      "x": 48,
+      "y": 11,
+      "kind": "sink"
+    },
+    {
+      "id": "p19",
+      "x": 49,
+      "y": 17,
+      "kind": "radio"
+    },
+    {
+      "id": "p20",
+      "x": 48,
+      "y": 16,
+      "kind": "bookshelf"
+    },
+    {
+      "id": "p21",
+      "x": 35,
+      "y": 16,
+      "kind": "note",
+      "lore": "w_in1"
+    },
+    {
+      "id": "p22",
+      "x": 49,
+      "y": 12,
+      "kind": "newspaper",
+      "lore": "n_in1"
+    },
+    {
+      "id": "p23",
+      "x": 26,
+      "y": 20,
+      "kind": "medbay"
+    },
+    {
+      "id": "p24",
+      "x": 30,
+      "y": 20,
+      "kind": "sink"
+    },
+    {
+      "id": "p25",
+      "x": 31,
+      "y": 22,
+      "kind": "note",
+      "lore": "w_in2"
+    },
+    {
+      "id": "p26",
+      "x": 10,
+      "y": 18,
+      "kind": "work",
+      "job": "Netze flicken"
+    },
+    {
+      "id": "p27",
+      "x": 10,
+      "y": 20,
+      "kind": "work",
+      "job": "Netze flicken"
+    },
+    {
+      "id": "p28",
+      "x": 12,
+      "y": 17,
+      "kind": "shower"
+    },
+    {
+      "id": "p29",
+      "x": 14,
+      "y": 17,
+      "kind": "shower"
+    },
+    {
+      "id": "p30",
+      "x": 12,
+      "y": 21,
+      "kind": "sink"
+    },
+    {
+      "id": "p31",
+      "x": 14,
+      "y": 21,
+      "kind": "sink"
+    },
+    {
+      "id": "p32",
+      "x": 20,
+      "y": 17,
+      "kind": "locker"
+    },
+    {
+      "id": "p33",
+      "x": 19,
+      "y": 21,
+      "kind": "crate"
+    },
+    {
+      "id": "p34",
+      "x": 20,
+      "y": 19,
+      "kind": "note",
+      "lore": "w_in4"
+    },
+    {
+      "id": "p35",
+      "x": 12,
+      "y": 27,
+      "kind": "work",
+      "job": "Boote reparieren"
+    },
+    {
+      "id": "p36",
+      "x": 12,
+      "y": 29,
+      "kind": "work",
+      "job": "Boote reparieren"
+    },
+    {
+      "id": "p37",
+      "x": 26,
+      "y": 26,
+      "kind": "crate"
+    },
+    {
+      "id": "p38",
+      "x": 26,
+      "y": 29,
+      "kind": "crate"
+    },
+    {
+      "id": "p39",
+      "x": 27,
+      "y": 26,
+      "kind": "locker"
+    },
+    {
+      "id": "p40",
+      "x": 27,
+      "y": 29,
+      "kind": "note",
+      "lore": "w_in3"
+    },
+    {
+      "id": "p41",
+      "x": 31,
+      "y": 26,
+      "kind": "appell"
+    },
+    {
+      "id": "p42",
+      "x": 35,
+      "y": 27,
+      "kind": "weights"
+    },
+    {
+      "id": "p43",
+      "x": 37,
+      "y": 27,
+      "kind": "treadmill"
+    },
+    {
+      "id": "p44",
+      "x": 40,
+      "y": 28,
+      "kind": "table"
+    },
+    {
+      "id": "p45",
+      "x": 11,
+      "y": 12,
+      "kind": "palm"
+    },
+    {
+      "id": "p46",
+      "x": 31,
+      "y": 5,
+      "kind": "palm"
+    },
+    {
+      "id": "p47",
+      "x": 43,
+      "y": 6,
+      "kind": "palm"
+    },
+    {
+      "id": "p48",
+      "x": 45,
+      "y": 22,
+      "kind": "palm"
+    },
+    {
+      "id": "p49",
+      "x": 10,
+      "y": 24,
+      "kind": "palm"
+    },
+    {
+      "id": "p50",
+      "x": 23,
+      "y": 24,
+      "kind": "palm"
+    },
+    {
+      "id": "p51",
+      "x": 40,
+      "y": 6,
+      "kind": "palm"
+    },
+    {
+      "id": "p52",
+      "x": 25,
+      "y": 15,
+      "kind": "bush"
+    },
+    {
+      "id": "p53",
+      "x": 43,
+      "y": 29,
+      "kind": "bush"
+    },
+    {
+      "id": "p54",
+      "x": 14,
+      "y": 15,
+      "kind": "bush"
+    },
+    {
+      "id": "p55",
+      "x": 26,
+      "y": 15,
+      "kind": "lamp"
+    },
+    {
+      "id": "p56",
+      "x": 33,
+      "y": 16,
+      "kind": "lamp"
+    },
+    {
+      "id": "p57",
+      "x": 44,
+      "y": 24,
+      "kind": "lamp"
+    },
+    {
+      "id": "p58",
+      "x": 34,
+      "y": 29,
+      "kind": "lamp"
+    },
+    {
+      "id": "p59",
+      "x": 30,
+      "y": 24,
+      "kind": "puddle"
+    },
+    {
+      "id": "p60",
+      "x": 40,
+      "y": 23,
+      "kind": "puddle"
+    },
+    {
+      "id": "p61",
+      "x": 34,
+      "y": 20,
+      "kind": "flag"
+    },
+    {
+      "id": "p62",
+      "x": 38,
+      "y": 21,
+      "kind": "clothesline"
+    },
+    {
+      "id": "p63",
+      "x": 29,
+      "y": 29,
+      "kind": "barrel"
+    }
+  ],
+  "routeObjs": [
+    {
+      "id": "in_boat_repair",
+      "routeId": "insel_boat",
+      "step": "s3",
+      "x": 31,
+      "y": 32,
+      "sprite": "boat",
+      "label": "Ruderboot am Steg"
+    },
+    {
+      "id": "in_boat_exit",
+      "routeId": "insel_boat",
+      "step": "s4",
+      "x": 32,
+      "y": 33,
+      "sprite": "boat",
+      "label": "Ruderboot"
+    },
+    {
+      "id": "in_cliff_anchor",
+      "routeId": "insel_cliff",
+      "step": "s2",
+      "x": 7,
+      "y": 13,
+      "sprite": "anchor",
+      "label": "Klippenanker"
+    },
+    {
+      "id": "in_cliff_exit",
+      "routeId": "insel_cliff",
+      "step": "s3",
+      "x": 7,
+      "y": 15,
+      "sprite": "cliff",
+      "label": "Klippenkante"
+    },
+    {
+      "id": "in_drain_grate",
+      "routeId": "insel_sewer",
+      "step": "s3",
+      "x": 22,
+      "y": 15,
+      "sprite": "manhole",
+      "label": "Kanalgitter Baracke"
+    },
+    {
+      "id": "in_drain_mid",
+      "routeId": "insel_sewer",
+      "step": "s4",
+      "x": 24,
+      "y": 16,
+      "sprite": "manhole",
+      "label": "Kanalabzweig"
+    },
+    {
+      "id": "in_drain_exit",
+      "routeId": "insel_sewer",
+      "step": "s5",
+      "x": 26,
+      "y": 16,
+      "sprite": "pipe",
+      "label": "Kanalauslauf am Ufer"
+    },
+    {
+      "id": "in_bribe",
+      "routeId": "insel_bribe",
+      "step": "s2",
+      "x": 33,
+      "y": 22,
+      "sprite": "guard",
+      "label": "Wache Anker"
+    },
+    {
+      "id": "in_supply_ship",
+      "routeId": "insel_bribe",
+      "step": "s3",
+      "x": 33,
+      "y": 33,
+      "sprite": "ship",
+      "label": "Versorgungskahn"
+    },
+    {
+      "id": "in_disguise",
+      "routeId": "insel_uniform",
+      "step": "s3",
+      "x": 29,
+      "y": 16,
+      "sprite": "locker",
+      "label": "Umkleidekabine am Steg"
+    },
+    {
+      "id": "in_patrol_boat",
+      "routeId": "insel_uniform",
+      "step": "s4",
+      "x": 30,
+      "y": 33,
+      "sprite": "boat",
+      "label": "Patrouillenboot"
+    },
+    {
+      "id": "in_vent",
+      "routeId": "insel_vent",
+      "step": "s3",
+      "x": 35,
+      "y": 17,
+      "sprite": "vent",
+      "label": "Lüftungsgitter Kantine"
+    },
+    {
+      "id": "in_vent_out",
+      "routeId": "insel_vent",
+      "step": "s4",
+      "x": 35,
+      "y": 19,
+      "sprite": "vent",
+      "label": "Lüftungsschacht draußen"
+    },
+    {
+      "id": "in_laundry_cart",
+      "routeId": "insel_laundry",
+      "step": "s3",
+      "x": 41,
+      "y": 20,
+      "sprite": "cart",
+      "label": "Wäschekorb"
+    },
+    {
+      "id": "in_laundry_boat",
+      "routeId": "insel_laundry",
+      "step": "s4",
+      "x": 31,
+      "y": 30,
+      "sprite": "boat",
+      "label": "Wäscheboot"
+    },
+    {
+      "id": "in_storm_bell",
+      "routeId": "insel_signal",
+      "step": "s2",
+      "x": 38,
+      "y": 24,
+      "sprite": "bell",
+      "label": "Sturmglocke"
+    },
+    {
+      "id": "in_storm_boat",
+      "routeId": "insel_signal",
+      "step": "s3",
+      "x": 32,
+      "y": 30,
+      "sprite": "boat",
+      "label": "Rettungsboot"
+    }
+  ],
+  "routes": [
+    {
+      "id": "insel_boat",
+      "title": "Fischerboot flottmachen",
+      "tag": "Boot",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "boat_kit",
+          "text": "Bootsreparatur-Set bauen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "oars",
+          "text": "Ruder besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "in_boat_repair",
+          "text": "Bootsboden flicken",
+          "duration": 3,
+          "noise": 4
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "in_boat_exit",
+          "text": "Mit dem Boot in See stechen",
+          "duration": 3
+        }
+      ],
+      "desc": "Am Steg schaukelt ein altes Ruderboot. Ein Reparatur-Set und ein Paar Ruder machen daraus deinen Weg in die Freiheit.",
+      "ending": "Du ruderst in die Morgendämmerung. Die Insel wird klein, die Möwen werden laut, und zum ersten Mal seit Langem lachst du."
+    },
+    {
+      "id": "insel_cliff",
+      "title": "Klippenpfad mit Seil",
+      "tag": "Klippe",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "escape_rope",
+          "text": "Fluchtseil besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "in_cliff_anchor",
+          "text": "Seil an der Klippe befestigen",
+          "duration": 2.5,
+          "noise": 2
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "in_cliff_exit",
+          "text": "An der Klippe abseilen",
+          "duration": 3
+        }
+      ],
+      "desc": "An der Westklippe fällt die Insel steil ins Meer. Mit einem Fluchtseil wird aus dem Abgrund ein Fluchtweg.",
+      "ending": "Das Seil spannt sich, du steigst hinab, Kieselsteine fallen ins Meer. Unten angekommen, winkst du der Insel ein letztes Mal."
+    },
+    {
+      "id": "insel_sewer",
+      "title": "Abwasserkanal unter der Baracke",
+      "tag": "Kanal",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "wrench",
+          "text": "Schraubenschlüssel besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "cloth",
+          "text": "Stofffetzen als Atemschutz"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "in_drain_grate",
+          "text": "Kanalgitter lösen",
+          "tool": "wrench",
+          "duration": 2.5,
+          "noise": 4
+        },
+        {
+          "id": "s4",
+          "type": "use",
+          "obj": "in_drain_mid",
+          "text": "Kanalabzweig aufstemmen",
+          "duration": 2.5,
+          "noise": 4
+        },
+        {
+          "id": "s5",
+          "type": "exit",
+          "obj": "in_drain_exit",
+          "text": "Durch die Kanalisation ans Ufer",
+          "duration": 3
+        }
+      ],
+      "desc": "Unter der Baracke verläuft ein alter Abwasserkanal. Er riecht grauenhaft und endet am Ufer – ein Preis, den man zahlen kann.",
+      "ending": "Du kriechst ins Freie, über und über mit Schlamm. Das Meer rauscht, die Insel liegt hinter dir."
+    },
+    {
+      "id": "insel_bribe",
+      "title": "Bestechung & Versorgungskahn",
+      "tag": "Bestechung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "money",
+          "amount": 100,
+          "text": "100 $ Bestechungsgeld besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "in_bribe",
+          "text": "Wache Anker bestechen",
+          "duration": 2
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "in_supply_ship",
+          "text": "Auf dem Versorgungskahn anheuern",
+          "duration": 3
+        }
+      ],
+      "desc": "Wache Anker hat Angst vor fast allem – auch vor Ärger mit seinen Vorgesetzten. Für 100 $ drückt er beide Augen zu, wenn du an Bord gehst.",
+      "ending": "Der Kahn legt ab, du sitzt zwischen Kisten mit Ananas und Mehl. Anker winkt vom Steg. Du winkst nicht zurück."
+    },
+    {
+      "id": "insel_uniform",
+      "title": "Als Wärter auf dem Patrouillenboot",
+      "tag": "Verkleidung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "uniform",
+          "text": "Wachenuniform besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "idcard",
+          "text": "Falschen Ausweis besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "in_disguise",
+          "text": "Uniform anlegen",
+          "duration": 1.5
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "in_patrol_boat",
+          "text": "Mit dem Patrouillenboot ablegen",
+          "duration": 3
+        }
+      ],
+      "desc": "Das Patrouillenboot fährt jeden Abend seine Runde. Der Bootsführer kontrolliert keine Kollegen – schon gar nicht mit Ausweis.",
+      "ending": "Du setzt dich ans Ruder, der Motor hustet und springt an. Die Wachen am Steg grüßen. Du grüßt zurück."
+    },
+    {
+      "id": "insel_vent",
+      "title": "Lüftungsschacht der Kantine",
+      "tag": "Lüftung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "screwdriver",
+          "text": "Schraubendreher besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "lighter",
+          "text": "Feuerzeug besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "in_vent",
+          "text": "Lüftungsgitter abschrauben",
+          "tool": "screwdriver",
+          "duration": 2.5,
+          "noise": 3
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "in_vent_out",
+          "text": "Durch den Schacht ins Freie kriechen",
+          "duration": 3
+        }
+      ],
+      "desc": "Im Südwesten der Kantine sitzt ein Lüftungsschacht. Er führt nicht weit – aber weit genug, nämlich vor die Tür.",
+      "ending": "Du rollst aus dem Schacht, direkt hinter die Kantine. Der Koch pfeift, die Möwen kreischen, du rennst zum Strand."
+    },
+    {
+      "id": "insel_laundry",
+      "title": "Im Wäschekorb aufs Versorgungsschiff",
+      "tag": "Wäschewagen",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "sheet",
+          "text": "Laken besorgen"
+        },
+        {
+          "id": "s2",
+          "type": "have",
+          "item": "laundry_pass",
+          "text": "Dienstmarke besorgen"
+        },
+        {
+          "id": "s3",
+          "type": "use",
+          "obj": "in_laundry_cart",
+          "text": "Im Wäschekorb verstecken",
+          "duration": 2
+        },
+        {
+          "id": "s4",
+          "type": "exit",
+          "obj": "in_laundry_boat",
+          "text": "Mit dem Wäscheboot übersetzen",
+          "duration": 3
+        }
+      ],
+      "desc": "Der Wäschekorb wird jeden Tag zum Ufer gerollt und aufs Wäscheboot verladen. Niemand zählt die Laken – außer vielleicht die Möwen.",
+      "ending": "Zwischen feuchten Laken schaukelst du über das Wasser. Als das Boot anlegt, bist du bereits am Rand der Insel – und dann dahinter."
+    },
+    {
+      "id": "insel_signal",
+      "title": "Sturmalarm & Rettungsboot",
+      "tag": "Ablenkung",
+      "steps": [
+        {
+          "id": "s1",
+          "type": "have",
+          "item": "flare",
+          "text": "Leuchtfackel bauen"
+        },
+        {
+          "id": "s2",
+          "type": "use",
+          "obj": "in_storm_bell",
+          "text": "Sturmglocke & Signalrakete auslösen",
+          "duration": 2,
+          "tool": "flare",
+          "setFlag": "insel_storm",
+          "flagTtl": 85
+        },
+        {
+          "id": "s3",
+          "type": "exit",
+          "obj": "in_storm_boat",
+          "text": "Im Chaos das Rettungsboot nehmen",
+          "duration": 3,
+          "flag": "insel_storm"
+        }
+      ],
+      "desc": "Die Sturmglocke ruft alle Wachen zur Kantine. Mit einer Leuchtfackel wird aus dem Durcheinander eine kleine, rote Wolke – und aus dem Rettungsboot dein Ausweg.",
+      "ending": "Die Glocke läutet, die Fackel zischt, die Wachen rennen. Du stößt das Rettungsboot ab und ruderst in den Sturm hinaus."
+    }
+  ],
+  "npcs": [
+    {
+      "npc": "kapitän",
+      "x": 22,
+      "y": 28
+    },
+    {
+      "npc": "möwe",
+      "x": 30,
+      "y": 16
+    },
+    {
+      "npc": "bruder_tobias",
+      "x": 38,
+      "y": 22
+    },
+    {
+      "npc": "koch_ananas",
+      "x": 49,
+      "y": 14
+    },
+    {
+      "npc": "doktor_qualle",
+      "x": 28,
+      "y": 21
+    },
+    {
+      "npc": "insel_fischer_fiete",
+      "x": 26,
+      "y": 10
+    },
+    {
+      "npc": "prediger_paulus",
+      "x": 20,
+      "y": 12
+    },
+    {
+      "npc": "kuenstler_kira",
+      "x": 41,
+      "y": 13
+    },
+    {
+      "npc": "komiker_konny",
+      "x": 43,
+      "y": 15
+    },
+    {
+      "npc": "wolfsmitglied_wim",
+      "x": 27,
+      "y": 17
+    },
+    {
+      "npc": "einzelgaenger_ines",
+      "x": 16,
+      "y": 19
+    },
+    {
+      "npc": "bootsmann_ben",
+      "x": 29,
+      "y": 20
+    },
+    {
+      "npc": "bestechlich_beppo",
+      "x": 43,
+      "y": 21,
+      "guard": true
+    },
+    {
+      "npc": "streng_stefan",
+      "x": 37,
+      "y": 23,
+      "guard": true
+    },
+    {
+      "npc": "neu_nils",
+      "x": 45,
+      "y": 25,
+      "guard": true
+    },
+    {
+      "npc": "liebeskummer_lutz",
+      "x": 21,
+      "y": 27,
+      "guard": true
+    },
+    {
+      "npc": "leuchtturmwaechter_lars",
+      "x": 41,
+      "y": 28
+    },
+    {
+      "npc": "strandwirtin_tina",
+      "x": 46,
+      "y": 30
+    }
+  ],
+  "guards": [
+    {
+      "npc": "wache_sturm",
+      "route": [
+        {
+          "x": 12,
+          "y": 15
+        },
+        {
+          "x": 30,
+          "y": 15
+        },
+        {
+          "x": 33,
+          "y": 24
+        },
+        {
+          "x": 38,
+          "y": 26
+        },
+        {
+          "x": 31,
+          "y": 25
+        }
+      ]
+    },
+    {
+      "npc": "wache_anker",
+      "route": [
+        {
+          "x": 34,
+          "y": 19
+        },
+        {
+          "x": 42,
+          "y": 21
+        },
+        {
+          "x": 44,
+          "y": 25
+        },
+        {
+          "x": 39,
+          "y": 29
+        },
+        {
+          "x": 35,
+          "y": 29
+        }
+      ]
+    }
+  ],
+  "spawn": {
+    "x": 14,
+    "y": 8
+  },
+  "appell": {
+    "x": 31,
+    "y": 26
+  },
+  "playerBed": {
+    "x": 13,
+    "y": 7
+  },
+  "playerDesk": {
+    "x": 14,
+    "y": 9
+  },
+  "cell": {
+    "x": 13,
+    "y": 7,
+    "w": 3,
+    "h": 4
+  },
+  "decorSpots": {
+    "poster": {
+      "x": 14,
+      "y": 6
+    },
+    "flag": {
+      "x": 13,
+      "y": 6
+    },
+    "rug": {
+      "x": 14,
+      "y": 10
+    },
+    "plant": {
+      "x": 15,
+      "y": 10
+    },
+    "desk": {
+      "x": 14,
+      "y": 9
+    }
+  },
+  "schedule": [
+    {
+      "start": 360,
+      "end": 420,
+      "label": "Wecken",
+      "type": "wake",
+      "time": "06:00"
+    },
+    {
+      "start": 420,
+      "end": 480,
+      "label": "Frühstück",
+      "type": "meal",
+      "time": "07:00"
+    },
+    {
+      "start": 480,
+      "end": 540,
+      "label": "Appell am Strand",
+      "type": "rollcall",
+      "time": "08:00"
+    },
+    {
+      "start": 540,
+      "end": 720,
+      "label": "Arbeitszeit (Netze & Boote)",
+      "type": "work",
+      "time": "09:00"
+    },
+    {
+      "start": 720,
+      "end": 780,
+      "label": "Mittagessen",
+      "type": "meal",
+      "time": "12:00"
+    },
+    {
+      "start": 780,
+      "end": 900,
+      "label": "Hofgang am Strand",
+      "type": "yard",
+      "time": "13:00"
+    },
+    {
+      "start": 900,
+      "end": 960,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "15:00"
+    },
+    {
+      "start": 960,
+      "end": 1020,
+      "label": "Duschen",
+      "type": "shower",
+      "time": "16:00"
+    },
+    {
+      "start": 1020,
+      "end": 1080,
+      "label": "Zellenkontrolle",
+      "type": "search",
+      "time": "17:00"
+    },
+    {
+      "start": 1080,
+      "end": 1140,
+      "label": "Abendessen",
+      "type": "meal",
+      "time": "18:00"
+    },
+    {
+      "start": 1140,
+      "end": 1320,
+      "label": "Freizeit",
+      "type": "free",
+      "time": "19:00"
+    },
+    {
+      "start": 1320,
+      "end": 360,
+      "label": "Nachtruhe",
+      "type": "night",
+      "time": "22:00"
+    }
+  ],
+  "maxGuards": 5
+}
